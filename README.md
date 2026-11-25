@@ -54,7 +54,7 @@ Calendario completo de entregas y fechas clave → [calendario-academico.md](00-
 - [ ] Contactar al **equipo G004** y acordar representantes por asignatura antes del 30 nov → [equipo-g004.md](00-programa/equipo-g004.md)
 - [ ] Descargar y leer la *Normativa de trabajo en equipo* (Aula de Información General)
 - [ ] Elegir tema del TFM y enviar solicitud → [TFM](02-tfm/README.md)
-- [ ] Asistir a 2 clases en directo por asignatura (0,5 pts c/u). Llevo: Innovación 1/2 · Estratégica 0/2 · Marketing 0/2 · Entorno 0/2 · Finanzas 0/2
+- [ ] Asistir a 2 clases en directo por asignatura (0,5 pts c/u). Llevo: Innovación 2/2 ✅ · Estratégica 0/2 · Marketing 0/2 · Entorno 0/2 · Finanzas 0/2
 - [ ] Bajar el documento del **Caso 1 de Marketing** (21 págs.), que el profesor comparte por el foro, y leerlo de forma progresiva
 - [ ] Leer la **política de uso de IA de UNIR** (el uso de IA en las entregas hay que declararlo)
 - [ ] Confirmar con la mentora la programación del programa Fintech (muestra contenido de RR. HH.)
