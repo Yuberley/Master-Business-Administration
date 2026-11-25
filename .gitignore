@@ -1,0 +1,15 @@
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos temporales de Office
+~$*
+*.tmp
+
+# Editores
+.vscode/
+.obsidian/workspace*.json
+
+# Configuración local de Claude
+.claude/settings.local.json

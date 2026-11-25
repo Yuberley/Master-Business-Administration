@@ -1,0 +1,43 @@
+# Entorno Económico Global
+
+| Campo | Valor |
+|---|---|
+| Plan de estudios | Asig. 4 · 1.er cuatrimestre · **3 ECTS** |
+| Grupo | PER 18403 200L J OCT26 |
+| Periodo | 16 nov 2026 → examen 9–11 abr 2027 |
+| Profesores | Eduardo José Rafael Salazar Araujo |
+| Mentora | Lizeth Elena Tamara Hoyos |
+| Aula en el campus | https://campusvirtual.postgrados.unir.net/course/view.php?id=8010 |
+| Evaluación | 40 % continua (máx. 10 de 15 pts) + 60 % examen (mín. 5/10) — ver [evaluación](../../00-programa/evaluacion.md) |
+
+📅 [Programación semanal completa](programacion-semanal.md)
+
+## Temas
+
+| Tema | Título | Semana | Estado | Apuntes |
+|---|---|---|---|---|
+| 1 | Fundamentos de la economía global y su contexto geopolítico | 1–2 | ⬜ pendiente | |
+| 2 | Análisis del entorno económico global y evaluación de riesgos | 4 | ⬜ pendiente | |
+| 3 | Impacto de las nuevas tecnologías y tendencias en la economía global | 8 | ⬜ pendiente | |
+| 4 | Estrategia empresarial y competitividad en el contexto internacional | 10 | ⬜ pendiente | |
+
+> Estados: ⬜ pendiente · 🟨 en curso · ✅ estudiado · 🔁 repasado. Apuntes en `temas/` usando la [plantilla](../../06-plantillas/apunte-tema.md).
+
+## Actividades (evaluación continua)
+
+| Actividad | Pts | Entrega | Estado | Nota |
+|---|---|---|---|---|
+| Asistencia a 2 clases en directo | 1,0 (2 × 0,5) | durante el cuatrimestre | ⬜ 0/2 | |
+| Caso 1 | 5,0 | 17 ene 2027 17:59 | ⬜ pendiente | |
+| Caso 2 | 9,0 | 7 mar 2027 17:59 | ⬜ pendiente | |
+
+**Puntos acumulados en continua:** 0 / 10
+
+## Clases en directo
+<!-- Una línea por clase a la que asistí o vi grabada → detalle en clases/ -->
+
+## Recursos
+<!-- Lecturas, PDFs, enlaces útiles → archivos en recursos/ -->
+
+## Notas para el examen
+<!-- Temas que el profesor marcó como importantes, preguntas tipo, etc. -->

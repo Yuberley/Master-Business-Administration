@@ -1,0 +1,29 @@
+# Contactos
+
+> Fuente: bloque "Tus profesores" / "Tu mentor/a" de cada aula en el campus (consultado 2026-11-24).
+
+## Mentora (MBA)
+**Lizeth Elena Tamara Hoyos** — acompañamiento académico, dudas de evaluación, calendario y trámites. Contacto por el campus (menú *Mentorías*).
+
+## Profesores 1.er cuatrimestre
+
+| Asignatura | Profesores |
+|---|---|
+| Dirección Estratégica | Manuel Guerris Larruy · Gorka Mendaza Urtiaga |
+| Dirección de la Innovación | Francisco Esteban Rojo · Juan Ignacio Marín Clavero |
+| Dirección de Marketing | Leonardo Larrea Velasco · Mariola Moreno Calvo · Ángel Augusto Olivera Olivera |
+| Entorno Económico Global | Eduardo José Rafael Salazar Araujo |
+| Finanzas Corporativas | Alejandro Otoniel Estrada · Javier Moya Córdoba |
+
+## Programas complementarios
+
+| Programa | Profesores |
+|---|---|
+| Fintech e Insurtech | David Conde Sayans · Daniel García Martínez · Francisco Isidro Núñez · David Moreno Moreno · (y otros) |
+
+## Soporte UNIR
+- **Centro de ayuda / Atención técnica:** menú superior del campus.
+- **Teléfonos (campus):** España 941 610 025 · Colombia +57 601 7056864 · Ecuador +593 958678566 · México +52 554 160 7978.
+
+## Compañeros / grupos de estudio
+<!-- Añadir aquí compañeros de clase, grupos de WhatsApp/Teams, etc. -->

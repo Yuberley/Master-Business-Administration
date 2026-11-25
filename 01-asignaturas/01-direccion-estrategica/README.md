@@ -1,0 +1,49 @@
+# Dirección Estratégica
+
+| Campo | Valor |
+|---|---|
+| Plan de estudios | Asig. 1 · 1.er cuatrimestre · **6 ECTS** |
+| Grupo | PER 18403 200L J OCT26 |
+| Periodo | 16 nov 2026 → examen 9–11 abr 2027 |
+| Profesores | Manuel Guerris Larruy · Gorka Mendaza Urtiaga |
+| Mentora | Lizeth Elena Tamara Hoyos |
+| Aula en el campus | https://campusvirtual.postgrados.unir.net/course/view.php?id=8007 |
+| Evaluación | 40 % continua (máx. 10 de 15 pts) + 60 % examen (mín. 5/10) — ver [evaluación](../../00-programa/evaluacion.md) |
+
+📅 [Programación semanal completa](programacion-semanal.md)
+
+## Temas
+
+| Tema | Título | Semana | Estado | Apuntes |
+|---|---|---|---|---|
+| 1 | La naturaleza de la dirección estratégica y enfoques tradicionales | 1 | ⬜ pendiente | |
+| 2 | Herramientas tradicionales de análisis estratégico | 2 | ⬜ pendiente | |
+| 3 | Actualidad y evolución de la dirección estratégica | 4 | ⬜ pendiente | |
+| 4 | Herramientas emergentes de análisis estratégico | 6 | ⬜ pendiente | |
+| 5 | Herramientas tradicionales de generación de opciones estratégicas | 8 | ⬜ pendiente | |
+| 6 | Herramientas emergentes de generación de opciones estratégicas | 10 | ⬜ pendiente | |
+| 7 | Evaluación, selección y formulación de estrategias | 12 | ⬜ pendiente | |
+| 8 | Implantación de la estrategia | 14 | ⬜ pendiente | |
+| 9 | Gestión del cambio | 15 | ⬜ pendiente | |
+
+> Estados: ⬜ pendiente · 🟨 en curso · ✅ estudiado · 🔁 repasado. Apuntes en `temas/` usando la [plantilla](../../06-plantillas/apunte-tema.md).
+
+## Actividades (evaluación continua)
+
+| Actividad | Pts | Entrega | Estado | Nota |
+|---|---|---|---|---|
+| Asistencia a 2 clases en directo | 1,0 (2 × 0,5) | durante el cuatrimestre | ⬜ 0/2 | |
+| Caso 1 | 4,0 | 13 dic 2026 17:59 | ⬜ pendiente | |
+| Caso 2 | 5,0 | 31 ene 2027 17:59 | ⬜ pendiente | |
+| Caso 3 | 5,0 | 28 feb 2027 17:59 | ⬜ pendiente | |
+
+**Puntos acumulados en continua:** 0 / 10
+
+## Clases en directo
+<!-- Una línea por clase a la que asistí o vi grabada → detalle en clases/ -->
+
+## Recursos
+<!-- Lecturas, PDFs, enlaces útiles → archivos en recursos/ -->
+
+## Notas para el examen
+<!-- Temas que el profesor marcó como importantes, preguntas tipo, etc. -->

@@ -1,0 +1,57 @@
+# Conceptos y frameworks (índice)
+
+Notas atómicas — **una por concepto** — que conectan las asignaturas. Plantilla: [concepto.md](../06-plantillas/concepto.md).
+Al crear una nota, añadirla aquí en su categoría con el formato `- [Nombre](archivo.md) — asignaturas donde aparece`.
+
+Los conceptos marcados *(previsto)* aparecen en el temario y aún no tienen nota.
+
+## Estrategia
+- PESTEL *(previsto)* — Estratégica T2
+- 5+2 fuerzas de Porter *(previsto)* — Estratégica T2
+- Diamante de Porter *(previsto)* — Estratégica T2
+- Cadena de valor *(previsto)* — Estratégica T2
+- Recursos y capacidades (VRIO) *(previsto)* — Estratégica T2
+- DAFO y CAME *(previsto)* — Estratégica T2
+- Estrategias genéricas de Porter *(previsto)* — Estratégica T3
+- Ventajas competitivas transitorias *(previsto)* — Estratégica T3
+- Valor compartido *(previsto)* — Estratégica T3
+- Matriz BCG *(previsto)* — Estratégica T5
+- Matriz McKinsey / GE *(previsto)* — Estratégica T5
+- Matriz de Ansoff *(previsto)* — Estratégica T5
+- Matriz ADL *(previsto)* — Estratégica T6
+- Cuadro de mando integral y mapa estratégico *(previsto)* — Estratégica T7
+- Proceso de jerarquía analítica (AHP) *(previsto)* — Estratégica T7
+
+## Innovación
+- Tipos de innovación *(previsto)* — Innovación T1
+- Design Thinking *(previsto)* — Innovación T3
+- Innovación abierta vs. cerrada *(previsto)* — Innovación T4
+- Lean Startup *(previsto)* — Innovación T4
+- Lienzo de la propuesta de valor *(previsto)* — Estratégica T6, Marketing T1/T3
+- Business Model Canvas *(previsto)* — Marketing T5
+
+## Marketing
+- Marketing mix 6P *(previsto)* — Marketing T4
+- Customer journey *(previsto)* — Marketing T3
+- Funnel de conversión *(previsto)* — Marketing T2/T8
+- CAC y CLTV *(previsto)* — Marketing T7
+- Posicionamiento de marca *(previsto)* — Marketing T5
+
+## Finanzas
+- Balance y masas patrimoniales *(previsto)* — Finanzas T2
+- Ratios de liquidez, solvencia y endeudamiento *(previsto)* — Finanzas T2
+- Cuenta de pérdidas y ganancias / EBITDA *(previsto)* — Finanzas T3
+- Estado de flujos de efectivo *(previsto)* — Finanzas T4
+- VAN y TIR *(previsto)* — Finanzas T5
+- Valor terminal *(previsto)* — Finanzas T5
+- Valoración de empresas (DCF, múltiplos) *(previsto)* — Finanzas T9
+- Cobertura de riesgo cambiario *(previsto)* — Finanzas T8, Entorno T4
+
+## Economía global
+- Bloques económicos y acuerdos comerciales *(previsto)* — Entorno T1
+- Análisis de escenarios *(previsto)* — Entorno T2, Estratégica T2
+- Megatendencias *(previsto)* — Entorno T3, Estratégica T2
+
+## Gestión del cambio y organización
+- Modelos de cambio de Lewin y Kotter *(previsto)* — Estratégica T9, Fintech T5
+- Metodologías ágiles *(previsto)* — Innovación T5, Marketing T6
