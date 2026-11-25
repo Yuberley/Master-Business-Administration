@@ -28,6 +28,9 @@
 
 | Fecha | Asignatura | Actividad | Pts |
 |---|---|---|---|
+| ~~22 nov 2026~~ | Prácticas | Solicitud de reconocimiento de prácticas (RTC) — vencida | — |
+| **29 nov 2026** | Prácticas | **Solicitud de centro de prácticas y CV** (obligatoria) | — |
+| 30 nov 2026 | Las 5 asignaturas | Representante de equipo (formulario, solo el representante) | — |
 | 13 dic 2026 | Dirección Estratégica | Caso 1 | 4,0 |
 | 13 dic 2026 | Dirección de Marketing | Caso 1 | 4,0 |
 | 20 dic 2026 | Finanzas Corporativas | Caso 1 | 4,0 |
@@ -51,7 +54,8 @@ Además, en todas las asignaturas: **asistencia a 2 clases en directo a elegir**
 
 | Fecha | Programa | Entrega |
 |---|---|---|
+| 15 mar 2027 | Fintech e Insurtech | Actividad Representante |
 | 25 abr 2027 16:59 | Fintech e Insurtech | Actividad 1 (2,4 pts) |
 | 23 may 2027 16:59 | Fintech e Insurtech | Actividad 2 (6,4 pts) |
 | 20 jun 2027 16:59 | Fintech e Insurtech | Tests de los temas 1–12 (0,1 pts c/u) |
-| antes del 11 jul 2027 | Microcredencial IA | Test final |
+| 14 jun 2027 | Microcredencial IA | Test final |

@@ -6,7 +6,7 @@
 |---|---|
 | Código | PER 17178 — Octubre 2026 |
 | Vigencia en campus | 18 oct 2026 → 11 jul 2027 |
-| Certificación | Superar el **test final** |
+| Certificación | Superar el **test final** (vence el 14 jun 2027, según *Mi espacio*) |
 | Secciones del campus | Bienvenida · Contenido · Test final · Resultados · Calificaciones |
 
 ## Objetivo

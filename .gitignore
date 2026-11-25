@@ -11,5 +11,14 @@ desktop.ini
 .vscode/
 .obsidian/workspace*.json
 
+# Vídeos y audios de clases (pesados; se guardan solo en local)
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.m4a
+*.mp3
+*.wav
+
 # Configuración local de Claude
 .claude/settings.local.json

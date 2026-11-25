@@ -39,9 +39,31 @@ README.md                       Panel principal: estado, próximas entregas, ín
 4. Extraer conceptos clave a `05-conceptos/` y enlazarlos.
 5. Si es una sesión de estudio relevante, añadir una línea en la bitácora de la semana.
 
+## Protocolo de sesión (seguirlo siempre que se trabaje en este repo)
+
+**Al empezar una sesión** relacionada con el MBA:
+1. Leer la sección "🚨 Urgente", "🔥 Próximas entregas" y "✅ Pendientes" del `README.md`, y la bitácora de la semana actual en `07-bitacora/`.
+2. Si hay una entrega que vence en ≤ 7 días y no está marcada como hecha, avisar al usuario al principio.
+3. Si la bitácora de la semana actual no existe, crearla desde `06-plantillas/bitacora-semanal.md` con el plan sacado de las `programacion-semanal.md`.
+
+**Durante la sesión:** todo material nuevo (apuntes, clases, enunciados, entregas, feedback, PDFs) se archiva según "Al añadir información nueva".
+
+**Al cerrar una sesión con cambios:**
+1. Añadir una línea en la sección "Hecho" de la bitácora de la semana (fecha + qué se hizo).
+2. Actualizar estados (temas ✅, casos entregados, puntos de continua) en la ficha de la asignatura y en el `README.md`; mover lo terminado fuera de "Pendientes".
+3. Proponer al usuario hacer commit y `git push` (remoto: `origin` → github.com/Yuberley/mba-unir, privado), con mensaje en español.
+
+## Ingesta de clases grabadas
+
+El campus ofrece, por cada sesión grabada (pestaña *Clases*): grabación, **transcripción** y **resumen** descargables. Flujo:
+1. El usuario descarga la transcripción y el resumen (o "Descargar todo") y los deja en `01-asignaturas/<asig>/clases/` (o en `recursos/` si es pesado).
+2. Claude crea `clases/AAAA-MM-DD-claseNN.md` con la plantilla `clase.md`, sintetizando la transcripción (no copiarla entera), enlazando conceptos en `05-conceptos/` y marcando lo que el profesor enfatice como posible examen o pista de caso.
+3. Los vídeos (`*.mp4`) no se suben a git (están en `.gitignore`); si alguna sesión no trae transcripción, transcribir localmente con faster-whisper (GPU RTX 3050 8 GB).
+
 ## Campus virtual UNIR
 
-- URL: https://campusvirtual.postgrados.unir.net/my/ (Moodle; login vía crosscutting.unir.net). Ver `00-programa/campus-unir.md` para la organización del campus e IDs de cada asignatura.
+- **Mi espacio** (https://campusvirtual.unir.net/p/home): agenda, tareas (incluidas las administrativas), trámites, mentor. **Aulas** (https://campusvirtual.postgrados.unir.net/my/, Moodle; login vía crosscutting.unir.net): contenido y entregas. Detalle en `00-programa/campus-unir.md`.
+- Las entregas próximas de todas las aulas se obtienen con la API AJAX de Moodle `core_calendar_get_action_events_by_timesort` (desde una pestaña del Moodle, usando `M.cfg.sesskey`). Ver `00-programa/campus-unir.md` para la organización del campus e IDs de cada asignatura.
 - La sesión está iniciada en el **Chrome del usuario** (usar la extensión Claude in Chrome); el navegador integrado de la app no tiene la sesión.
 - La "Programación semanal" de cada asignatura es una herramienta LTI que se lee abriendo directamente `https://campusvirtual.postgrados.unir.net/mod/lti/launch.php?id=<ID>` y mostrando las filas ocultas (todas las semanas están en el DOM).
 - Nunca introducir credenciales, enviar entregas ni responder encuestas en el campus en nombre del usuario.

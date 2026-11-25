@@ -3,12 +3,18 @@
 **Máster Universitario en Dirección y Administración de Empresas (MBA)** · UNIR · Plan 2025 · Edición octubre 2026 (PER 18403) · 60 ECTS
 Campus: https://campusvirtual.postgrados.unir.net/my/ · Mentora: Lizeth Elena Tamara Hoyos
 
-> Última actualización: 2026-11-24 · Semana 2 del 1.er cuatrimestre
+> Última actualización: 2026-11-25 · Semana 2 del 1.er cuatrimestre
+
+## 🚨 Urgente
+- **29 nov 2026 17:59 — Solicitud de centro de prácticas y CV** (aula de Prácticas › *Mis prácticas* + adjuntar CV). Si no se hace en plazo **no se puede cursar Prácticas** y habría que volver a matricularla. (La solicitud de *reconocimiento* por experiencia venció el 22 nov.)
+- **Matrícula con documentación pendiente** (MBA) — revisar en *Mi espacio › Documentación de matrícula*.
 
 ## 🔥 Próximas entregas
 
 | Fecha (17:59 España) | Asignatura | Actividad | Pts | Estado |
 |---|---|---|---|---|
+| **29 nov 2026** | Prácticas | Solicitud de centro de prácticas y CV | — | ⬜ |
+| 30 nov 2026 | Las 5 asignaturas del 1Q | Representante de equipo (solo si eres el representante de tu equipo: formulario con nombre y equipo) | — | ⬜ |
 | **13 dic 2026** | Dirección Estratégica | Caso 1 | 4,0 | ⬜ |
 | **13 dic 2026** | Dirección de Marketing | Caso 1 | 4,0 | ⬜ |
 | **20 dic 2026** | Finanzas Corporativas | Caso 1 | 4,0 | ⬜ |
@@ -42,10 +48,13 @@ Calendario completo de entregas y fechas clave → [calendario-academico.md](00-
 - [Programa Superior en Fintech e Insurtech](04-programas-complementarios/fintech-insurtech/README.md) — clases desde 1 mar 2027
 - [Microcredencial en Simulación Estratégica Empresarial con IA](04-programas-complementarios/microcredencial-simulacion-estrategica-ia/README.md) — hasta 11 jul 2027
 
-## ✅ Tareas del itinerario (1.er cuatrimestre)
+## ✅ Pendientes (backlog)
+- [ ] **Solicitar centro de prácticas + CV antes del 29 nov** → [Prácticas](03-practicas/README.md)
+- [ ] Completar documentación de matrícula pendiente (MBA y "Continuing Education Certificate in Leadership")
+- [ ] Averiguar cómo se forman los equipos de cada asignatura (hay entrega "Representante de equipo") — ¿los casos son en grupo?
 - [ ] Elegir tema del TFM y enviar solicitud → [TFM](02-tfm/README.md)
-- [ ] Solicitar centro de prácticas (o reconocimiento) → [Prácticas](03-practicas/README.md)
 - [ ] Asistir a 2 clases en directo por asignatura (0,5 pts c/u)
+- [ ] Confirmar con la mentora la programación del programa Fintech (muestra contenido de RR. HH.)
 
 ## 🗂️ Mapa del repositorio
 

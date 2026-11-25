@@ -1,6 +1,19 @@
 # Cómo está organizado el campus UNIR
 
-> Para orientarse en el campus y para que Claude pueda volver a extraer información. Consultado 2026-11-24.
+> Para orientarse en el campus y para que Claude pueda volver a extraer información. Consultado 2026-11-24/25.
+
+## Los dos portales (y cuál usar para qué)
+
+| | **Mi espacio** — https://campusvirtual.unir.net/p/home | **Aulas (Moodle)** — https://campusvirtual.postgrados.unir.net/my/ |
+|---|---|---|
+| Qué es | Portal personal del estudiante (capa general de UNIR, todas las titulaciones) | Plataforma de las aulas de cada asignatura |
+| Para qué usarlo | **Punto de partida diario**: agenda de hoy y próximos 5 días (clases con hora, entregas), **Tareas** (pendientes/vencidas de todas las aulas, incluidas las administrativas), correo, chats, calendario | **Estudiar y entregar**: programación semanal, temario, clases en directo y grabaciones, foros, actividades y entregas, documentación |
+| Exclusivo de este portal | Mi mentor/a · Trámites y ayuda · Documentación de matrícula · Carné · Servicios al estudiante · tareas de matrícula (p. ej. "documentación pendiente") | Contenido académico completo |
+| Enlace entre ambos | Botón "Acceder a mis aulas" → lleva al Moodle | — |
+
+**Regla práctica:** abrir *Mi espacio* para ver qué toca hoy y qué vence; ir a las *Aulas* para hacerlo. Las fechas de entrega salen de las aulas, pero *Mi espacio › Tareas* también muestra entregas administrativas (prácticas, matrícula) que no aparecen en la programación semanal.
+
+## Aulas (Moodle)
 
 - **URL:** https://campusvirtual.postgrados.unir.net/my/ (Moodle con formato propio "proexperience").
 - **Menú lateral:** Inicio · Tus titulaciones · Calendario · Exámenes · Biblioteca.
@@ -13,7 +26,7 @@
 | Programación semanal | Calendario de temas, clases y actividades (LTI) — copiada en `programacion-semanal.md` de cada asignatura |
 | Temario | Manual / material de estudio por tema (LTI) |
 | Recursos audiovisuales | Vídeos complementarios (LTI) |
-| Clases | Clases en directo y grabaciones (LTI) |
+| Clases | Clases en directo y grabaciones (LTI, `pv.lti.unir.net/sesiones`). Cada sesión grabada tiene **Ver grabación** y **Descargas → Descargar grabación / transcripción / resumen / todo** |
 | Foros | Foros de la asignatura |
 | Actividades y test | Enunciados y entregas de los casos, tests |
 | Documentación | Carpetas con documentos de la asignatura |

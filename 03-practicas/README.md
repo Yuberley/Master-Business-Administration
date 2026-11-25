@@ -8,6 +8,13 @@
 | Entrega informe (ordinaria) | **9 sep 2027** |
 | Entrega informe (extraordinaria) | 7 oct 2027 |
 
+## 🚨 Plazo inmediato
+**Solicitud de centro de prácticas y CV — vence el domingo 29 nov 2026, 17:59 (España).**
+- Se hace desde el apartado **Mis prácticas** (menú lateral del aula de Prácticas) **y** adjuntando el **CV actualizado** en la actividad.
+- Si no se solicita en plazo y forma, **no se puede cursar la asignatura** y hay que volver a matricularla en la siguiente convocatoria.
+- La *Solicitud de reconocimiento de prácticas (RTC)* por experiencia profesional **venció el 22 nov 2026** (no se presentó). Si se hubiera pedido y denegado, habría una semana desde la notificación para pedir centro.
+- Más detalle: *Guía del estudiante* en el apartado "Paso a paso" del aula.
+
 ## Cómo funciona
 - El aula de prácticas está disponible desde el inicio con toda la información del proceso ("Paso a paso").
 - **En el 1.er cuatrimestre hay que solicitar el centro de prácticas.**
