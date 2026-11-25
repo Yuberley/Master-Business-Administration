@@ -16,7 +16,7 @@
 
 | Tema | Título | Semana | Estado | Apuntes |
 |---|---|---|---|---|
-| 1 | Conceptos clave de innovación | 1 | ⬜ pendiente | |
+| 1 | Conceptos clave de innovación | 1 | 🟨 clase vista | [clase 1](clases/2026-11-18-clase01.md) |
 | 2 | Desarrollo de mentalidad innovadora | 2 | ⬜ pendiente | |
 | 3 | Identificación de oportunidades de innovación | 3 | ⬜ pendiente | |
 | 4 | Diseño y validación de estrategia de innovación | 4 y 6 | ⬜ pendiente | |
@@ -30,7 +30,7 @@
 
 | Actividad | Pts | Entrega | Estado | Nota |
 |---|---|---|---|---|
-| Asistencia a 2 clases en directo | 1,0 (2 × 0,5) | durante el cuatrimestre | ⬜ 0/2 | |
+| Asistencia a 2 clases en directo | 1,0 (2 × 0,5) | durante el cuatrimestre | 🟨 1/2 (18 nov, por confirmar en Calificaciones) | |
 | Caso 1 | 4,0 | 17 ene 2027 17:59 | ⬜ pendiente | |
 | Caso 2 | 5,0 | 14 feb 2027 17:59 | ⬜ pendiente | |
 | Caso 3 | 5,0 | 7 mar 2027 17:59 | ⬜ pendiente | |
@@ -38,10 +38,16 @@
 **Puntos acumulados en continua:** 0 / 10
 
 ## Clases en directo
-<!-- Una línea por clase a la que asistí o vi grabada → detalle en clases/ -->
+Los **miércoles, 09:00 hora de Colombia**.
+
+| Fecha | Clase | Asistencia | Notas |
+|---|---|---|---|
+| 2026-11-18 (mié) | C1: presentación + Tema 1 | ✅ **en directo** (participé) | [nota](clases/2026-11-18-clase01.md) · [transcripción](clases/transcripciones/2026-11-18-clase01.md) |
 
 ## Recursos
-<!-- Lecturas, PDFs, enlaces útiles → archivos en recursos/ -->
+- Presentaciones de cada clase → pestaña *Documentación* del aula.
 
 ## Notas para el examen
-<!-- Temas que el profesor marcó como importantes, preguntas tipo, etc. -->
+- ⭐ **Tipos de innovación: "llevarlos a fuego, memorizados"** (novedad: disruptiva/incremental; objeto: producto, proceso, mercado, organización; origen: technology push/market pull; innovación responsable con triple criterio) → [tipos-de-innovacion](../../05-conceptos/tipos-de-innovacion.md).
+- ⭐ **Modelo del paradigma competitivo** (4 condiciones para que haya disrupción) → [paradigma-competitivo](../../05-conceptos/paradigma-competitivo.md).
+- Inventar ≠ innovar (Kodak, Motorola/Nokia, Blockbuster).

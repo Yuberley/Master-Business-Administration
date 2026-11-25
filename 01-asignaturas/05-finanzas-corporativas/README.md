@@ -16,7 +16,7 @@
 
 | Tema | Título | Semana | Estado | Apuntes |
 |---|---|---|---|---|
-| 1 | Visión estratégica de las finanzas empresariales | 1 | ⬜ pendiente | |
+| 1 | Visión estratégica de las finanzas empresariales | 1 | 🟨 clase vista | [clase 1](clases/2026-11-20-clase01.md) · [seminario I](clases/2026-11-20-clase02-seminario1.md) |
 | 2 | Análisis del balance. Indicadores clave de equilibrio | 2 | ⬜ pendiente | |
 | 3 | Análisis de la cuenta de pérdidas y ganancias | 3 | ⬜ pendiente | |
 | 4 | Otros estados financieros | 3 | ⬜ pendiente | |
@@ -41,10 +41,18 @@
 **Puntos acumulados en continua:** 0 / 10
 
 ## Clases en directo
-<!-- Una línea por clase a la que asistí o vi grabada → detalle en clases/ -->
+Los **viernes, 15:00 hora de Colombia** (algunos días hay seminario + clase).
+
+| Fecha | Clase | Asistencia | Notas |
+|---|---|---|---|
+| 2026-11-20 (vie) 15:00 | C2: **Seminario I** (temas 1–4 por encima) | grabación | [nota](clases/2026-11-20-clase02-seminario1.md) · [transcripción](clases/transcripciones/2026-11-20-clase02-seminario1.md) |
+| 2026-11-20 (vie) 16:00 | C1: presentación + Tema 1 | grabación | [nota](clases/2026-11-20-clase01.md) · [transcripción](clases/transcripciones/2026-11-20-clase01.md) |
 
 ## Recursos
 <!-- Lecturas, PDFs, enlaces útiles → archivos en recursos/ -->
 
 ## Notas para el examen
-<!-- Temas que el profesor marcó como importantes, preguntas tipo, etc. -->
+- ⭐ **Examen = caso práctico parecido a las actividades**, por ejemplo **analizar una compañía respondiendo 3 preguntas**.
+- ⭐ **Actividad 1 = analizar una empresa** → dominar análisis vertical/horizontal, intra/inter y **ratios** (liquidez, solvencia, rentabilidad, endeudamiento, eficiencia) con su interpretación. "Lo que mata a una empresa es la falta de liquidez".
+- Principios: maximizar valor, **valor del dinero en el tiempo**, riesgo-valor; **problema de agencia** y gobierno corporativo.
+- Estados financieros: el balance es una foto estática; activo = patrimonio neto + pasivo.

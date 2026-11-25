@@ -16,8 +16,8 @@
 
 | Tema | Título | Semana | Estado | Apuntes |
 |---|---|---|---|---|
-| 1 | Evolución del marketing en el contexto empresarial actual | 1 | ⬜ pendiente | |
-| 2 | Sistemas de información | 2 | ⬜ pendiente | |
+| 1 | Evolución del marketing en el contexto empresarial actual | 1 | 🟨 clase vista | [clase 1](clases/2026-11-17-clase01.md) |
+| 2 | Sistemas de información | 2 | 🟨 clase vista | [clase 2](clases/2026-11-24-clase02.md) |
 | 3 | Entendimiento del consumidor | 4 | ⬜ pendiente | |
 | 4 | Desarrollo de ventajas competitivas en marketing | 6 | ⬜ pendiente | |
 | 5 | Estrategias de posicionamiento en mercados competitivos | 8 | ⬜ pendiente | |
@@ -39,10 +39,18 @@
 **Puntos acumulados en continua:** 0 / 10
 
 ## Clases en directo
-<!-- Una línea por clase a la que asistí o vi grabada → detalle en clases/ -->
+Los **martes, 13:00 hora de Colombia**. Contacto con el profesor **solo** por el foro *Dinamización de clases*.
+
+| Fecha | Clase | Asistencia | Notas |
+|---|---|---|---|
+| 2026-11-17 (mar) | C1: presentación + Tema 1 | grabación | [nota](clases/2026-11-17-clase01.md) · [transcripción](clases/transcripciones/2026-11-17-clase01.md) |
+| 2026-11-24 (mar) | C2: Tema 2 + repaso + pautas del Caso 1 | grabación | [nota](clases/2026-11-24-clase02.md) · [transcripción](clases/transcripciones/2026-11-24-clase02.md) |
 
 ## Recursos
-<!-- Lecturas, PDFs, enlaces útiles → archivos en recursos/ -->
+- Caso 1 (21 págs.): instrucciones y vídeo en *Actividades y test*; el documento del caso lo comparte el profesor por el **foro**.
 
 ## Notas para el examen
-<!-- Temas que el profesor marcó como importantes, preguntas tipo, etc. -->
+- Examen **individual** (60 %), presencial o en línea.
+- Marketing = fenómeno **humano, social y económico** (conquistar y convencer); **3 pilares**: persona, tecnología, planeta.
+- Sistemas de información en marketing: componentes y niveles (operativo, táctico, estratégico); marketing **relacional vs. transaccional**.
+- ⚠️ **Big data NO entra** en el examen ni en los trabajos (lo dijo el profesor).

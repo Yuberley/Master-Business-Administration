@@ -16,7 +16,7 @@
 
 | Tema | Título | Semana | Estado | Apuntes |
 |---|---|---|---|---|
-| 1 | La naturaleza de la dirección estratégica y enfoques tradicionales | 1 | ⬜ pendiente | |
+| 1 | La naturaleza de la dirección estratégica y enfoques tradicionales | 1 | 🟨 clase vista | [clase 1](clases/2026-11-19-clase01.md) |
 | 2 | Herramientas tradicionales de análisis estratégico | 2 | ⬜ pendiente | |
 | 3 | Actualidad y evolución de la dirección estratégica | 4 | ⬜ pendiente | |
 | 4 | Herramientas emergentes de análisis estratégico | 6 | ⬜ pendiente | |
@@ -40,10 +40,16 @@
 **Puntos acumulados en continua:** 0 / 10
 
 ## Clases en directo
-<!-- Una línea por clase a la que asistí o vi grabada → detalle en clases/ -->
+Normalmente los **miércoles, 15:00 hora de Colombia**.
+
+| Fecha | Clase | Asistencia | Notas |
+|---|---|---|---|
+| 2026-11-19 (jue) | C1: presentación + Tema 1 | grabación | [nota](clases/2026-11-19-clase01.md) · [transcripción](clases/transcripciones/2026-11-19-clase01.md) |
 
 ## Recursos
 <!-- Lecturas, PDFs, enlaces útiles → archivos en recursos/ -->
 
 ## Notas para el examen
-<!-- Temas que el profesor marcó como importantes, preguntas tipo, etc. -->
+- ⭐ (C1, de memoria del profesor) **Una semana antes del examen se reparte un caso**; en el examen se pregunta cómo **aplicar las herramientas y conceptos del curso a ese caso** → los casos de la continua son el entrenamiento.
+- Saber diferenciar los **3 niveles de estrategia** (funcional, competitivo, corporativo) y **misión vs. visión** (la visión con elementos concretos y tangibles).
+- Lo difícil y más valorado: **implantación y gestión del cambio** (temas 8–9).

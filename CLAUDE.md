@@ -61,8 +61,9 @@ README.md                       Panel principal: estado, próximas entregas, ín
 
 El campus ofrece, por cada sesión grabada (pestaña *Clases*): grabación, **transcripción** y **resumen** descargables. Flujo:
 1. El usuario descarga la transcripción y el resumen (o "Descargar todo": zip con `.mp4`, `.vtt` y `.txt`) y los deja en `01-asignaturas/<asig>/clases/` (o en `recursos/` si es pesado). **Abrir las Clases de una sola asignatura a la vez**: todas comparten `pv.lti.unir.net/sesiones` y la herramienta muestra la última asignatura abierta en cualquier pestaña. Verificar por el sufijo del nombre de la sesión (`-ESTRA`, `-INNO`, `-ENTORNO`, `-FINANZAS`, `-SEMFIN`…).
-2. Claude crea `clases/AAAA-MM-DD-claseNN.md` con la plantilla `clase.md`, sintetizando la transcripción (no copiarla entera), enlazando conceptos en `05-conceptos/` y marcando lo que el profesor enfatice como posible examen o pista de caso.
-3. Los vídeos (`*.mp4`) no se suben a git (están en `.gitignore`); si alguna sesión no trae transcripción, transcribir localmente con faster-whisper (GPU RTX 3050 8 GB).
+2. Claude copia `.vtt` y `.txt` a `clases/transcripciones/AAAA-MM-DD-claseNN{.vtt,-resumen-unir.txt}` y genera la versión legible con `node scripts/limpiar-vtt.js <vtt> <md> "<título>"`. La fecha y hora reales de cada sesión salen del campus (pestaña Clases; las horas se muestran en hora de Colombia).
+3. Claude crea `clases/AAAA-MM-DD-claseNN.md` con la plantilla `clase.md`, sintetizando la transcripción (no copiarla entera), enlazando conceptos en `05-conceptos/` y marcando lo que el profesor enfatice como posible examen o pista de caso.
+4. Los vídeos (`*.mp4`) no se suben a git (están en `.gitignore`); si alguna sesión no trae transcripción, transcribir localmente con faster-whisper (GPU RTX 3050 8 GB).
 
 ## Campus virtual UNIR
 

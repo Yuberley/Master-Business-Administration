@@ -23,7 +23,8 @@ Los conceptos marcados *(previsto)* aparecen en el temario y aún no tienen nota
 - Proceso de jerarquía analítica (AHP) *(previsto)* — Estratégica T7
 
 ## Innovación
-- Tipos de innovación *(previsto)* — Innovación T1
+- [Tipos de innovación](tipos-de-innovacion.md) — Innovación T1 ⭐ examen
+- [Modelo del paradigma competitivo](paradigma-competitivo.md) — Innovación T1 ⭐ examen
 - Design Thinking *(previsto)* — Innovación T3
 - Innovación abierta vs. cerrada *(previsto)* — Innovación T4
 - Lean Startup *(previsto)* — Innovación T4

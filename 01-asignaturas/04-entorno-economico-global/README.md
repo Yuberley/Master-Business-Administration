@@ -16,7 +16,7 @@
 
 | Tema | Título | Semana | Estado | Apuntes |
 |---|---|---|---|---|
-| 1 | Fundamentos de la economía global y su contexto geopolítico | 1–2 | ⬜ pendiente | |
+| 1 | Fundamentos de la economía global y su contexto geopolítico | 1–2 | 🟨 clase vista | [clase 1](clases/2026-11-20-clase01.md) |
 | 2 | Análisis del entorno económico global y evaluación de riesgos | 4 | ⬜ pendiente | |
 | 3 | Impacto de las nuevas tecnologías y tendencias en la economía global | 8 | ⬜ pendiente | |
 | 4 | Estrategia empresarial y competitividad en el contexto internacional | 10 | ⬜ pendiente | |
@@ -34,10 +34,16 @@
 **Puntos acumulados en continua:** 0 / 10
 
 ## Clases en directo
-<!-- Una línea por clase a la que asistí o vi grabada → detalle en clases/ -->
+**09:00 hora de Colombia**.
+
+| Fecha | Clase | Asistencia | Notas |
+|---|---|---|---|
+| 2026-11-20 (vie) | C1: presentación + Tema 1 | grabación | [nota](clases/2026-11-20-clase01.md) · [transcripción](clases/transcripciones/2026-11-20-clase01.md) |
 
 ## Recursos
-<!-- Lecturas, PDFs, enlaces útiles → archivos en recursos/ -->
+- **Política de uso de IA de UNIR** (en la plataforma): se permite, pero **hay que declararlo**.
 
 ## Notas para el examen
-<!-- Temas que el profesor marcó como importantes, preguntas tipo, etc. -->
+- Herramientas anunciadas: **PESTEL**, prospectiva y escenarios, **análisis de sensibilidad**, **simulación Montecarlo** para riesgos en mercados emergentes, **estrategias de entrada a mercados**.
+- Contexto: pandemia, transición de poder EE. UU.–China–Rusia, proteccionismo, **desglobalización**, masificación de la IA y sus riesgos.
+- La continua incluye un **caso final tipo Harvard** (se publica cerca del final).
