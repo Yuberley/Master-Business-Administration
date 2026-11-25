@@ -76,4 +76,6 @@ Calendario completo de entregas y fechas clave → [calendario-academico.md](00-
 - **Caso / actividad** → `casos/caso-N/README.md` + borradores y entrega en la misma carpeta (plantilla `caso.md`).
 - **PDFs y lecturas** → `recursos/` de la asignatura.
 - **Concepto que aparece en varias asignaturas** → `05-conceptos/`.
+- **Al abrir una sesión** en esta carpeta, un aviso automático muestra las entregas de los próximos 7 días y los pendientes.
+- **Al terminar**, escribe **`/cierre`** (o "ya terminé por hoy"): se actualizan bitácora, estados y README, y se sube todo a GitHub.
 - Basta con pedirle a Claude: *"añade mis notas de la clase 2 de Estratégica"*, *"crea el caso 1 de Marketing con este enunciado"*, *"actualiza el campus"*… Las reglas están en [CLAUDE.md](CLAUDE.md).

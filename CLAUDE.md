@@ -41,6 +41,10 @@ README.md                       Panel principal: estado, próximas entregas, ín
 
 ## Protocolo de sesión (seguirlo siempre que se trabaje en este repo)
 
+**Automatizaciones del repo** (`.claude/`):
+- **Hook `SessionStart`** (`.claude/hooks/aviso-inicio.js`, registrado en `.claude/settings.json`): al abrir cualquier sesión en esta carpeta lee el README y avisa de las entregas pendientes (⬜) que vencen en ≤ 7 días, la sección Urgente, los pendientes abiertos y si falta la bitácora de la semana. Depende del formato de la tabla "🔥 Próximas entregas" (`| 13 dic 2026 | asignatura | actividad | pts | ⬜/✅ |`): no cambiarlo.
+- **Comando `/cierre`** (`.claude/skills/cierre/SKILL.md`): bitácora, estados, README, conceptos, commit y push. Úsalo también cuando el usuario diga que terminó por hoy.
+
 **Al empezar una sesión** relacionada con el MBA:
 1. Leer la sección "🚨 Urgente", "🔥 Próximas entregas" y "✅ Pendientes" del `README.md`, y la bitácora de la semana actual en `07-bitacora/`.
 2. Si hay una entrega que vence en ≤ 7 días y no está marcada como hecha, avisar al usuario al principio.
@@ -48,7 +52,7 @@ README.md                       Panel principal: estado, próximas entregas, ín
 
 **Durante la sesión:** todo material nuevo (apuntes, clases, enunciados, entregas, feedback, PDFs) se archiva según "Al añadir información nueva".
 
-**Al cerrar una sesión con cambios:**
+**Al cerrar una sesión con cambios** (lo hace `/cierre`):
 1. Añadir una línea en la sección "Hecho" de la bitácora de la semana (fecha + qué se hizo).
 2. Actualizar estados (temas ✅, casos entregados, puntos de continua) en la ficha de la asignatura y en el `README.md`; mover lo terminado fuera de "Pendientes".
 3. Proponer al usuario hacer commit y `git push` (remoto: `origin` → github.com/Yuberley/Master-Business-Administration, privado), con mensaje en español.

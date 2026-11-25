@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"$CLAUDE_PROJECT_DIR/.claude/hooks/aviso-inicio.js\"",
+            "timeout": 15,
+            "statusMessage": "Revisando entregas del MBA..."
+          }
+        ]
+      }
+    ]
+  }
+}
