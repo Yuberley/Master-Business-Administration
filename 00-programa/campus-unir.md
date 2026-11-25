@@ -26,7 +26,11 @@
 | Programación semanal | Calendario de temas, clases y actividades (LTI) — copiada en `programacion-semanal.md` de cada asignatura |
 | Temario | Manual / material de estudio por tema (LTI) |
 | Recursos audiovisuales | Vídeos complementarios (LTI) |
-| Clases | Clases en directo y grabaciones (LTI, `pv.lti.unir.net/sesiones`). Cada sesión grabada tiene **Ver grabación** y **Descargas → Descargar grabación / transcripción / resumen / todo** |
+| Clases | Clases en directo y grabaciones (LTI, `pv.lti.unir.net/sesiones`). Cada sesión grabada tiene **Ver grabación** y **Descargas → Descargar grabación / transcripción / resumen / todo** ("Descargar todo" = zip con `.mp4` + `.vtt` transcripción + `.txt` resumen) |
+
+> ⚠️ **Las "Clases" de todas las asignaturas comparten la misma dirección (`pv.lti.unir.net/sesiones`) y la herramienta solo recuerda la última asignatura abierta.** Si tienes la pestaña de Finanzas abierta y luego abres Entorno en otra, al volver a Finanzas (o recargarla) verás y descargarás las clases de **Entorno**. Comprobado el 2026-11-25. **Regla:** abrir las Clases de **una asignatura a la vez** y, antes de descargar, confirmar que el nombre de la sesión (`…-ESTRA`, `-INNO`, `-MKT…`, `-ENTORNO`, `-FINANZAS`, `-SEMFIN`) corresponde a la asignatura.
+>
+> Códigos de sesión vistos: `ESTRA` (Estratégica), `INNO` (Innovación), `ENTORNO` (Entorno Económico Global), `FINANZAS` (clase de Finanzas), `SEMFIN` (seminario de Finanzas). Finanzas tiene clases **y** seminarios: el mismo día puede haber dos grabaciones.
 | Foros | Foros de la asignatura |
 | Actividades y test | Enunciados y entregas de los casos, tests |
 | Documentación | Carpetas con documentos de la asignatura |
