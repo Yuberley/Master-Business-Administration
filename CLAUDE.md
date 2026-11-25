@@ -51,7 +51,7 @@ README.md                       Panel principal: estado, próximas entregas, ín
 **Al cerrar una sesión con cambios:**
 1. Añadir una línea en la sección "Hecho" de la bitácora de la semana (fecha + qué se hizo).
 2. Actualizar estados (temas ✅, casos entregados, puntos de continua) en la ficha de la asignatura y en el `README.md`; mover lo terminado fuera de "Pendientes".
-3. Proponer al usuario hacer commit y `git push` (remoto: `origin` → github.com/Yuberley/mba-unir, privado), con mensaje en español.
+3. Proponer al usuario hacer commit y `git push` (remoto: `origin` → github.com/Yuberley/Master-Business-Administration, privado), con mensaje en español.
 
 ## Ingesta de clases grabadas
 
@@ -67,6 +67,10 @@ El campus ofrece, por cada sesión grabada (pestaña *Clases*): grabación, **tr
 - La sesión está iniciada en el **Chrome del usuario** (usar la extensión Claude in Chrome); el navegador integrado de la app no tiene la sesión.
 - La "Programación semanal" de cada asignatura es una herramienta LTI que se lee abriendo directamente `https://campusvirtual.postgrados.unir.net/mod/lti/launch.php?id=<ID>` y mostrando las filas ocultas (todas las semanas están en el DOM).
 - Nunca introducir credenciales, enviar entregas ni responder encuestas en el campus en nombre del usuario.
+
+## Equipo de trabajo
+
+Los casos se hacen en equipo: **G004** (Mario Antonio Monzón Frías, Derly Xiomara Díaz Correa, Vanessa Tafur Restrepo y el usuario). Detalle, representantes y acuerdos en `00-programa/equipo-g004.md`. Al registrar un caso, anotar el reparto de tareas del equipo. Nunca escribir ni enviar mensajes a los compañeros en nombre del usuario sin su confirmación explícita.
 
 ## Sistema de evaluación (resumen)
 

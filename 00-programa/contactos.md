@@ -26,4 +26,5 @@
 - **Teléfonos (campus):** España 941 610 025 · Colombia +57 601 7056864 · Ecuador +593 958678566 · México +52 554 160 7978.
 
 ## Compañeros / grupos de estudio
-<!-- Añadir aquí compañeros de clase, grupos de WhatsApp/Teams, etc. -->
+- **Equipo de trabajo G004** (casos en grupo): Mario Antonio Monzón Frías · Derly Xiomara Díaz Correa · Vanessa Tafur Restrepo → ver [equipo-g004.md](equipo-g004.md)
+<!-- Añadir aquí otros compañeros, grupos de WhatsApp/Teams, etc. -->

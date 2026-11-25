@@ -1,7 +1,7 @@
 # MBA — UNIR · Base de conocimiento
 
 **Máster Universitario en Dirección y Administración de Empresas (MBA)** · UNIR · Plan 2025 · Edición octubre 2026 (PER 18403) · 60 ECTS
-Campus: https://campusvirtual.postgrados.unir.net/my/ · Mentora: Lizeth Elena Tamara Hoyos
+Campus: [Mi espacio](https://campusvirtual.unir.net/p/home) · [Aulas](https://campusvirtual.postgrados.unir.net/my/) · Mentora: Lizeth Elena Tamara Hoyos · Equipo: [G004](00-programa/equipo-g004.md)
 
 > Última actualización: 2026-11-25 · Semana 2 del 1.er cuatrimestre
 
@@ -14,7 +14,7 @@ Campus: https://campusvirtual.postgrados.unir.net/my/ · Mentora: Lizeth Elena T
 | Fecha (17:59 España) | Asignatura | Actividad | Pts | Estado |
 |---|---|---|---|---|
 | **29 nov 2026** | Prácticas | Solicitud de centro de prácticas y CV | — | ⬜ |
-| 30 nov 2026 | Las 5 asignaturas del 1Q | Representante de equipo (solo si eres el representante de tu equipo: formulario con nombre y equipo) | — | ⬜ |
+| 30 nov 2026 | Las 5 asignaturas del 1Q | Representante de equipo (lo entrega el representante del equipo G004 en cada asignatura) | — | ⬜ |
 | **13 dic 2026** | Dirección Estratégica | Caso 1 | 4,0 | ⬜ |
 | **13 dic 2026** | Dirección de Marketing | Caso 1 | 4,0 | ⬜ |
 | **20 dic 2026** | Finanzas Corporativas | Caso 1 | 4,0 | ⬜ |
@@ -51,7 +51,8 @@ Calendario completo de entregas y fechas clave → [calendario-academico.md](00-
 ## ✅ Pendientes (backlog)
 - [ ] **Solicitar centro de prácticas + CV antes del 29 nov** → [Prácticas](03-practicas/README.md)
 - [ ] Completar documentación de matrícula pendiente (MBA y "Continuing Education Certificate in Leadership")
-- [ ] Averiguar cómo se forman los equipos de cada asignatura (hay entrega "Representante de equipo") — ¿los casos son en grupo?
+- [ ] Contactar al **equipo G004** y acordar representantes por asignatura antes del 30 nov → [equipo-g004.md](00-programa/equipo-g004.md)
+- [ ] Descargar y leer la *Normativa de trabajo en equipo* (Aula de Información General)
 - [ ] Elegir tema del TFM y enviar solicitud → [TFM](02-tfm/README.md)
 - [ ] Asistir a 2 clases en directo por asignatura (0,5 pts c/u)
 - [ ] Confirmar con la mentora la programación del programa Fintech (muestra contenido de RR. HH.)
@@ -60,7 +61,7 @@ Calendario completo de entregas y fechas clave → [calendario-academico.md](00-
 
 | Carpeta | Contenido |
 |---|---|
-| [00-programa](00-programa/) | [Plan de estudios](00-programa/plan-de-estudios.md) · [Calendario](00-programa/calendario-academico.md) · [Evaluación](00-programa/evaluacion.md) · [Contactos](00-programa/contactos.md) · [Campus](00-programa/campus-unir.md) |
+| [00-programa](00-programa/) | [Plan de estudios](00-programa/plan-de-estudios.md) · [Calendario](00-programa/calendario-academico.md) · [Evaluación](00-programa/evaluacion.md) · [Equipo G004](00-programa/equipo-g004.md) · [Contactos](00-programa/contactos.md) · [Campus](00-programa/campus-unir.md) |
 | [01-asignaturas](01-asignaturas/) | Una carpeta por asignatura: ficha, programación, `temas/`, `clases/`, `casos/`, `recursos/` |
 | [02-tfm](02-tfm/README.md) | Trabajo Fin de Máster |
 | [03-practicas](03-practicas/README.md) | Prácticas externas |

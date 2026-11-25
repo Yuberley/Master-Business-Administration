@@ -3,6 +3,8 @@ asignatura:
 actividad: Caso N
 puntos: <!-- 4,0 / 5,0 -->
 entrega: <!-- AAAA-MM-DD 17:59 (España) -->
+equipo: G004
+representante: <!-- quién entrega en esta asignatura -->
 estado: pendiente <!-- pendiente | en curso | entregado | calificado -->
 nota: <!-- x/10 cuando llegue -->
 ---
@@ -19,6 +21,14 @@ nota: <!-- x/10 cuando llegue -->
 
 ## Extensión y formato exigidos
 -
+
+## Reparto en el equipo G004
+| Integrante | Parte asignada | Estado |
+|---|---|---|
+| Mario | | |
+| Derly | | |
+| Yeferson (yo) | | |
+| Vanessa | | |
 
 ## Plan de trabajo
 - [ ] Leer el caso y la rúbrica

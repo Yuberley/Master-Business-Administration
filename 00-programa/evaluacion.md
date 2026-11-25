@@ -26,7 +26,7 @@ Excepción: **Entorno Económico Global** (3 ECTS) → Asistencia (1,0) + Caso 1
 
 ## Metodología de los casos
 
-Cada caso sigue un ciclo de ~3 semanas con dos clases en directo:
+Los casos se resuelven **en equipo** (mi equipo: [G004](equipo-g004.md)); cada asignatura tiene un representante del equipo. Reglas detalladas en la *Normativa de trabajo en equipo* (Aula de Información General). Cada caso sigue un ciclo de ~3 semanas con dos clases en directo:
 1. **Diagnóstico estratégico del caso** (clase de 90'): se presenta y analiza el caso.
 2. Estudio y trabajo individual → **entrega**.
 3. **Debate en comité de dirección** del caso (clase de 60').
