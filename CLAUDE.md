@@ -55,7 +55,7 @@ README.md                       Panel principal: estado, próximas entregas, ín
 **Al cerrar una sesión con cambios** (lo hace `/cierre`):
 1. Añadir una línea en la sección "Hecho" de la bitácora de la semana (fecha + qué se hizo).
 2. Actualizar estados (temas ✅, casos entregados, puntos de continua) en la ficha de la asignatura y en el `README.md`; mover lo terminado fuera de "Pendientes".
-3. Proponer al usuario hacer commit y `git push` (remoto: `origin` → github.com/Yuberley/Master-Business-Administration, privado), con mensaje en español.
+3. `git fetch`, commit convencional en español **sin Co-Authored-By ni atribución de IA**, y `git push` (remoto: `origin` → github.com/Yuberley/Master-Business-Administration, privado).
 
 ## Ingesta de clases grabadas
 

@@ -31,7 +31,8 @@ Objetivo: que nada de lo trabajado en esta sesión se pierda y que la próxima s
 
 6. **Commit y push:**
    - `git add -A`, revisa con `git status --short` que no entren vídeos, audios ni archivos personales sensibles (el `.gitignore` ya excluye vídeo/audio).
-   - Commit con mensaje en español: primera línea resumida (≤ 72 caracteres) + viñetas, terminando con la línea de co-autoría que indique el sistema.
+   - `git fetch` antes de hacer commit/push; si `origin/main` va por delante, integrarlo con merge commit.
+   - Commit **convencional** en español (`docs(innovacion): …`, `feat: …`), primera línea ≤ 72 caracteres + viñetas, **sin Co-Authored-By ni atribución de IA**.
    - `git push` a `origin` (github.com/Yuberley/Master-Business-Administration, privado). El usuario ya autorizó el commit y push al invocar /cierre.
 
 7. **Resumen final al usuario** (breve):
