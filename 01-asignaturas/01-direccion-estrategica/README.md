@@ -17,7 +17,7 @@
 | Tema | Título | Semana | Estado | Apuntes |
 |---|---|---|---|---|
 | 1 | La naturaleza de la dirección estratégica y enfoques tradicionales | 1 | 🟨 clase vista | [clase 1](clases/2026-11-19-clase01.md) |
-| 2 | Herramientas tradicionales de análisis estratégico | 2 | ⬜ pendiente | |
+| 2 | Herramientas tradicionales de análisis estratégico | 2 | 🟨 clase vista | [clase 2](clases/2026-11-25-clase02.md) |
 | 3 | Actualidad y evolución de la dirección estratégica | 4 | ⬜ pendiente | |
 | 4 | Herramientas emergentes de análisis estratégico | 6 | ⬜ pendiente | |
 | 5 | Herramientas tradicionales de generación de opciones estratégicas | 8 | ⬜ pendiente | |
@@ -32,7 +32,7 @@
 
 | Actividad | Pts | Entrega | Estado | Nota |
 |---|---|---|---|---|
-| Asistencia a 2 clases en directo | 1,0 (2 × 0,5) | durante el cuatrimestre | ⬜ 0/2 | |
+| Asistencia a 2 clases en directo | 1,0 (2 × 0,5) | durante el cuatrimestre | 🟨 1/2 (25 nov, por confirmar en Calificaciones) | |
 | Caso 1 | 4,0 | 13 dic 2026 17:59 | ⬜ pendiente | |
 | Caso 2 | 5,0 | 31 ene 2027 17:59 | ⬜ pendiente | |
 | Caso 3 | 5,0 | 28 feb 2027 17:59 | ⬜ pendiente | |
@@ -45,6 +45,7 @@ Normalmente los **miércoles, 15:00 hora de Colombia**.
 | Fecha | Clase | Asistencia | Notas |
 |---|---|---|---|
 | 2026-11-19 (jue) | C1: presentación + Tema 1 | grabación | [nota](clases/2026-11-19-clase01.md) · [transcripción](clases/transcripciones/2026-11-19-clase01.md) |
+| 2026-11-25 (mié) | C2–C3: Tema 2 + repaso Bloque I | ✅ **en directo** | [nota](clases/2026-11-25-clase02.md) · [transcripción](clases/transcripciones/2026-11-25-clase02.md) |
 
 ## Recursos
 <!-- Lecturas, PDFs, enlaces útiles → archivos en recursos/ -->
@@ -53,3 +54,4 @@ Normalmente los **miércoles, 15:00 hora de Colombia**.
 - ⭐ (C1, de memoria del profesor) **Una semana antes del examen se reparte un caso**; en el examen se pregunta cómo **aplicar las herramientas y conceptos del curso a ese caso** → los casos de la continua son el entrenamiento.
 - Saber diferenciar los **3 niveles de estrategia** (funcional, competitivo, corporativo) y **misión vs. visión** (la visión con elementos concretos y tangibles).
 - Lo difícil y más valorado: **implantación y gestión del cambio** (temas 8–9).
+- Tema 2: orden **PESTEL → 5+2 fuerzas → diamante/grupos → análisis interno (cadena de valor, recursos y capacidades) → DAFO → CAME**. El DAFO cabe en **1 página**; del CAME se priorizan **máximo 3 estrategias**. Un recurso da ventaja si es escaso, relevante, sostenible y de la organización.
