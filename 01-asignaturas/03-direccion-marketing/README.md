@@ -48,6 +48,8 @@ Los **martes, 13:00 hora de Colombia**. Contacto con el profesor **solo** por el
 
 ## Recursos
 - Caso 1 (The Wombat Company): **solo vídeo** (entrevista al CEO) + Word de instrucciones; no hay documento de 21 págs. (lo aclaró el profesor en el foro el 24 nov). Ver [ficha del caso](casos/caso-1/README.md).
+- [Diapositivas del Tema 2 — Sistemas de información](recursos/tema-02-sistemas-de-informacion-diapositivas.pdf) (foro, 24 nov).
+- [Caso no evaluativo "Juego Mi Big Data"](recursos/caso-no-evaluativo-juego-mi-big-data.pdf) (foro, 24 nov): práctica voluntaria de segmentación; no puntúa.
 
 ## Notas para el examen
 - Examen **individual** (60 %), presencial o en línea.

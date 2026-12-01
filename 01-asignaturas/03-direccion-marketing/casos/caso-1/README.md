@@ -17,7 +17,7 @@ nota:
 - ⚠️ **El caso solo existe en vídeo**: una entrevista a Juan Martínez Nájera, CEO de The Wombat Company, una agencia española de marketing digital. **No hay documento de 21 páginas**: el profesor lo aclaró en el foro, aunque varios alumnos siguen pidiéndolo.
 - Vídeo: en *Actividades y test › Caso 1* (enlace "Vídeo") y en el foro. No se puede descargar; hay que verlo en el campus.
 - Instrucciones (versión del foro): [caso-1-the-wombat-company-instrucciones-foro.docx](caso-1-the-wombat-company-instrucciones-foro.docx).
-- En *Actividades y test* hay otra versión de las instrucciones (`NOV_Actividad 1_Caso The Wombat Company_JOV.docx`), distinta de la del foro. Pendiente de descargar y comparar.
+- Instrucciones (versión de *Actividades y test*): [caso-1-the-wombat-company-instrucciones-actividad.docx](caso-1-the-wombat-company-instrucciones-actividad.docx). **El texto es idéntico** al de la versión del foro; solo cambia el formato.
 
 ## Enunciado
 Sois el equipo directivo responsable del crecimiento de The Wombat Company en **un país a elegir: España, México o Colombia**.
