@@ -10,6 +10,7 @@
 | 22 oct – 15 nov 2026 | Inicio docencia "Experiencia UNIR" (onboarding) |
 | **16 nov 2026** | **Inicio asignaturas 1.er cuatrimestre** (Asig. 1–5) |
 | 21 dic 2026 – 10 ene 2027 | Repaso / no lectivo (Navidad) |
+| **15 feb 2027** | Cierre del formulario de propuesta de TFE (aula TFM › Gestión de Trabajo Final; aviso de la mentora, 1 dic 2026) |
 | 22 mar – 4 abr 2027 | Repaso / no lectivo (Semana Santa) |
 | 5–9 abr 2027 | Semana 16: semana de exámenes (según programación de las asignaturas) |
 | **9–11 abr 2027** | **Exámenes 1.er cuatrimestre** (convocatoria ordinaria) |

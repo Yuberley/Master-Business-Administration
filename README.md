@@ -3,7 +3,7 @@
 **Máster Universitario en Dirección y Administración de Empresas (MBA)** · UNIR · Plan 2025 · Edición octubre 2026 (PER 18403) · 60 ECTS
 Campus: [Mi espacio](https://campusvirtual.unir.net/p/home) · [Aulas](https://campusvirtual.postgrados.unir.net/my/) · Mentora: Lizeth Elena Tamara Hoyos · Equipo: [G004](00-programa/equipo-g004.md)
 
-> Última actualización: 2026-11-30 · Semana 3 del 1.er cuatrimestre
+> Última actualización: 2026-12-01 · Semana 3 del 1.er cuatrimestre
 
 ## 🚨 Urgente
 - **Matrícula con documentación pendiente** (MBA) — revisar en *Mi espacio › Documentación de matrícula*.
@@ -20,6 +20,7 @@ Campus: [Mi espacio](https://campusvirtual.unir.net/p/home) · [Aulas](https://c
 | 17 ene 2027 | Dirección de la Innovación | Caso 1 | 4,0 | ⬜ |
 | 17 ene 2027 | Entorno Económico Global | Caso 1 | 5,0 | ⬜ |
 | 31 ene 2027 | Estratégica · Marketing | Caso 2 | 5,0 | ⬜ |
+| 15 feb 2027 | TFM | Formulario de propuesta de tema (aula TFM › Gestión de Trabajo Final) | — | ⬜ |
 
 Calendario completo de entregas y fechas clave → [calendario-academico.md](00-programa/calendario-academico.md)
 
@@ -51,7 +52,7 @@ Calendario completo de entregas y fechas clave → [calendario-academico.md](00-
 - [ ] Prácticas: esperar el gestor asignado por UNIR (solicitud enviada el 30 nov) → [Prácticas](03-practicas/README.md)
 - [ ] Completar documentación de matrícula pendiente (MBA y "Continuing Education Certificate in Leadership")
 - [ ] Descargar y leer la *Normativa de trabajo en equipo* (Aula de Información General)
-- [ ] Elegir tema del TFM y enviar solicitud → [TFM](02-tfm/README.md)
+- [ ] Elegir tema del TFM y enviar el formulario de propuesta (abierto hasta el **15 feb 2027**) → [TFM](02-tfm/README.md)
 - [ ] Asistir a 2 clases en directo por asignatura (0,5 pts c/u). Llevo: Innovación 2/2 ✅ · Estratégica 1/2 · Marketing 0/2 · Entorno 1/2 · Finanzas 1/2
 - [ ] Ver el vídeo del **Caso 1 de Marketing** (The Wombat Company; no hay documento escrito) y leer las instrucciones antes de la clase del 1 dic
 - [ ] Leer la **política de uso de IA de UNIR** (el uso de IA en las entregas hay que declararlo)
