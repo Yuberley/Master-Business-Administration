@@ -6,14 +6,13 @@ Campus: [Mi espacio](https://campusvirtual.unir.net/p/home) · [Aulas](https://c
 > Última actualización: 2026-11-30 · Semana 3 del 1.er cuatrimestre
 
 ## 🚨 Urgente
-- **Solicitud de centro de prácticas y CV — VENCIDA (29 nov 17:59), sin hacer.** El formulario sigue abierto el 30 nov: aula de Prácticas › *Mis prácticas* › *Iniciar solicitud* (el CV se adjunta en ese mismo formulario). Enviarla cuanto antes; si no se acepta fuera de plazo, **no se puede cursar Prácticas**.
 - **Matrícula con documentación pendiente** (MBA) — revisar en *Mi espacio › Documentación de matrícula*.
 
 ## 🔥 Próximas entregas
 
 | Fecha (17:59 España) | Asignatura | Actividad | Pts | Estado |
 |---|---|---|---|---|
-| **29 nov 2026** | Prácticas | Solicitud de centro de prácticas y CV (vencida; formulario aún abierto) | — | ⬜ |
+| 29 nov 2026 | Prácticas | Solicitud de centro de prácticas y CV (enviada el 30 nov, fuera de plazo) | — | ✅ |
 | 30 nov 2026 | Las 5 asignaturas del 1Q | Representante de equipo (yo: Finanzas; el resto, otros miembros del G004) | — | ✅ |
 | **13 dic 2026** | Dirección Estratégica | Caso 1 | 4,0 | ⬜ |
 | **13 dic 2026** | Dirección de Marketing | Caso 1 | 4,0 | ⬜ |
@@ -49,7 +48,7 @@ Calendario completo de entregas y fechas clave → [calendario-academico.md](00-
 - [Microcredencial en Simulación Estratégica Empresarial con IA](04-programas-complementarios/microcredencial-simulacion-estrategica-ia/README.md) — hasta 11 jul 2027
 
 ## ✅ Pendientes (backlog)
-- [ ] **Solicitar centro de prácticas + CV (vencido 29 nov; formulario aún abierto en *Mis prácticas*)** → [Prácticas](03-practicas/README.md)
+- [ ] Prácticas: esperar el gestor asignado por UNIR (solicitud enviada el 30 nov) → [Prácticas](03-practicas/README.md)
 - [ ] Completar documentación de matrícula pendiente (MBA y "Continuing Education Certificate in Leadership")
 - [ ] Descargar y leer la *Normativa de trabajo en equipo* (Aula de Información General)
 - [ ] Elegir tema del TFM y enviar solicitud → [TFM](02-tfm/README.md)
