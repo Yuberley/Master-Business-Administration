@@ -34,6 +34,7 @@ Referencia del proceso:
 - [x] Decidir: hacer prácticas vs. solicitar reconocimiento por experiencia (prácticas; el RTC venció sin pedirlo)
 - [x] Solicitar centro de prácticas (enviada 30 nov 2026; curriculares, online, media jornada mañana)
 - [ ] Gestor asignado: _______
+- [x] CV orientado a gestión listo (30 nov 2026): `CV_Yuberley_Guerrero_MBA.pdf` en *CV Knowledge source* (fuente editable: el `.html` de al lado). Enviarlo al gestor cuando contacte; la solicitud se envió con el CV general.
 - [ ] Centro asignado: _______ · Tutor externo: _______ · Tutor UNIR: _______
 - [ ] Convenio / documentación firmada (`documentos/`)
 - [ ] Realización de las prácticas (horas: ___)
