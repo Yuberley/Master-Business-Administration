@@ -17,7 +17,7 @@
 | Tema | Título | Semana | Estado | Apuntes |
 |---|---|---|---|---|
 | 1 | Visión estratégica de las finanzas empresariales | 1 | 🟨 clase vista | [clase 1](clases/2026-11-20-clase01.md) · [seminario I](clases/2026-11-20-clase02-seminario1.md) |
-| 2 | Análisis del balance. Indicadores clave de equilibrio | 2 | ⬜ pendiente | |
+| 2 | Análisis del balance. Indicadores clave de equilibrio | 2 | 🟨 clase vista | [clase 3](clases/2026-11-27-clase03.md) |
 | 3 | Análisis de la cuenta de pérdidas y ganancias | 3 | ⬜ pendiente | |
 | 4 | Otros estados financieros | 3 | ⬜ pendiente | |
 | 5 | Estrategia y análisis de las inversiones productivas | 5 | ⬜ pendiente | |
@@ -33,7 +33,7 @@
 
 | Actividad | Pts | Entrega | Estado | Nota |
 |---|---|---|---|---|
-| Asistencia a 2 clases en directo | 1,0 (2 × 0,5) | durante el cuatrimestre | ⬜ 0/2 | |
+| Asistencia a 2 clases en directo | 1,0 (2 × 0,5) | durante el cuatrimestre | 🟨 1/2 (27 nov, por confirmar en Calificaciones) | |
 | Caso 1 | 4,0 | 20 dic 2026 17:59 | ⬜ pendiente | |
 | Caso 2 | 5,0 | 7 feb 2027 17:59 | ⬜ pendiente | |
 | Caso 3 | 5,0 | 28 feb 2027 17:59 | ⬜ pendiente | |
@@ -47,6 +47,7 @@ Los **viernes, 15:00 hora de Colombia** (algunos días hay seminario + clase).
 |---|---|---|---|
 | 2026-11-20 (vie) 15:00 | C2: **Seminario I** (temas 1–4 por encima) | grabación | [nota](clases/2026-11-20-clase02-seminario1.md) · [transcripción](clases/transcripciones/2026-11-20-clase02-seminario1.md) |
 | 2026-11-20 (vie) 16:00 | C1: presentación + Tema 1 | grabación | [nota](clases/2026-11-20-clase01.md) · [transcripción](clases/transcripciones/2026-11-20-clase01.md) |
+| 2026-11-27 (vie) 15:00 | C3: Tema 2 (balance, fondo de maniobra, ratios, NOF) | ✅ **en directo** | [nota](clases/2026-11-27-clase03.md) · [transcripción](clases/transcripciones/2026-11-27-clase03.md) |
 
 ## Recursos
 <!-- Lecturas, PDFs, enlaces útiles → archivos en recursos/ -->
@@ -56,3 +57,5 @@ Los **viernes, 15:00 hora de Colombia** (algunos días hay seminario + clase).
 - ⭐ **Actividad 1 = analizar una empresa** → dominar análisis vertical/horizontal, intra/inter y **ratios** (liquidez, solvencia, rentabilidad, endeudamiento, eficiencia) con su interpretación. "Lo que mata a una empresa es la falta de liquidez".
 - Principios: maximizar valor, **valor del dinero en el tiempo**, riesgo-valor; **problema de agencia** y gobierno corporativo.
 - Estados financieros: el balance es una foto estática; activo = patrimonio neto + pasivo.
+
+- ⭐ Secuencia de análisis del balance: vertical y horizontal → fondo de maniobra (estructura) → ratios de liquidez y endeudamiento → NOF. Regla de oro: activo a largo plazo con deuda a largo plazo. Ver [clase 3](clases/2026-11-27-clase03.md).

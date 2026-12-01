@@ -40,7 +40,10 @@ Los conceptos marcados *(previsto)* aparecen en el temario y aún no tienen nota
 
 ## Finanzas
 - Balance y masas patrimoniales *(previsto)* — Finanzas T2
-- Ratios de liquidez, solvencia y endeudamiento *(previsto)* — Finanzas T2
+- [Análisis vertical y horizontal](analisis-vertical-horizontal.md) — Finanzas T1–T2 ⭐ Caso 1
+- [Ratios financieros (liquidez y endeudamiento)](ratios-financieros.md) — Finanzas T1–T2 ⭐ Caso 1
+- [Fondo de maniobra](fondo-de-maniobra.md) — Finanzas T2 ⭐ Caso 1
+- [Necesidades operativas de fondos (NOF)](necesidades-operativas-de-fondos.md) — Finanzas T2 ⭐ Caso 1
 - Cuenta de pérdidas y ganancias / EBITDA *(previsto)* — Finanzas T3
 - Estado de flujos de efectivo *(previsto)* — Finanzas T4
 - VAN y TIR *(previsto)* — Finanzas T5
