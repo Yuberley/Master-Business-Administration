@@ -32,7 +32,7 @@
 | Actividad | Pts | Entrega | Estado | Nota |
 |---|---|---|---|---|
 | Asistencia a 2 clases en directo | 1,0 (2 × 0,5) | durante el cuatrimestre | ⬜ 0/2 | |
-| Caso 1 | 4,0 | 13 dic 2026 17:59 | ⬜ pendiente | |
+| [Caso 1](casos/caso-1/README.md) — The Wombat Company | 4,0 | 13 dic 2026 17:59 | ⬜ pendiente | |
 | Caso 2 | 5,0 | 31 ene 2027 17:59 | ⬜ pendiente | |
 | Caso 3 | 5,0 | 21 feb 2027 17:59 | ⬜ pendiente | |
 
@@ -47,7 +47,7 @@ Los **martes, 13:00 hora de Colombia**. Contacto con el profesor **solo** por el
 | 2026-11-24 (mar) | C2: Tema 2 + repaso + pautas del Caso 1 | grabación | [nota](clases/2026-11-24-clase02.md) · [transcripción](clases/transcripciones/2026-11-24-clase02.md) |
 
 ## Recursos
-- Caso 1 (21 págs.): instrucciones y vídeo en *Actividades y test*; el documento del caso lo comparte el profesor por el **foro**.
+- Caso 1 (The Wombat Company): **solo vídeo** (entrevista al CEO) + Word de instrucciones; no hay documento de 21 págs. (lo aclaró el profesor en el foro el 24 nov). Ver [ficha del caso](casos/caso-1/README.md).
 
 ## Notas para el examen
 - Examen **individual** (60 %), presencial o en línea.
