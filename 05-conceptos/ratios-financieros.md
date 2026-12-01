@@ -22,7 +22,7 @@ Funcionan como un filtro: cada uno quita la partida menos líquida del anterior.
 
 ## Endeudamiento: ¿cuánto depende de la deuda?
 - **Endeudamiento total** = pasivo total / activo total. Indica qué parte de cada dólar invertido viene de deuda.
-- **Coeficiente de apalancamiento** = deuda financiera con coste / patrimonio neto. Solo cuenta la deuda que paga intereses (bancos, bonos), no a los proveedores.
+- **Coeficiente de apalancamiento** = deuda financiera con coste / patrimonio neto. En el ejemplo del profesor entra **todo el pasivo salvo los acreedores comerciales** (proveedores): (pasivo total − acreedores comerciales) / PN = 6,33 en 2023. Referencia: < 1 vez = poco riesgo, > 2 veces = mucho riesgo.
 - **Cobertura de intereses** = EBITDA / gastos financieros. Mide cuántas veces el beneficio de explotación cubre los intereses. Necesita la cuenta de resultados (Tema 3).
 
 ## Ejemplo de clase (empresa tecnológica, 2023)

@@ -64,6 +64,7 @@ El campus ofrece, por cada sesión grabada (pestaña *Clases*): grabación, **tr
 2. Claude copia `.vtt` y `.txt` a `clases/transcripciones/AAAA-MM-DD-claseNN{.vtt,-resumen-unir.txt}` y genera la versión legible con `node scripts/limpiar-vtt.js <vtt> <md> "<título>"`. La fecha y hora reales de cada sesión salen del campus (pestaña Clases; las horas se muestran en hora de Colombia).
 3. Claude crea `clases/AAAA-MM-DD-claseNN.md` con la plantilla `clase.md`, sintetizando la transcripción (no copiarla entera), enlazando conceptos en `05-conceptos/` y marcando lo que el profesor enfatice como posible examen o pista de caso.
 4. Los vídeos (`*.mp4`) no se suben a git (están en `.gitignore`); si alguna sesión no trae transcripción, transcribir localmente con faster-whisper (GPU RTX 3050 8 GB).
+5. Si la clase muestra diapositivas que el profesor no publica (tablas, ejercicios con números), extraerlas con `python scripts/extraer-diapositivas.py <mp4> <carpeta> --hoja` (requiere `pip install opencv-python-headless`; tarda unos 7 min por hora y media de vídeo). Revisar la hoja de contactos, guardar solo las útiles recortadas en `clases/capturas/AAAA-MM-DD-claseNN/` y enlazarlas desde la nota de la clase. No capturar caras.
 
 ## Campus virtual UNIR
 
