@@ -19,6 +19,32 @@ nota:
 - Instrucciones (versión del foro): [caso-1-the-wombat-company-instrucciones-foro.docx](caso-1-the-wombat-company-instrucciones-foro.docx).
 - Instrucciones (versión de *Actividades y test*): [caso-1-the-wombat-company-instrucciones-actividad.docx](caso-1-the-wombat-company-instrucciones-actividad.docx). **El texto es idéntico** al de la versión del foro; solo cambia el formato.
 
+## Resumen del vídeo (≈19 min)
+> Fuente: vídeo "Video Talk Caso WOMBAT" (Panopto UNIR), a partir de sus subtítulos automáticos. Consultado el 2026-11-30. Entrevista de **Brenda Vázquez** (docente de Dirección de Marketing) a **Juan Martínez Nájera**, CEO. Al presentarlo, la docente habla de "esta entrevista **y del documento**": puede que haya un texto que aún no está publicado.
+
+- **Historia** [00:01–00:04]: agencia de marketing digital de **Logroño (La Rioja, España)**, fundada en **2020** (unos 6 años operando). Juan es autodidacta en web y SEO desde joven. Trabajó en una multinacional que cerró en 2016 y lo trasladó 3 años a Alemania. Allí se especializó en **posicionamiento web (SEO)** y ganó 3 premios internacionales. Volvió a Logroño como autónomo y, con un **socio**, empezó a contratar y convirtió el proyecto en empresa.
+- **Competencia** [00:04–00:06]: cualquier agencia o *freelance* de marketing digital, y ahora también la **IA** ("todo el mundo empieza a dedicarse a la IA"). El sector cambia muy rápido: hubo 2 cambios del algoritmo de Google en 2 meses, y se pasa del SEO al **GEO** (posicionamiento en buscadores de IA). Hace falta pasión, formación y constancia.
+- **Modelo de negocio** [00:06–00:07]: eslogan "**Wombat da visibilidad y autoridad a tu marca**". Es una **consultoría de marketing digital que también ejecuta**, con estrategia **360°**: SEO/GEO, *email marketing*, redes sociales y contenido en TikTok, Meta, etc. Prepara una hoja de ruta para cada cliente.
+- **Propuesta de valor** [00:08–00:09]: un **diagnóstico gratuito** para entender el negocio del cliente. No vende servicios sueltos: traza el camino "del punto A al punto B" en un horizonte de alrededor de un año. Dos negocios iguales pueden necesitar servicios distintos.
+- **Segmentos de clientes** [00:09–00:11]:
+  1. **Negocios locales** pequeños que pasan del boca a boca a lo digital y buscan oportunidades de venta rápidas.
+  2. **E-commerce** con ventas nacionales e internacionales, que buscan visibilidad.
+  3. **Grandes marcas**, que buscan **autoridad de marca**.
+- **Mercados** [00:11–00:12]: sobre todo **hispanohablantes**. España, Latinoamérica y la comunidad latina de EE. UU. (Florida, Miami, Orlando, Atlanta). También algún cliente en Francia e Italia. Las necesidades son las mismas, pero **cambia el comportamiento**: en España funcionan mejor los formularios de clientes potenciales de Meta, y en Latinoamérica funciona mucho mejor **WhatsApp**.
+- **Customer journey** [00:13–00:14]: el cliente los descubre por **redes o SEO**, los sigue un tiempo sin contactar y, cuando tiene la necesidad, acude a ellos. Es un patrón cada vez más repetido, gracias a la autoridad de marca construida.
+- **Estrategia propia** [00:14–00:17]:
+  - **SEO** en la web (la están rediseñando). Atrae clientes más predispuestos a comprar.
+  - **Marca personal** de Juan en Instagram, LinkedIn y TikTok desde hace unos 2 años, con mucho vídeo.
+  - **Email marketing** alimentado por imanes de contactos (por ejemplo, "descárgate esta guía") y publicidad de captación.
+  - **Evento "Viña SEO"**, presencial en La Rioja y retransmitido en *streaming*. Va por la 4.ª edición y les da autoridad de marca.
+- **Principal reto** [00:17–00:18]: **el factor humano**. Al crecer hay que delegar y mantener la calidad: definir **protocolos de trabajo**, tener al equipo a gusto y **retener talento** joven, porque hay mucha rotación.
+
+**Pistas para el caso:**
+- La **ruta B (tecnología e IA)** responde a la amenaza de la IA y al reto de escalar sin depender de las personas.
+- La **ruta C (internacionalización)** ya tiene base: hay clientes en Latinoamérica y EE. UU.
+- La **ruta A (especialización)** encaja con la propuesta de autoridad.
+- El dato **WhatsApp frente a formularios** sirve para elegir entre México o Colombia y España.
+
 ## Enunciado
 Sois el equipo directivo responsable del crecimiento de The Wombat Company en **un país a elegir: España, México o Colombia**.
 1. **Analizar el entorno** competitivo y el contexto digital de la agencia: factores clave, retos y oportunidades estratégicas actuales.
@@ -52,7 +78,7 @@ Sois el equipo directivo responsable del crecimiento de The Wombat Company en **
 | Vanessa | | |
 
 ## Plan de trabajo
-- [ ] Ver el vídeo del caso y leer las instrucciones (antes de la clase del 1 dic)
+- [x] Resumen del vídeo e instrucciones en esta ficha (30 nov). Conviene ver igualmente el vídeo antes de la clase del 1 dic
 - [ ] Asistir a la clase de diagnóstico estratégico (mar 1 dic, 13:00 Colombia)
 - [ ] Elegir país y ruta estratégica (A/B/C) con el equipo
 - [ ] Repartir tareas en el G004
