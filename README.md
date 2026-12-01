@@ -3,18 +3,18 @@
 **Máster Universitario en Dirección y Administración de Empresas (MBA)** · UNIR · Plan 2025 · Edición octubre 2026 (PER 18403) · 60 ECTS
 Campus: [Mi espacio](https://campusvirtual.unir.net/p/home) · [Aulas](https://campusvirtual.postgrados.unir.net/my/) · Mentora: Lizeth Elena Tamara Hoyos · Equipo: [G004](00-programa/equipo-g004.md)
 
-> Última actualización: 2026-11-25 · Semana 2 del 1.er cuatrimestre
+> Última actualización: 2026-11-30 · Semana 3 del 1.er cuatrimestre
 
 ## 🚨 Urgente
-- **29 nov 2026 17:59 — Solicitud de centro de prácticas y CV** (aula de Prácticas › *Mis prácticas* + adjuntar CV). Si no se hace en plazo **no se puede cursar Prácticas** y habría que volver a matricularla. (La solicitud de *reconocimiento* por experiencia venció el 22 nov.)
+- **Solicitud de centro de prácticas y CV — VENCIDA (29 nov 17:59), sin hacer.** El formulario sigue abierto el 30 nov: aula de Prácticas › *Mis prácticas* › *Iniciar solicitud* (el CV se adjunta en ese mismo formulario). Enviarla cuanto antes; si no se acepta fuera de plazo, **no se puede cursar Prácticas**.
 - **Matrícula con documentación pendiente** (MBA) — revisar en *Mi espacio › Documentación de matrícula*.
 
 ## 🔥 Próximas entregas
 
 | Fecha (17:59 España) | Asignatura | Actividad | Pts | Estado |
 |---|---|---|---|---|
-| **29 nov 2026** | Prácticas | Solicitud de centro de prácticas y CV | — | ⬜ |
-| 30 nov 2026 | Las 5 asignaturas del 1Q | Representante de equipo (lo entrega el representante del equipo G004 en cada asignatura) | — | ⬜ |
+| **29 nov 2026** | Prácticas | Solicitud de centro de prácticas y CV (vencida; formulario aún abierto) | — | ⬜ |
+| 30 nov 2026 | Las 5 asignaturas del 1Q | Representante de equipo (yo: Finanzas; el resto, otros miembros del G004) | — | ✅ |
 | **13 dic 2026** | Dirección Estratégica | Caso 1 | 4,0 | ⬜ |
 | **13 dic 2026** | Dirección de Marketing | Caso 1 | 4,0 | ⬜ |
 | **20 dic 2026** | Finanzas Corporativas | Caso 1 | 4,0 | ⬜ |
@@ -49,9 +49,8 @@ Calendario completo de entregas y fechas clave → [calendario-academico.md](00-
 - [Microcredencial en Simulación Estratégica Empresarial con IA](04-programas-complementarios/microcredencial-simulacion-estrategica-ia/README.md) — hasta 11 jul 2027
 
 ## ✅ Pendientes (backlog)
-- [ ] **Solicitar centro de prácticas + CV antes del 29 nov** → [Prácticas](03-practicas/README.md)
+- [ ] **Solicitar centro de prácticas + CV (vencido 29 nov; formulario aún abierto en *Mis prácticas*)** → [Prácticas](03-practicas/README.md)
 - [ ] Completar documentación de matrícula pendiente (MBA y "Continuing Education Certificate in Leadership")
-- [ ] Contactar al **equipo G004** y acordar representantes por asignatura antes del 30 nov → [equipo-g004.md](00-programa/equipo-g004.md)
 - [ ] Descargar y leer la *Normativa de trabajo en equipo* (Aula de Información General)
 - [ ] Elegir tema del TFM y enviar solicitud → [TFM](02-tfm/README.md)
 - [ ] Asistir a 2 clases en directo por asignatura (0,5 pts c/u). Llevo: Innovación 2/2 ✅ · Estratégica 1/2 · Marketing 0/2 · Entorno 1/2 · Finanzas 0/2

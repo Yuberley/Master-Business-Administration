@@ -25,11 +25,11 @@ Cada asignatura pide un **representante de equipo**, que entrega antes del **30 
 
 | Asignatura | Representante | Formulario entregado |
 |---|---|---|
-| Dirección Estratégica | | ⬜ |
-| Dirección de la Innovación | | ⬜ |
-| Dirección de Marketing | | ⬜ |
-| Entorno Económico Global | | ⬜ |
-| Finanzas Corporativas | | ⬜ |
+| Dirección Estratégica | Otro miembro del G004 | (lo sube su representante) |
+| Dirección de la Innovación | Otro miembro del G004 | (lo sube su representante) |
+| Dirección de Marketing | Otro miembro del G004 | (lo sube su representante) |
+| Entorno Económico Global | Otro miembro del G004 | (lo sube su representante) |
+| Finanzas Corporativas | Yo (Yeferson Yuberley Guerrero Castro) | ✅ 30 nov 2026 |
 
 ## Acuerdos del equipo
 <!-- Reparto de tareas por caso, horarios de reunión, herramientas (Teams, Drive/OneDrive), normas internas -->

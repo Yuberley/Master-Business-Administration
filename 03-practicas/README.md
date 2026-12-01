@@ -9,8 +9,10 @@
 | Entrega informe (extraordinaria) | 7 oct 2027 |
 
 ## 🚨 Plazo inmediato
-**Solicitud de centro de prácticas y CV — vence el domingo 29 nov 2026, 17:59 (España).**
-- Se hace desde el apartado **Mis prácticas** (menú lateral del aula de Prácticas) **y** adjuntando el **CV actualizado** en la actividad.
+**Solicitud de centro de prácticas y CV — venció el domingo 29 nov 2026, 17:59 (España). No se hizo; el 30 nov el formulario sigue abierto.**
+- **Dónde:** aula de Prácticas › pestaña **Mis prácticas** › tarjeta *Solicitud de centro* › **Iniciar solicitud**. El **CV se adjunta en ese mismo formulario** (campo *CV*, botón *Examinar*; .pdf/.doc/.docx…, máx. 10 MB). La actividad "Solicitud de centro de prácticas y CV" de *Actividades* **no tiene botón de subida**: solo remite a *Mis prácticas*.
+- **Qué pide el formulario** (consultado 2026-11-30): correo, dirección, país/departamento/municipio, celular, CV; nivel de inglés y si hay certificado oficial; ¿estás trabajando?; disponibilidad (media jornada mañana/tarde, completa, indiferente; mínimo media jornada en horario laboral); país/zona donde hacer las prácticas; modalidad: *gestión por UNIR (curriculares)*, *gestión por UNIR (mixtas)*, *propuesta cerrada previamente con un centro* o *en el lugar de trabajo habitual con relación laboral*; observaciones (p. ej. un centro ya contactado); aceptar condiciones.
+- Flujo posterior (Paso a paso): UNIR gestiona el centro → email con los datos del centro → contactar al centro → formalizar el **Anexo de aceptación** → inicio de las prácticas.
 - Si no se solicita en plazo y forma, **no se puede cursar la asignatura** y hay que volver a matricularla en la siguiente convocatoria.
 - La *Solicitud de reconocimiento de prácticas (RTC)* por experiencia profesional **venció el 22 nov 2026** (no se presentó). Si se hubiera pedido y denegado, habría una semana desde la notificación para pedir centro.
 - Más detalle: *Guía del estudiante* en el apartado "Paso a paso" del aula.
