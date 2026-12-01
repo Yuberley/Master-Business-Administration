@@ -15,7 +15,12 @@ nota:
 
 ## Material
 - ⚠️ **El caso solo existe en vídeo**: una entrevista a Juan Martínez Nájera, CEO de The Wombat Company, una agencia española de marketing digital. **No hay documento de 21 páginas**: el profesor lo aclaró en el foro, aunque varios alumnos siguen pidiéndolo.
-- Vídeo: en *Actividades y test › Caso 1* (enlace "Vídeo") y en el foro. No se puede descargar; hay que verlo en el campus.
+- Vídeo: en *Actividades y test › Caso 1* (enlace "Vídeo") y en el foro ([Panopto](https://unir.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=945c1107-a43f-4011-afa0-b4c6009d2de6)). Copia local en `video/video-wombat.mp4` (solo en este ordenador; los vídeos no se suben a git).
+- Transcripción con minutos: [video/video-wombat-transcripcion.md](video/video-wombat-transcripcion.md) y subtítulos originales [video/video-wombat-subtitulos.srt](video/video-wombat-subtitulos.srt). Son automáticos de Panopto y tienen errores (por ejemplo "Combat Company").
+- Lo que se ve en pantalla: solo audio de la entrevista sobre diapositivas con el título de cada bloque (Objetivos, Historia, Contexto del mercado, Modelo de negocio, Propuesta de valor, Cliente y comportamiento, Customer journey, Productos digitales, Estrategia de marketing, Retos). El único dato visual extra está en el bloque de productos digitales ([captura 14:16](video/captura-1416-web-y-redes.jpg)):
+  - **Web**: titular "Wombat da visibilidad y autoridad a tu marca".
+  - **Instagram** "The Wombat Company | SEO y Marketing Digital": **425 publicaciones, 20,2 mil seguidores**. Bio: "Ayudamos a empresas a conseguir más clientes haciendo que más personas las encuentren y las elijan". Dirección en Logroño. Contenido en vídeo protagonizado por el CEO (SEO, GEO, *hooks*, pilares de marketing).
+  - Objetivos declarados del caso ([captura 0:36](video/captura-0036-objetivos.jpg)): conocer la empresa y su CEO, practicar los conceptos vistos, y dirección estratégica de marketing, posicionamiento de marca, segmentación y generación de valor para el cliente.
 - Instrucciones (versión del foro): [caso-1-the-wombat-company-instrucciones-foro.docx](caso-1-the-wombat-company-instrucciones-foro.docx).
 - Instrucciones (versión de *Actividades y test*): [caso-1-the-wombat-company-instrucciones-actividad.docx](caso-1-the-wombat-company-instrucciones-actividad.docx). **El texto es idéntico** al de la versión del foro; solo cambia el formato.
 
