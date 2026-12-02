@@ -53,8 +53,7 @@ Calendario completo de entregas y fechas clave → [calendario-academico.md](00-
 - [ ] Completar documentación de matrícula pendiente (MBA y "Continuing Education Certificate in Leadership")
 - [ ] Descargar y leer la *Normativa de trabajo en equipo* (Aula de Información General)
 - [ ] Elegir tema del TFM y enviar el formulario de propuesta (abierto hasta el **15 feb 2027**) → [TFM](02-tfm/README.md)
-- [ ] Asistir a 2 clases en directo por asignatura (0,5 pts c/u). Llevo: Innovación 2/2 ✅ · Estratégica 1/2 · Marketing 0/2 · Entorno 1/2 · Finanzas 1/2
-- [ ] Ver el vídeo del **Caso 1 de Marketing** (The Wombat Company; no hay documento escrito) y leer las instrucciones antes de la clase del 1 dic
+- [ ] Asistir a 2 clases en directo por asignatura (0,5 pts c/u). Llevo: Innovación 2/2 ✅ · Estratégica 1/2 · Marketing 1/2 · Entorno 1/2 · Finanzas 1/2
 - [ ] Leer la **política de uso de IA de UNIR** (el uso de IA en las entregas hay que declararlo)
 - [ ] Confirmar con la mentora la programación del programa Fintech (muestra contenido de RR. HH.)
 

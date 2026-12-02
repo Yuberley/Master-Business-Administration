@@ -25,14 +25,16 @@ Los conceptos marcados *(previsto)* aparecen en el temario y aún no tienen nota
 ## Innovación
 - [Tipos de innovación](tipos-de-innovacion.md) — Innovación T1 ⭐ examen
 - [Modelo del paradigma competitivo](paradigma-competitivo.md) — Innovación T1 ⭐ examen
-- Design Thinking *(previsto)* — Innovación T3
+- [Design Thinking](design-thinking.md) — Innovación T3 ⭐ examen
+- [Matriz de tendencias](matriz-de-tendencias.md) — Innovación T3
+- [Ciclo de hype de Gartner](ciclo-hype-gartner.md) — Innovación T3 ⭐ examen
 - Innovación abierta vs. cerrada *(previsto)* — Innovación T4
 - Lean Startup *(previsto)* — Innovación T4
 - Lienzo de la propuesta de valor *(previsto)* — Estratégica T6, Marketing T1/T3
 - Business Model Canvas *(previsto)* — Marketing T5
 
 ## Marketing
-- Marketing mix 6P *(previsto)* — Marketing T4
+- [Marketing mix (4P)](marketing-mix.md) — Marketing clase 3 (Caso 1), T4 (6P)
 - Customer journey *(previsto)* — Marketing T3
 - Funnel de conversión *(previsto)* — Marketing T2/T8
 - CAC y CLTV *(previsto)* — Marketing T7

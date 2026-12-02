@@ -18,7 +18,7 @@
 |---|---|---|---|---|
 | 1 | Conceptos clave de innovación | 1 | 🟨 clase vista | [clase 1](clases/2026-11-18-clase01.md) |
 | 2 | Desarrollo de mentalidad innovadora | 2 | 🟨 clase vista | [clase 2](clases/2026-11-25-clase02.md) |
-| 3 | Identificación de oportunidades de innovación | 3 | ⬜ pendiente | |
+| 3 | Identificación de oportunidades de innovación | 3 | 🟨 clase vista | [clase 3](clases/2026-12-02-clase03.md) |
 | 4 | Diseño y validación de estrategia de innovación | 4 y 6 | ⬜ pendiente | |
 | 5 | Implementación de estrategias de innovación | 8 | ⬜ pendiente | |
 | 6 | Creación de cultura de innovación | 10 | ⬜ pendiente | |
@@ -44,6 +44,7 @@ Los **miércoles, 09:00 hora de Colombia**.
 |---|---|---|---|
 | 2026-11-18 (mié) | C1: presentación + Tema 1 | ✅ **en directo** (participé) | [nota](clases/2026-11-18-clase01.md) · [transcripción](clases/transcripciones/2026-11-18-clase01.md) |
 | 2026-11-25 (mié) | C2–C3: Tema 2 + repaso Bloque 1 | ✅ **en directo** (participé) | [nota](clases/2026-11-25-clase02.md) · [transcripción](clases/transcripciones/2026-11-25-clase02.md) |
+| 2026-12-02 (mié) | C4: Tema 3 (matriz de tendencias, design thinking, Gartner) | ✅ **en directo** | [nota](clases/2026-12-02-clase03.md) · [transcripción](clases/transcripciones/2026-12-02-clase03.md) |
 
 ## Recursos
 - Presentaciones de cada clase → pestaña *Documentación* del aula.

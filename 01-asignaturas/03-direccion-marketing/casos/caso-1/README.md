@@ -84,7 +84,7 @@ Sois el equipo directivo responsable del crecimiento de The Wombat Company en **
 
 ## Plan de trabajo
 - [x] Resumen del vídeo e instrucciones en esta ficha (30 nov). Conviene ver igualmente el vídeo antes de la clase del 1 dic
-- [ ] Asistir a la clase de diagnóstico estratégico (mar 1 dic, 13:00 Colombia)
+- [x] Clase de diagnóstico estratégico (1 dic): ver [nota de la clase](../../clases/2026-12-01-clase03.md), con las preguntas de las 4P y la respuesta de la sala 4 (Promoción)
 - [ ] Elegir país y ruta estratégica (A/B/C) con el equipo
 - [ ] Repartir tareas en el G004
 - [ ] Análisis del entorno y público objetivo (herramientas candidatas: PESTEL, 5 fuerzas, segmentación, propuesta de valor)
