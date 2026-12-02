@@ -6,6 +6,9 @@
 **Lizeth Elena Tamara Hoyos** — acompañamiento académico, dudas de evaluación, calendario y trámites. Contacto por el campus (menú *Mentorías*).
 - **Línea de mentoría** (compartida por compañeros en el grupo de WhatsApp, 24 nov 2026; también aparece en el perfil del campus): (+57) 601 595 6238 · (+57) 601 595 6239, ext. 7123. Si la mentora no está, atiende otra persona y deja constancia.
 
+## Gestora de cobros (pagos)
+**Lizeth Nataly Quintero Espinosa** — lizethnataly.quintero@unir.net. Recibe los comprobantes de pago. Formas de pago → [pagos.md](pagos.md)
+
 ## Profesores 1.er cuatrimestre
 
 | Asignatura | Profesores |

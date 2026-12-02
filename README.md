@@ -60,7 +60,7 @@ Calendario completo de entregas y fechas clave → [calendario-academico.md](00-
 
 | Carpeta | Contenido |
 |---|---|
-| [00-programa](00-programa/) | [Plan de estudios](00-programa/plan-de-estudios.md) · [Calendario](00-programa/calendario-academico.md) · [Evaluación](00-programa/evaluacion.md) · [Equipo G004](00-programa/equipo-g004.md) · [Contactos](00-programa/contactos.md) · [Campus](00-programa/campus-unir.md) · [WhatsApp](00-programa/grupos-whatsapp.md) |
+| [00-programa](00-programa/) | [Plan de estudios](00-programa/plan-de-estudios.md) · [Calendario](00-programa/calendario-academico.md) · [Evaluación](00-programa/evaluacion.md) · [Equipo G004](00-programa/equipo-g004.md) · [Contactos](00-programa/contactos.md) · [Pagos](00-programa/pagos.md) · [Campus](00-programa/campus-unir.md) · [WhatsApp](00-programa/grupos-whatsapp.md) |
 | [01-asignaturas](01-asignaturas/) | Una carpeta por asignatura: ficha, programación, `temas/`, `clases/`, `casos/`, `recursos/` |
 | [02-tfm](02-tfm/README.md) | Trabajo Fin de Máster |
 | [03-practicas](03-practicas/README.md) | Prácticas externas |
