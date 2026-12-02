@@ -35,5 +35,24 @@ Es el primero de **4 seminarios** de la asignatura. Repasa por encima los temas 
 ## Logística
 - La presentación queda en el aula virtual. Después de este seminario, a las 16:00, fue la clase del Tema 1.
 
+## Diapositivas capturadas de la grabación
+> Sacadas con `scripts/extraer-diapositivas.py` y recortadas sin la cámara. Si el profesor sube el PPT a *Documentación*, ese archivo será la versión de referencia.
+
+| Diap. | Contenido | Minuto |
+|---|---|---|
+| 1 | [¿Qué veremos hoy en el seminario?](capturas/2026-11-20-clase02-seminario1/d01-que-veremos-hoy.jpg) | 00:30 |
+| 2 | [El objetivo de la dirección financiera](capturas/2026-11-20-clase02-seminario1/d02-objetivo-direccion-financiera.jpg) | 01:32 |
+| 3 | [Decisiones de inversión y financiación](capturas/2026-11-20-clase02-seminario1/d03-decisiones-inversion-financiacion.jpg) | 02:06 |
+| 4 | [El análisis financiero y la contabilidad](capturas/2026-11-20-clase02-seminario1/d04-analisis-financiero-contabilidad.jpg) | 07:54 |
+| 5 | [Definición y objetivos de la contabilidad](capturas/2026-11-20-clase02-seminario1/d05-definicion-contabilidad.jpg) | 08:04 |
+| 6 | [Estados financieros básicos](capturas/2026-11-20-clase02-seminario1/d06-estados-financieros-basicos.jpg) | 10:48 |
+| 7 | [El balance: activo](capturas/2026-11-20-clase02-seminario1/d07-balance-activo.jpg) | 15:34 |
+| 8 | [El balance: pasivo y patrimonio neto](capturas/2026-11-20-clase02-seminario1/d08-balance-pasivo-pn.jpg) | 15:46 |
+| 9 | [Detalle de un balance](capturas/2026-11-20-clase02-seminario1/d09-detalle-balance.jpg) | 23:04 |
+| 10 | [La cuenta de resultados](capturas/2026-11-20-clase02-seminario1/d10-cuenta-de-resultados.jpg) | 23:30 |
+| 11 | [Detalle de una cuenta de resultados](capturas/2026-11-20-clase02-seminario1/d11-detalle-cuenta-resultados.jpg) | 24:14 |
+| 12 | [Análisis financiero: la utilidad de los ratios](capturas/2026-11-20-clase02-seminario1/d12-utilidad-de-los-ratios.jpg) | 27:00 |
+| 13 | [Análisis horizontal y vertical](capturas/2026-11-20-clase02-seminario1/d13-analisis-horizontal-vertical.jpg) | 30:18 |
+
 ## Conceptos mencionados
 - Dirección financiera (decisiones de inversión y financiación) · Balance (activo, pasivo, patrimonio neto) · Cuenta de resultados · Estado de cambios en el patrimonio neto · Estado de flujos de efectivo · Análisis horizontal y vertical
