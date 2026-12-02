@@ -18,6 +18,8 @@ Modelo que muestra cómo evolucionan las **expectativas y la madurez de una tecn
 4. **Rampa de consolidación**: buenas prácticas, beneficios concretos y adopción más estratégica.
 5. **Meseta de productividad**: la tecnología demuestra su valor y se integra en el mercado.
 
+En la diapositiva de clase ([captura](../01-asignaturas/02-direccion-innovacion/clases/capturas/2026-12-02-clase03/d13-hype-cycle-gartner.jpg)) las fases 4 y 5 se llaman **curva de la iluminación** y **altiplano de productividad**. En el abismo la adopción es **menor del 5 %**; al llegar al altiplano, el **30 % del mercado potencial** ya ha adoptado la tecnología. Fuente: Linden y Fenn (2003), *Understanding Gartner's Hype Cycles*.
+
 ## Cuándo entrar
 - **Demasiado pronto**: riesgo de inmadurez tecnológica. Se invierte mucho y se abandona pronto.
 - **Demasiado tarde (en la meseta)**: la competencia ya la adoptó, la tecnología es un *commodity* y quizá los clientes ya se fueron. "Te has perdido la fiesta".

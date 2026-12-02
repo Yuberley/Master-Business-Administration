@@ -14,6 +14,9 @@ Es una metodología para **innovar partiendo de las necesidades reales del clien
 
 Se usa "cuando hay que innovar centrándose en el usuario y resolver problemas complejos de forma creativa".
 
+## Las 3 condiciones de una buena solución
+Busca lo que sea a la vez **deseable** (el cliente en el centro), **posible** (tecnología y organización) y **viable** (sostenible y rentable para el negocio). Pregunta guía: "¿Estamos resolviendo un problema real, para un cliente real, que le aporte valor de forma significativa?" ([diapositiva](../01-asignaturas/02-direccion-innovacion/clases/capturas/2026-12-02-clase03/d03-design-thinking-etapas.jpg)).
+
 ## Las 5 fases
 1. **Empatizar**: ponerse en el lugar del usuario y entender qué le frustra y qué valora (por ejemplo, las entrevistas de Apple antes del iPod).
 2. **Definir**: reformular el problema desde el punto de vista del usuario. El reto del iPhone no era "juntar un teléfono y un iPod", sino una nueva forma de interactuar desde la palma de la mano.
