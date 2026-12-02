@@ -1,0 +1,76 @@
+# Caso 1 — DUALIA (interpretación telefónica) · Dirección Estratégica
+
+- **Tipo:** caso práctico grupal (equipo G004)
+- **Fecha límite:** 13 dic 2026, 17:59 (hora España) · disponible desde 15 nov 2026
+- **Estado:** ⬜ en curso — trabajado en clase en directo el 2 dic 2026 (pizarra Zoom)
+- **Fuente:** campus, actividad `mod/assign/view.php?id=274645` (consultado 2 dic 2026); material: [enunciado-original.docx](enunciado-original.docx) y podcast con el CEO (`podcast-caso-dualia.mp4`, no se sube a git)
+
+## Enunciado (síntesis)
+
+Informe crítico sobre cómo la **misión, visión y valores** de Dualia orientan su estrategia y cómo crea **valor compartido** para sus grupos de interés frente a la competencia de la **IA**. Base: podcast con Diego Ramírez (CEO y cofundador). Dualia reaparece como competidor en el Caso 2 (LinguNet).
+
+- **Hito 1 — Marco estratégico** (temas 1.2, 1.3, 1.10): misión, visión y valores; contribución a la estrategia y al alineamiento interno; contexto España + expansión a Latinoamérica; retos tecnológicos.
+- **Hito 2 — Valor compartido y stakeholders** (temas 1.7, 1.8, 2.2): valor para clientes, intérpretes, empleados, socios y sociedad; cómo el valor compartido defiende frente a la IA; sostenibilidad y reputación.
+- **Roles sugeridos:** coordinador, analista marco estratégico, analista creación de valor, editor, investigador.
+
+## Formato
+
+- Máx. **10 páginas** (sin portada, índice, bibliografía ni anexos); Calibri 11, interlineado 1,5; PDF.
+- Portada (lote, nº de equipo, integrantes), índice, introducción, desarrollo, conclusiones, referencias **APA**.
+- Mínimo **5 citas del material del curso** referidas a los temas de los hitos. Sin bibliografía "adicional" no citada.
+- Nombre de archivo: `G004_Actividad1.pdf` (formato «nombreequipo_ActividadX»).
+- El **representante** sube además la **hoja de control** y un **PowerPoint de máx. 6 diapositivas**. Cada miembro entrega el documento común.
+- No incluir el enunciado. Declarar uso de IA según la política de UNIR.
+
+## Rúbrica (10 pts)
+
+| Criterio | Máx. |
+|---|---|
+| 1. Misión, visión y valores (temas 1.2, 1.3, 1.10 con ejemplos del caso) | 3 |
+| 2. Valor compartido y stakeholders (temas 1.7, 1.8, 2.2; reparto de valor por grupo; sostenibilidad y competitividad) | 3 |
+| 3. Integración teórica (terminología, citas, aplicación a situaciones concretas) | 2 |
+| 4. Calidad formal (PDF, extensión, estructura, redacción, ≥ 5 citas APA) | 2 |
+
+Niveles: sobresaliente / notable (75 %) / aprobado (50 %) / suspenso.
+
+## Datos de Dualia (web, consultada 2 dic 2026)
+
+- Sede: Parque Tecnológico Garaia, Arrasate (Gipuzkoa).
+- Interpretación telefónica 24/7, 365 días, **+70 idiomas**, **pago por consumo** (por minuto).
+- Otros servicios: interpretación simultánea remota, lengua de signos (LSE), traducción de documentos, tecnología para turismo, soluciones para empresas.
+- Clientes: sanidad, ayuntamientos, servicios sociales, emergencias (112), 016 (violencia de género), educación, institutos de igualdad.
+- Lema: «¡Con Dualia, vamos a entendernos!» · «Calidad | Comunicación eficaz | Siempre accesible».
+
+## Podcast con Diego Ramírez, CEO (12,5 min)
+
+Transcripción automática (Whisper, con errores): [podcast-transcripcion.md](podcast-transcripcion.md). Ideas clave con minuto:
+
+- **Origen / propósito** [00:22–00:51]: el fundador no habla idiomas y pagaba intérpretes en sus viajes; quería **"socializar/democratizar"** la interpretación profesional para que cualquiera accediera. Los primeros 5 años cometieron "todos los errores".
+- **Qué venden** [01:09]: que cualquier persona se entienda en cualquier lugar, momento e idioma.
+- **Clientes** [01:32–03:04]: **85 % de la sanidad pública y privada española**; refugiados (Ucrania, Afganistán); colegios públicos (acogida de niños inmigrantes y reuniones con padres); Instituto de la Mujer, menores, **cárceles, policía**; **016** (violencia de género) y **024** (conducta suicida); empresas (hoteles, restaurantes, tiendas, farmacias, abogados).
+- **Intérpretes** [04:05–04:43]: red de **200 y pico** intérpretes. Antes se contrataba media jornada o jornada completa; Dualia **factura por minutos** → "hemos democratizado el servicio", de empresa a particular.
+- **Pandemia** [04:46–04:59]: crecieron mucho porque los intérpretes presenciales no podían desplazarse.
+- **Diferenciación** [05:24–06:20]: **pioneros**, "vamos por delante de la tecnología"; centralita virtual propia **duplicada** (una en sus instalaciones y otra en el búnker de un operador) porque "esto no se puede caer". Poca competencia tecnológica; no existe un Dualia en Francia ni Italia.
+- **Internacionalización** [06:28–07:31]: replicar la red en Francia/Italia exigiría crearla de nuevo idioma a idioma (lento). La vía "inteligente" es **Latinoamérica**, donde el español es el primer idioma: Colombia, México, Chile, Panamá. Ya dan servicio al **aeropuerto de Bogotá** y a hospitales de Colombia y México; "nos está costando", con un socio local.
+- **Estrategia 2–3 años** [07:49–08:21]: llevar el modelo a otros países + **buscar nuevos nichos** (colegios de distintas provincias, farmacias) + mantener los clientes actuales; "el idioma es transversal".
+- **Reto: la IA** [08:40–09:06]: "nuestro enemigo es la IA" porque la gente cree que es más barata y ni prueba el servicio; cuando hacen demostración, encanta. En traducción de texto el mercado "se ha hundido" con la IA; en interpretación la IA crece a nivel bajo [10:38–10:52].
+- **KPIs** [09:26–10:04]: **facturación** y **minutos de interpretación** (~**2,5 millones de minutos** este año en España; Latinoamérica aún poco).
+- **Escalabilidad** [10:06–10:30]: **6 empleados** en estructura; podrían multiplicar por 10 la facturación sin crecer en plantilla (crecen los intérpretes).
+- **Errores y lecciones** [11:08–11:57]: invirtieron **400.000 €** en un call center físico cuando una centralita de 5.000 € bastaba; "no cerramos de milagro". Rechazaron inversores (crecer más lento, sin arrepentirse).
+- **Valor social** [11:59–12:35]: satisfacción de "haber ayudado a infinidad de personas" y aportar a la sociedad; balance positivo. Socio cofundador: Juan Carlos.
+
+## Pizarra de clase (2 dic 2026)
+
+Pizarra Zoom «Análisis del marco estratégico en Dualia» (solo lectura para alumnos), con tres filas:
+
+- **Misión (propuesta en la pizarra):** «Democratizar el acceso a servicios de interpretación profesional, conectando a personas y organizaciones con intérpretes humanos calificados, de manera ágil, flexible y accesible. A través de una plataforma tecnológica propia y un modelo de atención bajo demanda, facilitamos la comunicación entre diferentes idiomas, eliminando barreras lingüísticas y promoviendo la inclusión, la comprensión y la conexión entre culturas.»
+- **Visión:** notas vacías (por completar en clase).
+- **Valores:** calidad profesional, disponibilidad, accesibilidad, inclusión, confianza, cercanía.
+
+## Reparto del equipo G004
+
+_Pendiente de acordar._
+
+## Feedback
+
+_Pendiente._
