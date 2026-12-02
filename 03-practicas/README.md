@@ -34,7 +34,8 @@ Referencia del proceso:
 - [x] Decidir: hacer prácticas vs. solicitar reconocimiento por experiencia (prácticas; el RTC venció sin pedirlo)
 - [x] Solicitar centro de prácticas (enviada 30 nov 2026; curriculares, online, media jornada mañana)
 - [ ] Gestor asignado: _______
-- [x] CV orientado a gestión listo (30 nov 2026): `CV_Yuberley_Guerrero_MBA.pdf` en *CV Knowledge source* (fuente editable: el `.html` de al lado). Enviarlo al gestor cuando contacte; la solicitud se envió con el CV general.
+- [x] CV orientado a gestión listo (30 nov 2026): `CV_Yuberley_Guerrero_MBA.pdf` en *CV Knowledge source* (fuente editable: el `.html` de al lado). La solicitud se envió con el CV general (el formulario enviado es de solo lectura); el **2 dic 2026** se envió el CV MBA respondiendo al correo de confirmación de Ximena Bustos (Área de Prácticas, ximena.bustos@unir.net), pidiendo que se use ese.
+- [ ] Gestor: contactará la **2.ª semana de diciembre** (correo del Área de Prácticas, 2 dic 2026). Urgencias: practicas.colombia@unir.net con "URGENTE" en el asunto.
 - [ ] Centro asignado: _______ · Tutor externo: _______ · Tutor UNIR: _______
 - [ ] Convenio / documentación firmada (`documentos/`)
 - [ ] Realización de las prácticas (horas: ___)
