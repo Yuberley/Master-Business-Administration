@@ -53,7 +53,7 @@ Calendario completo de entregas y fechas clave → [calendario-academico.md](00-
 - [ ] Prácticas: esperar el gestor asignado por UNIR (solicitud enviada el 30 nov) → [Prácticas](03-practicas/README.md)
 - [ ] Completar documentación de matrícula pendiente (MBA y "Continuing Education Certificate in Leadership")
 - [ ] Elegir tema del TFM y enviar el formulario de propuesta (abierto hasta el **15 feb 2027**) → [TFM](02-tfm/README.md)
-- [ ] Asistir a 2 clases en directo por asignatura (0,5 pts c/u). Llevo: Innovación 2/2 ✅ · Estratégica 2/2 ✅ · Marketing 1/2 · Entorno 1/2 · Finanzas 1/2
+- [ ] Asistir a 2 clases en directo por asignatura (0,5 pts c/u). Llevo: Innovación 2/2 ✅ · Estratégica 2/2 ✅ · Marketing 2/2 ✅ · Entorno 1/2 · Finanzas 1/2
 - [ ] Confirmar con la mentora la programación del programa Fintech (muestra contenido de RR. HH.)
 
 ## 🗂️ Mapa del repositorio

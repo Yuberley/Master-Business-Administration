@@ -30,6 +30,8 @@
 
 > ⚠️ **Las "Clases" de todas las asignaturas comparten la misma dirección (`pv.lti.unir.net/sesiones`) y la herramienta solo recuerda la última asignatura abierta.** Si tienes la pestaña de Finanzas abierta y luego abres Entorno en otra, al volver a Finanzas (o recargarla) verás y descargarás las clases de **Entorno**. Comprobado el 2026-11-25. **Regla:** abrir las Clases de **una asignatura a la vez** y, antes de descargar, confirmar que el nombre de la sesión (`…-ESTRA`, `-INNO`, `-MKT…`, `-ENTORNO`, `-FINANZAS`, `-SEMFIN`) corresponde a la asignatura.
 >
+> ✅ **Asistencia en directo: solo cuenta la que el campus marca.** En *Clases*, cada sesión pasada muestra "Has asistido en directo" o "No has asistido en directo". Esa marca es la fuente de verdad para los 0,5 pts por clase, aunque se haya visto en directo por otra vía. Para que se registre, entrar a la sesión desde el botón **Unirse** de *Clases* con la sesión del campus iniciada (no con un enlace copiado en otro navegador). Criterio acordado el 2026-12-02.
+
 > Códigos de sesión vistos: `ESTRA` (Estratégica), `INNO` (Innovación), `ENTORNO` (Entorno Económico Global), `FINANZAS` (clase de Finanzas), `SEMFIN` (seminario de Finanzas). Finanzas tiene clases **y** seminarios: el mismo día puede haber dos grabaciones.
 | Foros | Foros de la asignatura |
 | Actividades y test | Enunciados y entregas de los casos, tests |

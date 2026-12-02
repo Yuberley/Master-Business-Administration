@@ -31,7 +31,7 @@
 
 | Actividad | Pts | Entrega | Estado | Nota |
 |---|---|---|---|---|
-| Asistencia a 2 clases en directo | 1,0 (2 × 0,5) | durante el cuatrimestre | 🟨 1/2 (1 dic, por confirmar en Calificaciones) | |
+| Asistencia a 2 clases en directo | 1,0 (2 × 0,5) | durante el cuatrimestre | ✅ 2/2 (el campus marca en directo 17 nov, 24 nov y 1 dic; comprobado 2 dic) | |
 | [Caso 1](casos/caso-1/README.md) — The Wombat Company | 4,0 | 13 dic 2026 17:59 | ⬜ pendiente | |
 | Caso 2 | 5,0 | 31 ene 2027 17:59 | ⬜ pendiente | |
 | Caso 3 | 5,0 | 21 feb 2027 17:59 | ⬜ pendiente | |
@@ -43,8 +43,8 @@ Los **martes, 13:00 hora de Colombia**. ⚠️ La próxima clase (Tema 3, compor
 
 | Fecha | Clase | Asistencia | Notas |
 |---|---|---|---|
-| 2026-11-17 (mar) | C1: presentación + Tema 1 | grabación | [nota](clases/2026-11-17-clase01.md) · [transcripción](clases/transcripciones/2026-11-17-clase01.md) |
-| 2026-11-24 (mar) | C2: Tema 2 + repaso + pautas del Caso 1 | grabación | [nota](clases/2026-11-24-clase02.md) · [transcripción](clases/transcripciones/2026-11-24-clase02.md) |
+| 2026-11-17 (mar) | C1: presentación + Tema 1 | ✅ **en directo** | [nota](clases/2026-11-17-clase01.md) · [transcripción](clases/transcripciones/2026-11-17-clase01.md) |
+| 2026-11-24 (mar) | C2: Tema 2 + repaso + pautas del Caso 1 | ✅ **en directo** | [nota](clases/2026-11-24-clase02.md) · [transcripción](clases/transcripciones/2026-11-24-clase02.md) |
 | 2026-12-01 (mar) | C3: diagnóstico del Caso 1 + actividad 4P en salas | ✅ **en directo** (sala 4, Promoción) | [nota](clases/2026-12-01-clase03.md) · [transcripción](clases/transcripciones/2026-12-01-clase03.md) |
 
 ## Recursos
