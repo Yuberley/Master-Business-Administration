@@ -85,7 +85,7 @@ Fuente: [diapositivas del diagnóstico](caso-1-wombat-diagnostico-estrategico.pd
 | Anexos | permitidos | **sin anexos** |
 | Común | Calibri 11, interlineado 1,5, APA 7, PowerPoint de máx. 7 diapositivas, hoja de control (solo el representante) | igual |
 
-→ **Ir a lo seguro**: como máximo 4 páginas, en Word y sin anexos, y así se cumplen las dos versiones. Si hace falta, preguntarlo en el foro.
+→ **Decisión (2 dic): máximo 4 páginas, en Word (.docx) y sin anexos.** Cumple las dos versiones. No se pregunta en el foro.
 
 ## Estructura de las preguntas (diapositiva 24 del profesor)
 1. **Investigación comercial**: proponer un país, factores clave del entorno, entorno competitivo, contexto digital de la marca y público objetivo.
