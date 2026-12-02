@@ -11,7 +11,9 @@
 | Yeferson Yuberley Guerrero Castro (yo) | yefersonyuberle6217@comunidadunir.net | |
 | Vanessa Tafur Restrepo | vanessa.tafurre9283@comunidadunir.net | |
 
-**Canal de comunicación:** Microsoft 365 con la cuenta institucional (Outlook, Teams…). Grupo de WhatsApp / Teams: _(anotar cuando exista)_
+**Canal de comunicación:** grupo de WhatsApp **"G004 MBA UNIR"** (lo creé el 20 nov 2026; Derly entró el 24 nov y Vanessa el 25 nov). También Microsoft 365 con la cuenta institucional (Outlook, Teams…). Exportación del chat: `whatsapp/` (solo local, no va a git).
+
+> ⚠️ **Hay dos equipos G004.** El 25 nov se publicó en el grupo general otro "G004" con otras personas (Edna Parada, Mileidys Cantillo, Jesús Vergara, Stephania Martínez). Pasa también con G001, G002 y G008. En la portada de cada caso poner siempre los **nombres de los 4 integrantes** además del número; si hay dudas, preguntar al profesor.
 
 ## Cómo funciona el trabajo en equipo
 - Los **casos prácticos** de la evaluación continua se resuelven **en equipo**: se simulan situaciones profesionales reales y el equipo toma decisiones estratégicas.
@@ -25,14 +27,18 @@ Cada asignatura pide un **representante de equipo**, que entrega antes del **30 
 
 | Asignatura | Representante | Formulario entregado |
 |---|---|---|
-| Dirección Estratégica | Otro miembro del G004 | (lo sube su representante) |
-| Dirección de la Innovación | Otro miembro del G004 | (lo sube su representante) |
-| Dirección de Marketing | Otro miembro del G004 | (lo sube su representante) |
-| Entorno Económico Global | Otro miembro del G004 | (lo sube su representante) |
+| Dirección Estratégica | Vanessa Tafur | ✅ 30 nov 2026 |
+| Dirección de la Innovación | Mario Monzón | ✅ antes del 30 nov |
+| Dirección de Marketing | Vanessa Tafur | ✅ 30 nov 2026 |
+| Entorno Económico Global | Derly Díaz | ✅ 30 nov 2026 |
 | Finanzas Corporativas | Yo (Yeferson Yuberley Guerrero Castro) | ✅ 30 nov 2026 |
 
+Reparto acordado en el chat del equipo el 25 nov 2026; los cuatro confirmaron la subida el 30 nov.
+
 ## Acuerdos del equipo
-<!-- Reparto de tareas por caso, horarios de reunión, herramientas (Teams, Drive/OneDrive), normas internas -->
+- **Qué hace el representante** (según Mario, que lo consultó, y las instrucciones de los casos): recibe el trabajo final y lo pasa a los demás; además sube la **hoja de control** y el **PowerPoint** del caso. **Cada miembro sube el mismo documento común** en su aula.
+- Por tanto, **Vanessa** sube hoja de control y PowerPoint de los dos casos que vencen el **13 dic** (Estratégica y Marketing), y **yo** los de Finanzas (20 dic).
+- **Sin decidir todavía:** cómo se reparte cada caso. El 2 dic Vanessa propuso hacer juntos los casos de grupo (compartió el enunciado de Dualia) y Mario dijo que está poniéndose al día con las clases grabadas.
 
 ## Reuniones
 <!-- AAAA-MM-DD — asistentes — decisiones — tareas asignadas -->

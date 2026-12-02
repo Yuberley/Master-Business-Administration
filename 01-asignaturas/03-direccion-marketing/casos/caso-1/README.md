@@ -4,7 +4,7 @@ actividad: Caso 1
 puntos: 4,0
 entrega: 2026-12-13 17:59 (España)
 equipo: G004
-representante: otro miembro del G004 (confirmar quién)
+representante: Vanessa Tafur (G004; sube hoja de control y PowerPoint)
 estado: pendiente
 nota:
 ---

@@ -13,7 +13,7 @@ Campus: [Mi espacio](https://campusvirtual.unir.net/p/home) · [Aulas](https://c
 | Fecha (17:59 España) | Asignatura | Actividad | Pts | Estado |
 |---|---|---|---|---|
 | 29 nov 2026 | Prácticas | Solicitud de centro de prácticas y CV (enviada el 30 nov, fuera de plazo) | — | ✅ |
-| 30 nov 2026 | Las 5 asignaturas del 1Q | Representante de equipo (yo: Finanzas; el resto, otros miembros del G004) | — | ✅ |
+| 30 nov 2026 | Las 5 asignaturas del 1Q | Representante de equipo (yo: Finanzas · Vanessa: Estratégica y Marketing · Mario: Innovación · Derly: Entorno) | — | ✅ |
 | **13 dic 2026** | Dirección Estratégica | Caso 1 | 4,0 | ⬜ |
 | **13 dic 2026** | Dirección de Marketing | Caso 1 | 4,0 | ⬜ |
 | **20 dic 2026** | Finanzas Corporativas | Caso 1 | 4,0 | ⬜ |
@@ -49,6 +49,7 @@ Calendario completo de entregas y fechas clave → [calendario-academico.md](00-
 - [Microcredencial en Simulación Estratégica Empresarial con IA](04-programas-complementarios/microcredencial-simulacion-estrategica-ia/README.md) — hasta 11 jul 2027
 
 ## ✅ Pendientes (backlog)
+- [ ] **Acordar con el G004 el reparto de los Casos 1 de Estratégica y Marketing** (vencen el 13 dic; Vanessa, representante de ambas, propuso hacerlos juntos el 2 dic) → [Equipo G004](00-programa/equipo-g004.md)
 - [ ] Prácticas: esperar el gestor asignado por UNIR (solicitud enviada el 30 nov) → [Prácticas](03-practicas/README.md)
 - [ ] Completar documentación de matrícula pendiente (MBA y "Continuing Education Certificate in Leadership")
 - [ ] Descargar y leer la *Normativa de trabajo en equipo* (Aula de Información General)
@@ -61,7 +62,7 @@ Calendario completo de entregas y fechas clave → [calendario-academico.md](00-
 
 | Carpeta | Contenido |
 |---|---|
-| [00-programa](00-programa/) | [Plan de estudios](00-programa/plan-de-estudios.md) · [Calendario](00-programa/calendario-academico.md) · [Evaluación](00-programa/evaluacion.md) · [Equipo G004](00-programa/equipo-g004.md) · [Contactos](00-programa/contactos.md) · [Campus](00-programa/campus-unir.md) |
+| [00-programa](00-programa/) | [Plan de estudios](00-programa/plan-de-estudios.md) · [Calendario](00-programa/calendario-academico.md) · [Evaluación](00-programa/evaluacion.md) · [Equipo G004](00-programa/equipo-g004.md) · [Contactos](00-programa/contactos.md) · [Campus](00-programa/campus-unir.md) · [WhatsApp](00-programa/grupos-whatsapp.md) |
 | [01-asignaturas](01-asignaturas/) | Una carpeta por asignatura: ficha, programación, `temas/`, `clases/`, `casos/`, `recursos/` |
 | [02-tfm](02-tfm/README.md) | Trabajo Fin de Máster |
 | [03-practicas](03-practicas/README.md) | Prácticas externas |

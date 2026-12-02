@@ -22,3 +22,6 @@ desktop.ini
 
 # Configuración local de Claude
 .claude/settings.local.json
+
+# Exportaciones de chats de WhatsApp (datos personales de compañeros; solo en local)
+00-programa/whatsapp/

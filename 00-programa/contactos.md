@@ -4,6 +4,7 @@
 
 ## Mentora (MBA)
 **Lizeth Elena Tamara Hoyos** — acompañamiento académico, dudas de evaluación, calendario y trámites. Contacto por el campus (menú *Mentorías*).
+- **Línea de mentoría** (compartida por compañeros en el grupo de WhatsApp, 24 nov 2026; también aparece en el perfil del campus): (+57) 601 595 6238 · (+57) 601 595 6239, ext. 7123. Si la mentora no está, atiende otra persona y deja constancia.
 
 ## Profesores 1.er cuatrimestre
 
@@ -27,4 +28,5 @@
 
 ## Compañeros / grupos de estudio
 - **Equipo de trabajo G004** (casos en grupo): Mario Antonio Monzón Frías · Derly Xiomara Díaz Correa · Vanessa Tafur Restrepo → ver [equipo-g004.md](equipo-g004.md)
+- **Grupos de WhatsApp** (general "MBA 2026" y el del G004) → ver [grupos-whatsapp.md](grupos-whatsapp.md)
 <!-- Añadir aquí otros compañeros, grupos de WhatsApp/Teams, etc. -->
