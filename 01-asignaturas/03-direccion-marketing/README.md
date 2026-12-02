@@ -39,7 +39,7 @@
 **Puntos acumulados en continua:** 0 / 10
 
 ## Clases en directo
-Los **martes, 13:00 hora de Colombia**. Contacto con el profesor **solo** por el foro *Dinamización de clases*.
+Los **martes, 13:00 hora de Colombia**. ⚠️ La próxima clase (Tema 3, comportamiento del consumidor) pasa al **miércoles 9 dic** a la misma hora, porque el martes 8 es festivo en España (foro, 2 dic). Contacto con el profesor **solo** por el foro *Dinamización de clases*.
 
 | Fecha | Clase | Asistencia | Notas |
 |---|---|---|---|

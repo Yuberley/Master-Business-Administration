@@ -23,6 +23,7 @@ nota:
   - Objetivos declarados del caso ([captura 0:36](video/captura-0036-objetivos.jpg)): conocer la empresa y su CEO, practicar los conceptos vistos, y dirección estratégica de marketing, posicionamiento de marca, segmentación y generación de valor para el cliente.
 - Instrucciones (versión del foro): [caso-1-the-wombat-company-instrucciones-foro.docx](caso-1-the-wombat-company-instrucciones-foro.docx).
 - Instrucciones (versión de *Actividades y test*): [caso-1-the-wombat-company-instrucciones-actividad.docx](caso-1-the-wombat-company-instrucciones-actividad.docx). **El texto es idéntico** al de la versión del foro; solo cambia el formato.
+- **Diapositivas del diagnóstico estratégico** (foro, 1 dic; también en *Documentación › Casos de estudio evaluativos*): [caso-1-wombat-diagnostico-estrategico.pdf](caso-1-wombat-diagnostico-estrategico.pdf). Incluyen el resultado de la pizarra 4P de las 4 salas.
 
 ## Resumen del vídeo (≈19 min)
 > Fuente: vídeo "Video Talk Caso WOMBAT" (Panopto UNIR), a partir de sus subtítulos automáticos. Consultado el 2026-11-30. Entrevista de **Brenda Vázquez** (docente de Dirección de Marketing) a **Juan Martínez Nájera**, CEO. Al presentarlo, la docente habla de "esta entrevista **y del documento**": puede que haya un texto que aún no está publicado.
@@ -74,6 +75,38 @@ Sois el equipo directivo responsable del crecimiento de The Wombat Company en **
 - **Cada alumno entrega el mismo documento común.** El representante, además, adjunta la **hoja de control** y un **PowerPoint de máx. 7 diapositivas** con el resumen.
 - Plagio en más de una pregunta = falta grave.
 
+### ⚠️ Formato según las diapositivas del profesor (1 dic): no coincide con las instrucciones
+Fuente: [diapositivas del diagnóstico](caso-1-wombat-diagnostico-estrategico.pdf), diapositiva 26.
+
+| Punto | Instrucciones (docx) | Diapositivas del profesor |
+|---|---|---|
+| Extensión | máx. **4** páginas | máx. **5** páginas (sin portada, índice, bibliografía ni hoja de control) |
+| Formato | Word **o PDF** | **Solo Word (.docx)**, A4, márgenes de 2,5 cm |
+| Anexos | permitidos | **sin anexos** |
+| Común | Calibri 11, interlineado 1,5, APA 7, PowerPoint de máx. 7 diapositivas, hoja de control (solo el representante) | igual |
+
+→ **Ir a lo seguro**: como máximo 4 páginas, en Word y sin anexos, y así se cumplen las dos versiones. Si hace falta, preguntarlo en el foro.
+
+## Estructura de las preguntas (diapositiva 24 del profesor)
+1. **Investigación comercial**: proponer un país, factores clave del entorno, entorno competitivo, contexto digital de la marca y público objetivo.
+2. **Ruta estratégica**: especialización sectorial, escalabilidad o expansión e internacionalización.
+3. **Tácticas**: 4 tácticas concretas, viables y alineadas.
+
+**Cadena del negocio** (diapositiva 25): Wombat ofrece estrategias de marketing digital que aportan visibilidad, autoridad de marca y contactos comerciales → a su **cliente (B2B)** → que vende a **sus propios clientes (B2B o B2C)**. Lema del CEO: "**Entender el negocio del cliente**".
+
+## Resultado de la pizarra 4P de toda la clase (1 dic)
+Capturas: [Producto y Precio](../../clases/capturas/2026-12-01-clase03/resultado-4p-producto-precio.png) · [Plaza y Promoción](../../clases/capturas/2026-12-01-clase03/resultado-4p-plaza-promocion.png). Es material de la clase: hay que reelaborarlo y no copiarlo tal cual.
+- **Producto** (sala 1): marketing digital 360°, webs y comunicación visual. Resuelve la necesidad de presencia digital, captar clientes y ganar competitividad. Se diferencia por soluciones a medida, afinidad de idioma, trabajo en remoto, diagnóstico gratuito, IA y datos, orientación a resultados y acompañamiento después de la consultoría.
+- **Precio** (sala 2, **con cifras para Colombia**):
+  - Diseño web: **900.000–1.800.000 COP** por proyecto.
+  - SEO local: **desde 1.000.000 COP/mes**. Google Ads: **desde 500.000 COP/mes**, más el presupuesto de anuncios.
+  - Redes sociales: **desde 900.000 COP/mes**, con 8 publicaciones.
+  - Competencia citada: Impulso Web, 1.200.000 COP el primer año; SRMarketing, desde 1.500.000 COP. Otras referencias: Codario Labs, KaosMedia, Altavista Digital.
+  - Condiciones: diagnóstico gratuito; la web se paga 50 % al iniciar, 30 % al aprobar el diseño y 20 % al publicar; SEO, SEM y redes se facturan cada mes, por separado o combinados.
+  - ⚠️ Son datos que **aportó la sala**, no del vídeo: hay que **verificarlos y citarlos** si se usan.
+- **Plaza** (sala 3): canales digitales (web, redes, reuniones online, WhatsApp Business). Operación desde Logroño para España, Latinoamérica, EE. UU. y Europa sin coste de expansión territorial. **Canal de cierre según el mercado: formularios en España, WhatsApp en Latinoamérica**. El evento en La Rioja con *streaming* sirve para captar y fidelizar. Como el servicio es intangible, la entrega depende de **protocolizar los flujos de trabajo**, lo que conecta con el reto humano del CEO. Web, redes y email deben estar sincronizados para una experiencia uniforme.
+- **Promoción** (sala 4, la mía): ver [la nota de la clase](../../clases/2026-12-01-clase03.md#lo-que-respondió-mi-sala-sala-4-promoción).
+
 ## Reparto en el equipo G004
 | Integrante | Parte asignada | Estado |
 |---|---|---|
@@ -88,7 +121,7 @@ Sois el equipo directivo responsable del crecimiento de The Wombat Company en **
 - [ ] Elegir país y ruta estratégica (A/B/C) con el equipo
 - [ ] Repartir tareas en el G004
 - [ ] Análisis del entorno y público objetivo (herramientas candidatas: PESTEL, 5 fuerzas, segmentación, propuesta de valor)
-- [ ] Borrador (4 págs.) + PowerPoint (7 diapositivas)
+- [ ] Borrador (máx. 4 págs. en Word y sin anexos; ver choque de formato arriba) + PowerPoint (7 diapositivas)
 - [ ] Revisión contra la rúbrica
 - [ ] Entrega en el campus (13 dic 17:59 España)
 - [ ] Debate en comité de dirección (semana del 14–18 dic)
