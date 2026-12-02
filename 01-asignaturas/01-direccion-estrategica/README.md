@@ -32,7 +32,7 @@
 
 | Actividad | Pts | Entrega | Estado | Nota |
 |---|---|---|---|---|
-| Asistencia a 2 clases en directo | 1,0 (2 × 0,5) | durante el cuatrimestre | 🟨 1/2 (25 nov, por confirmar en Calificaciones) | |
+| Asistencia a 2 clases en directo | 1,0 (2 × 0,5) | durante el cuatrimestre | ✅ 2/2 (19 y 25 nov; el campus marca ambas en directo, comprobado 2 dic) | |
 | Caso 1 | 4,0 | 13 dic 2026 17:59 | ⬜ pendiente | |
 | Caso 2 | 5,0 | 31 ene 2027 17:59 | ⬜ pendiente | |
 | Caso 3 | 5,0 | 28 feb 2027 17:59 | ⬜ pendiente | |
@@ -44,7 +44,7 @@ Normalmente los **miércoles, 15:00 hora de Colombia**.
 
 | Fecha | Clase | Asistencia | Notas |
 |---|---|---|---|
-| 2026-11-19 (jue) | C1: presentación + Tema 1 | grabación | [nota](clases/2026-11-19-clase01.md) · [transcripción](clases/transcripciones/2026-11-19-clase01.md) |
+| 2026-11-19 (jue) | C1: presentación + Tema 1 | ✅ **en directo** | [nota](clases/2026-11-19-clase01.md) · [transcripción](clases/transcripciones/2026-11-19-clase01.md) |
 | 2026-11-25 (mié) | C2–C3: Tema 2 + repaso Bloque I | ✅ **en directo** | [nota](clases/2026-11-25-clase02.md) · [transcripción](clases/transcripciones/2026-11-25-clase02.md) |
 
 ## Recursos
