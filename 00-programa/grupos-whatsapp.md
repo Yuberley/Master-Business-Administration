@@ -11,8 +11,8 @@
 **Casos y entregas**
 - **Número de lote** de la portada: casi seguro es el código del grupo, **PER 18403 200L J OCT26** (está en el campus y en el [plan de estudios](plan-de-estudios.md)).
 - **Equipos con número repetido** (dos G001, G002, G004 y G008): poner siempre los nombres de los integrantes en la portada.
-- **Bitácora / declaración de uso de IA**: hay un documento oficial, *FEE_instrucciones_actividad_con_IA.pdf*, en el apartado **"Instrucciones IA"** de cada asignatura. Hay que incluirla en cada caso aunque las instrucciones del caso no lo repitan.
-- **Protocolo y reglas de las actividades grupales.pdf** (en el campus): explica cómo el representante anota los **indicadores de participación** de cada miembro (va con la hoja de control).
+- **Bitácora / declaración de uso de IA**: hay un documento oficial en el apartado **"Instrucciones IA"** de cada asignatura → resumido en [uso-ia-actividades.md](uso-ia-actividades.md) (vale el 20 % de cada caso).
+- **Protocolo de actividades grupales** (hoja de control y penalizaciones por participación) → resumido en [actividades-grupales.md](actividades-grupales.md).
 - Marketing, Caso 1: el caso es **solo el vídeo** (ya registrado en la ficha del caso).
 - Estratégica, clase del 2 dic: cada equipo/sala trabajó **solo la parte que le tocó** en clase; el caso completo se entrega igual.
 

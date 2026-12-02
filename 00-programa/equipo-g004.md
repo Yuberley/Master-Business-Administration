@@ -18,7 +18,8 @@
 ## Cómo funciona el trabajo en equipo
 - Los **casos prácticos** de la evaluación continua se resuelven **en equipo**: se simulan situaciones profesionales reales y el equipo toma decisiones estratégicas.
 - Existe también un **proyecto transversal** que integra varias asignaturas a partir de un *briefing*.
-- La **Normativa de trabajo en equipo** (Aula de Información General › Lo que necesitas saber › ¿Cómo se estudia? › Evaluación continua › Trabajos en grupo) explica cómo se configuran los grupos, cómo comunicarse, cómo se entrega la actividad grupal y cómo se evalúa. → Pendiente: descargarla y guardarla en `recursos/`.
+- Reglas oficiales (hoja de control, penalizaciones, regla de los 7 días) → [actividades-grupales.md](actividades-grupales.md). **Por caso: mínimo 3 reuniones con todos y 3 tareas por persona**, o hay penalización individual.
+- Apartado obligatorio de uso de IA (20 % de la nota de cada caso) → [uso-ia-actividades.md](uso-ia-actividades.md).
 - Dudas sobre el equipo: con la mentora.
 
 ## Representantes por asignatura
@@ -40,5 +41,17 @@ Reparto acordado en el chat del equipo el 25 nov 2026; los cuatro confirmaron la
 - Por tanto, **Vanessa** sube hoja de control y PowerPoint de los dos casos que vencen el **13 dic** (Estratégica y Marketing), y **yo** los de Finanzas (20 dic).
 - **Sin decidir todavía:** cómo se reparte cada caso. El 2 dic Vanessa propuso hacer juntos los casos de grupo (compartió el enunciado de Dualia) y Mario dijo que está poniéndose al día con las clases grabadas.
 
+## Propuesta de reparto para los Casos 1 del 13 dic (borrador, 2 dic 2026)
+Pendiente de enviar al grupo y de que el equipo la acepte. Cumple el protocolo: 3 reuniones y 3 tareas por persona en cada caso.
+
+**Reuniones** (Teams o Meet, 7 pm Colombia / 6 pm México): vie 4 dic (arranque, reparto y país/ruta de Marketing) · mar 8 dic (cada uno trae su borrador) · jue 10 dic (unir, revisar contra la rúbrica, versión final). Sáb 12: Vanessa prepara hoja de control y PowerPoint. Dom 13 antes de las 11:59 am Colombia (17:59 España): todos suben el documento.
+
+| | Estratégica (Dualia, ≤ 10 págs., PDF) | Marketing (Wombat, ≤ 4 págs., Word, sin anexos) |
+|---|---|---|
+| Mario | Valor para clientes e intérpretes · valor para empleados, socios y sociedad · introducción | Entorno competitivo y factores clave del país · contexto digital de la agencia · revisión de citas APA |
+| Derly | Valores y alineamiento interno · contexto España y expansión a Latinoamérica · conclusiones | Público objetivo prioritario · tácticas 1 y 2 · bibliografía |
+| Yuberley | Misión y visión · retos tecnológicos frente a la IA · página de uso de IA | Comparación de las 3 rutas y recomendación · tácticas 3 y 4 · página de uso de IA |
+| Vanessa | Valor compartido como defensa frente a la IA · sostenibilidad y reputación · edición final, PowerPoint (6 diap.) y hoja de control | Introducción y conexión entre partes · edición final · PowerPoint (7 diap.) y hoja de control |
+
 ## Reuniones
-<!-- AAAA-MM-DD — asistentes — decisiones — tareas asignadas -->
+<!-- AAAA-MM-DD — asistentes — decisiones — tareas asignadas (sirve para la hoja de control) -->

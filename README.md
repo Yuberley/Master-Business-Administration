@@ -49,13 +49,11 @@ Calendario completo de entregas y fechas clave → [calendario-academico.md](00-
 - [Microcredencial en Simulación Estratégica Empresarial con IA](04-programas-complementarios/microcredencial-simulacion-estrategica-ia/README.md) — hasta 11 jul 2027
 
 ## ✅ Pendientes (backlog)
-- [ ] **Acordar con el G004 el reparto de los Casos 1 de Estratégica y Marketing** (vencen el 13 dic; Vanessa, representante de ambas, propuso hacerlos juntos el 2 dic) → [Equipo G004](00-programa/equipo-g004.md)
+- [ ] **Acordar con el G004 el reparto de los Casos 1 de Estratégica y Marketing** (vencen el 13 dic). Hay propuesta lista para enviar: 3 reuniones y 3 tareas por persona en cada caso, o hay penalización individual → [Equipo G004](00-programa/equipo-g004.md) · [reglas](00-programa/actividades-grupales.md) · [uso de IA (20 % de la nota)](00-programa/uso-ia-actividades.md)
 - [ ] Prácticas: esperar el gestor asignado por UNIR (solicitud enviada el 30 nov) → [Prácticas](03-practicas/README.md)
 - [ ] Completar documentación de matrícula pendiente (MBA y "Continuing Education Certificate in Leadership")
-- [ ] Descargar y leer la *Normativa de trabajo en equipo* (Aula de Información General)
 - [ ] Elegir tema del TFM y enviar el formulario de propuesta (abierto hasta el **15 feb 2027**) → [TFM](02-tfm/README.md)
 - [ ] Asistir a 2 clases en directo por asignatura (0,5 pts c/u). Llevo: Innovación 2/2 ✅ · Estratégica 1/2 · Marketing 1/2 · Entorno 1/2 · Finanzas 1/2
-- [ ] Leer la **política de uso de IA de UNIR** (el uso de IA en las entregas hay que declararlo)
 - [ ] Confirmar con la mentora la programación del programa Fintech (muestra contenido de RR. HH.)
 
 ## 🗂️ Mapa del repositorio

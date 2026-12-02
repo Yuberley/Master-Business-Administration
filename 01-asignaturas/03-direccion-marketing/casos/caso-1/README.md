@@ -108,12 +108,14 @@ Capturas: [Producto y Precio](../../clases/capturas/2026-12-01-clase03/resultado
 - **Promoción** (sala 4, la mía): ver [la nota de la clase](../../clases/2026-12-01-clase03.md#lo-que-respondió-mi-sala-sala-4-promoción).
 
 ## Reparto en el equipo G004
+Propuesta del 2 dic, **pendiente de que el equipo la acepte** (detalle y reuniones en [equipo-g004.md](../../../../00-programa/equipo-g004.md#propuesta-de-reparto-para-los-casos-1-del-13-dic-borrador-2-dic-2026)). Además del caso, va 1 página de uso de IA (20 % de la nota; ver [uso-ia-actividades.md](../../../../00-programa/uso-ia-actividades.md)).
+
 | Integrante | Parte asignada | Estado |
 |---|---|---|
-| Mario | | |
-| Derly | | |
-| Yuberley (yo) | | |
-| Vanessa | | |
+| Mario | Entorno competitivo y factores clave · contexto digital · revisión de citas APA | propuesta |
+| Derly | Público objetivo · tácticas 1 y 2 · bibliografía | propuesta |
+| Yuberley (yo) | Comparación de rutas y recomendación · tácticas 3 y 4 · página de IA | propuesta |
+| Vanessa | Introducción y conexión · edición final · PowerPoint y hoja de control | propuesta |
 
 ## Plan de trabajo
 - [x] Resumen del vídeo e instrucciones en esta ficha (30 nov). Conviene ver igualmente el vídeo antes de la clase del 1 dic
