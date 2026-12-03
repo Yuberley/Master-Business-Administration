@@ -46,6 +46,8 @@ Normalmente los **miércoles, 15:00 hora de Colombia**.
 |---|---|---|---|
 | 2026-11-19 (jue) | C1: presentación + Tema 1 | ✅ **en directo** | [nota](clases/2026-11-19-clase01.md) · [transcripción](clases/transcripciones/2026-11-19-clase01.md) |
 | 2026-11-25 (mié) | C2–C3: Tema 2 + repaso Bloque I | ✅ **en directo** | [nota](clases/2026-11-25-clase02.md) · [transcripción](clases/transcripciones/2026-11-25-clase02.md) |
+| 2026-12-02 (mié) | C4: presentación del Caso 1 (Dualia) + pizarras en salas | ⬜ no cuenta (entré tarde; el campus marca "No has asistido") | [nota](clases/2026-12-02-clase03.md) · [transcripción](clases/transcripciones/2026-12-02-clase03.md) |
+| 2026-12-09 (mié) | próxima clase, 15:00 (60 min) | | |
 
 ## Recursos
 <!-- Lecturas, PDFs, enlaces útiles → archivos en recursos/ -->
