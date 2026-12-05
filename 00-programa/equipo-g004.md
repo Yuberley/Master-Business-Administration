@@ -39,7 +39,7 @@ Reparto acordado en el chat del equipo el 25 nov 2026; los cuatro confirmaron la
 ## Acuerdos del equipo
 - **Qué hace el representante** (según Mario, que lo consultó, y las instrucciones de los casos): recibe el trabajo final y lo pasa a los demás; además sube la **hoja de control** y el **PowerPoint** del caso. **Cada miembro sube el mismo documento común** en su aula.
 - Por tanto, **Vanessa** sube hoja de control y PowerPoint de los dos casos que vencen el **13 dic** (Estratégica y Marketing), y **yo** los de Finanzas (20 dic).
-- **Sin decidir todavía:** cómo se reparte cada caso. El 2 dic Vanessa propuso hacer juntos los casos de grupo (compartió el enunciado de Dualia) y Mario dijo que está poniéndose al día con las clases grabadas.
+- **Sin decidir todavía:** cómo se reparte cada caso. El 2 dic Vanessa propuso hacer juntos los casos de grupo (compartió el enunciado de Dualia) y Mario dijo que está poniéndose al día con las clases grabadas. El 3 dic Vanessa volvió a compartir el enunciado de Dualia y propuso repartir el trabajo; Mario sugirió tenerlo listo antes del 9 dic porque son dos casos. El 5 dic Vanessa insistió ("¿cómo nos dividimos el trabajo?") y Mario contestó que sigue viendo las clases (va por The Wombat Company). La reunión del 4 dic de la propuesta no se hizo.
 
 ## Propuesta de reparto para los Casos 1 del 13 dic (borrador, 2 dic 2026)
 Pendiente de enviar al grupo y de que el equipo la acepte. Cumple el protocolo: 3 reuniones y 3 tareas por persona en cada caso.
