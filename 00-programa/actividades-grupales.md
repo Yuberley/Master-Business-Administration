@@ -13,6 +13,8 @@
 - **Herramientas:** Office 365 de la cuenta @comunidadunir.net (Teams, Outlook…).
 
 ## Hoja de control y penalizaciones
+> Tabla literal en la pág. 3, punto 4 («Procedimiento de Control de Rendimiento de los Miembros del Equipo»); verificada el 5 dic 2026. El PDF no dice «obligatorio hacer 3»: habla de sesiones y tareas «recomendadas», y la tabla fija 3 como el mínimo sin penalización.
+
 Con cada actividad se entrega una **hoja de control por cada integrante** (la sube el representante junto al trabajo). Recoge dos datos:
 
 | Por integrante | 0–1 | 2 | 3 |
