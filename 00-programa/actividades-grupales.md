@@ -23,7 +23,9 @@ Con cada actividad se entrega una **hoja de control por cada integrante** (la su
 | Tareas o entregas que hizo | −30 % | −15 % | 0 % |
 | Si falla en las dos cosas | −60 % | −30 % | 0 % |
 
-La penalización se aplica sobre la nota de esa actividad. → **Regla práctica para el G004: en cada caso, mínimo 3 reuniones con todos y 3 tareas por persona**, y dejarlo anotado (fecha, quién asistió, qué hizo cada uno) para rellenar la hoja de control.
+La penalización se aplica sobre la nota de esa actividad.
+
+**Cómo es la hoja** (pág. 4, punto 6): una por integrante y por actividad, con dos filas en las que se marca con X: asistencia a reuniones de equipo («1 sesión o ninguna» / «2» / «3») y tareas o entregas realizadas («ninguna o solo una» / «dos» / «tres»). Las reuniones las organiza el propio equipo y las tareas son las partes del trabajo que se reparten; la hoja la rellena el equipo y la sube el representante. El PDF no aclara si una reunión que trate dos casos cuenta en las dos hojas. → **Regla práctica para el G004: en cada caso, mínimo 3 reuniones con todos y 3 tareas por persona**, y dejarlo anotado (fecha, quién asistió, qué hizo cada uno) para rellenar la hoja de control.
 
 ## Implicaciones para el G004
 - Repartir los casos por parejas (2 personas en un caso y 2 en otro) **penaliza**: quien no aparezca en un caso tendría 0 tareas ahí (−30 %). Todos tienen que participar en todos.
