@@ -42,7 +42,7 @@ Reparto acordado en el chat del equipo el 25 nov 2026; los cuatro confirmaron la
 - **Sin decidir todavía:** cómo se reparte cada caso. El 2 dic Vanessa propuso hacer juntos los casos de grupo (compartió el enunciado de Dualia) y Mario dijo que está poniéndose al día con las clases grabadas. El 3 dic Vanessa volvió a compartir el enunciado de Dualia y propuso repartir el trabajo; Mario sugirió tenerlo listo antes del 9 dic porque son dos casos. El 5 dic Vanessa insistió ("¿cómo nos dividimos el trabajo?") y Mario contestó que sigue viendo las clases (va por The Wombat Company). La reunión del 4 dic de la propuesta no se hizo.
 
 ## Propuesta de reparto para los Casos 1 del 13 dic (borrador del 2 dic; fechas rehechas el 5 dic)
-Mensaje listo para el grupo el 5 dic 2026; pendiente de que el equipo la acepte. Cumple el protocolo: 3 reuniones y 3 tareas por persona en cada caso.
+**Enviada al grupo el 5 dic 2026, 4:15–4:17 p. m.** (6 mensajes cortos, justo después de que Vanessa pidiera dividir el trabajo); pendiente de que el equipo la acepte. Cumple el protocolo: 3 reuniones y 3 tareas por persona en cada caso.
 
 **Reuniones** (Meet, 7 pm Colombia / 6 pm México; no chocan con ninguna clase): dom 6 dic (arranque, confirmar reparto y país/ruta de Marketing) · mié 9 dic (cada uno trae su parte en borrador; cumple lo que pidió Mario: tenerlo antes del 9) · vie 11 dic (unir, revisar contra la rúbrica, versión final). Sáb 12: Vanessa prepara hoja de control y PowerPoint. Dom 13 antes de las 11:59 am Colombia (17:59 España; no a las 5 pm como se dijo en el chat): todos suben el documento.
 
