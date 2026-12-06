@@ -46,8 +46,9 @@ Los conceptos marcados *(previsto)* aparecen en el temario y aún no tienen nota
 - [Ratios financieros (liquidez y endeudamiento)](ratios-financieros.md) — Finanzas T1–T2 ⭐ Caso 1
 - [Fondo de maniobra](fondo-de-maniobra.md) — Finanzas T2 ⭐ Caso 1
 - [Necesidades operativas de fondos (NOF)](necesidades-operativas-de-fondos.md) — Finanzas T2 ⭐ Caso 1
-- Cuenta de pérdidas y ganancias / EBITDA *(previsto)* — Finanzas T3
-- Estado de flujos de efectivo *(previsto)* — Finanzas T4
+- [EBITDA y cuenta de resultados](ebitda-cuenta-de-resultados.md) — Finanzas T3 ⭐ Caso 1
+- [ROA, ROE y análisis DuPont](rentabilidad-roa-roe-dupont.md) — Finanzas T3 ⭐ Caso 1
+- [Estado de flujos de efectivo](estado-flujos-de-efectivo.md) — Finanzas T4
 - VAN y TIR *(previsto)* — Finanzas T5
 - Valor terminal *(previsto)* — Finanzas T5
 - Valoración de empresas (DCF, múltiplos) *(previsto)* — Finanzas T9

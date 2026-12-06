@@ -18,8 +18,8 @@
 |---|---|---|---|---|
 | 1 | Visión estratégica de las finanzas empresariales | 1 | 🟨 clase vista | [clase 1](clases/2026-11-20-clase01.md) · [seminario I](clases/2026-11-20-clase02-seminario1.md) |
 | 2 | Análisis del balance. Indicadores clave de equilibrio | 2 | 🟨 clase vista | [clase 3](clases/2026-11-27-clase03.md) |
-| 3 | Análisis de la cuenta de pérdidas y ganancias | 3 | ⬜ pendiente | |
-| 4 | Otros estados financieros | 3 | ⬜ pendiente | |
+| 3 | Análisis de la cuenta de pérdidas y ganancias | 3 | 🟨 clase vista | [clase 4](clases/2026-12-04-clase04.md) |
+| 4 | Otros estados financieros | 3 | 🟨 clase vista | [clase 4](clases/2026-12-04-clase04.md) |
 | 5 | Estrategia y análisis de las inversiones productivas | 5 | ⬜ pendiente | |
 | 6 | Estrategia de financiación empresarial | 7 | ⬜ pendiente | |
 | 7 | Expansión internacional e impacto en finanzas corporativas | 9 | ⬜ pendiente | |
@@ -33,7 +33,7 @@
 
 | Actividad | Pts | Entrega | Estado | Nota |
 |---|---|---|---|---|
-| Asistencia a 2 clases en directo | 1,0 (2 × 0,5) | durante el cuatrimestre | 🟨 1/2 (27 nov, por confirmar en Calificaciones) | |
+| Asistencia a 2 clases en directo | 1,0 (2 × 0,5) | durante el cuatrimestre | ✅ 2/2 (27 nov y 4 dic; el campus marca ambas en directo, comprobado 6 dic) | |
 | Caso 1 | 4,0 | 20 dic 2026 17:59 | ⬜ pendiente | |
 | Caso 2 | 5,0 | 7 feb 2027 17:59 | ⬜ pendiente | |
 | Caso 3 | 5,0 | 28 feb 2027 17:59 | ⬜ pendiente | |
@@ -48,6 +48,8 @@ Los **viernes, 15:00 hora de Colombia** (algunos días hay seminario + clase).
 | 2026-11-20 (vie) 15:00 | C2: **Seminario I** (temas 1–4 por encima) | grabación | [nota](clases/2026-11-20-clase02-seminario1.md) · [transcripción](clases/transcripciones/2026-11-20-clase02-seminario1.md) |
 | 2026-11-20 (vie) 16:00 | C1: presentación + Tema 1 | grabación | [nota](clases/2026-11-20-clase01.md) · [transcripción](clases/transcripciones/2026-11-20-clase01.md) |
 | 2026-11-27 (vie) 15:00 | C3: Tema 2 (balance, fondo de maniobra, ratios, NOF) | ✅ **en directo** | [nota](clases/2026-11-27-clase03.md) · [transcripción](clases/transcripciones/2026-11-27-clase03.md) |
+| 2026-12-04 (vie) 15:00 | C4: Temas 3 y 4 (cuenta de resultados, EBITDA, ROA/ROE/DuPont, flujo de efectivo) | ✅ **en directo** | [nota](clases/2026-12-04-clase04.md) · [transcripción](clases/transcripciones/2026-12-04-clase04.md) |
+| 2026-12-11 (vie) 15:00 y 16:00 | Seminario + **presentación del Caso 1** | | |
 
 ## Recursos
 <!-- Lecturas, PDFs, enlaces útiles → archivos en recursos/ -->
