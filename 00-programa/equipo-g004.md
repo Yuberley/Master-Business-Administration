@@ -53,5 +53,8 @@ Reparto acordado en el chat del equipo el 25 nov 2026; los cuatro confirmaron la
 | Yuberley | Misión y visión · retos tecnológicos frente a la IA · página de uso de IA | Comparación de las 3 rutas y recomendación · tácticas 3 y 4 · página de uso de IA |
 | Vanessa | Valor compartido como defensa frente a la IA · sostenibilidad y reputación · edición final, PowerPoint (6 diap.) y hoja de control | Introducción y conexión entre partes · edición final · PowerPoint (7 diap.) y hoja de control |
 
+**Respuestas del 5 dic** (chat, tarde): nadie objetó el reparto por escrito (hubo audios). Mario no puede a las 7 pm CO (trabaja todo el día): propone 8 pm México / 9 pm Colombia, o de madrugada. Vanessa sale de trabajar a las 9 pm entre semana y preguntó si las reuniones son para trabajar o solo para dejar evidencia. Se acordó la **1.ª reunión el dom 6 dic a las 2 pm** (Vanessa y Derly confirmaron; Mario «espero que sí»). Vanessa me pidió subir los archivos del caso a un **Drive** para trabajar todos en la plantilla. Pendiente reprogramar las reuniones 2 y 3 (las 7 pm no le sirven a Mario).
+
 ## Reuniones
 <!-- AAAA-MM-DD — asistentes — decisiones — tareas asignadas (sirve para la hoja de control) -->
+- 2026-12-06 14:00 — convocada (1.ª de los Casos 1)
