@@ -122,7 +122,7 @@ Propuesta del 2 dic, **pendiente de que el equipo la acepte** (detalle y reunion
 ## Plan de trabajo
 - [x] Resumen del vídeo e instrucciones en esta ficha (30 nov). Conviene ver igualmente el vídeo antes de la clase del 1 dic
 - [x] Clase de diagnóstico estratégico (1 dic): ver [nota de la clase](../../clases/2026-12-01-clase03.md), con las preguntas de las 4P y la respuesta de la sala 4 (Promoción)
-- [ ] Elegir país y ruta estratégica (A/B/C) con el equipo
+- [ ] Elegir país y ruta estratégica (A/B/C) con el equipo — 6 dic: propuse **Colombia** en el grupo; pendiente que Mario confirme
 - [ ] Repartir tareas en el G004
 - [ ] Análisis del entorno y público objetivo (herramientas candidatas: PESTEL, 5 fuerzas, segmentación, propuesta de valor)
 - [ ] Borrador (máx. 4 págs. en Word y sin anexos; ver choque de formato arriba) + PowerPoint (7 diapositivas)
