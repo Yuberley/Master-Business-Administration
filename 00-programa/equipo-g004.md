@@ -59,4 +59,4 @@ Reparto acordado en el chat del equipo el 25 nov 2026; los cuatro confirmaron la
 
 ## Reuniones
 <!-- AAAA-MM-DD — asistentes — decisiones — tareas asignadas (sirve para la hoja de control) -->
-- 2026-12-06 14:00 — convocada (1.ª de los Casos 1)
+- 2026-12-06 14:00 — convocada (1.ª de los Casos 1), por Google Meet (enlace enviado al grupo a la 1:37 pm: https://meet.google.com/srw-tzon-auz). Vanessa preguntó por la hoja de control: le indiqué el Drive y el aula de Información general
