@@ -55,7 +55,7 @@ Reparto acordado en el chat del equipo el 25 nov 2026; los cuatro confirmaron la
 
 **Respuestas del 5 dic** (chat, tarde): nadie objetó el reparto por escrito (hubo audios). Mario no puede a las 7 pm CO (trabaja todo el día): propone 8 pm México / 9 pm Colombia, o de madrugada. Vanessa sale de trabajar a las 9 pm entre semana y preguntó si las reuniones son para trabajar o solo para dejar evidencia. Se acordó la **1.ª reunión el dom 6 dic a las 2 pm** (Vanessa y Derly confirmaron; Mario «espero que sí»). Vanessa me pidió subir los archivos del caso a un **Drive** para trabajar todos en la plantilla. Pendiente reprogramar las reuniones 2 y 3 (las 7 pm no le sirven a Mario).
 
-**Drive del equipo** (creado el 6 dic 2026 en mi Google Drive personal): carpeta [G004 MBA UNIR - Casos 1 (13 dic)](https://drive.google.com/drive/folders/1u3ODHD6GbuYNwsMmjBkVbSBmTwaHqdnr) con el enunciado de Dualia, las instrucciones y el diagnóstico de clase de Wombat, y la hoja de control. El 6 dic a las 12:09 pm compartí en el grupo el enlace del documento de trabajo (Google Docs, con permiso de edición) y confirmé la reunión de las 2 pm.
+**Drive del equipo** (creado el 6 dic 2026 en mi Google Drive personal): carpeta [G004 MBA UNIR - Casos 1 (13 dic)](https://drive.google.com/drive/folders/1u3ODHD6GbuYNwsMmjBkVbSBmTwaHqdnr) con el enunciado de Dualia, las instrucciones y el diagnóstico de clase de Wombat, y la hoja de control. El 6 dic a las 12:09 pm compartí en el grupo el enlace del documento de trabajo (Google Docs) y confirmé la reunión de las 2 pm.
 
 ## Reuniones
 <!-- AAAA-MM-DD — asistentes — decisiones — tareas asignadas (sirve para la hoja de control) -->
