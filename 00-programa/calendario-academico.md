@@ -25,7 +25,7 @@
 
 > Nota 2 del calendario: los tribunales de defensa del TFM se celebran **entre 30 y 90 días** después de la fecha de entrega.
 
-## Entregas del 1.er cuatrimestre (todas a las 17:59, hora de España)
+## Entregas del 1.er cuatrimestre (todas a las 17:59, hora de Colombia = 23:59 en España)
 
 | Fecha | Asignatura | Actividad | Pts |
 |---|---|---|---|
@@ -49,7 +49,7 @@
 
 Además, en todas las asignaturas: **asistencia a 2 clases en directo a elegir** (0,5 pts c/u).
 
-> ⏰ Hora de entrega 17:59 de España ≈ 11:59 en Colombia (UTC-5) mientras España esté en horario de invierno (UTC+1).
+> ⏰ Hora de entrega: **17:59 en Colombia** (UTC-5) = 23:59 en España (horario de invierno, UTC+1). El campus muestra las horas en la zona del perfil (Colombia); comprobado con la API de Moodle el 6 dic 2026 (vencimiento 22:59 UTC).
 
 ## Programas complementarios
 

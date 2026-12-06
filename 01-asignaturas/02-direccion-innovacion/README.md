@@ -45,6 +45,7 @@ Los **miércoles, 09:00 hora de Colombia**.
 | 2026-11-18 (mié) | C1: presentación + Tema 1 | ✅ **en directo** (participé) | [nota](clases/2026-11-18-clase01.md) · [transcripción](clases/transcripciones/2026-11-18-clase01.md) |
 | 2026-11-25 (mié) | C2–C3: Tema 2 + repaso Bloque 1 | ✅ **en directo** (participé) | [nota](clases/2026-11-25-clase02.md) · [transcripción](clases/transcripciones/2026-11-25-clase02.md) |
 | 2026-12-02 (mié) | C4: Tema 3 (matriz de tendencias, design thinking, Gartner) | ✅ **en directo** | [nota](clases/2026-12-02-clase03.md) · [transcripción](clases/transcripciones/2026-12-02-clase03.md) |
+| 2026-12-09 (mié) | próxima clase, 09:00 (60 min): Tema 4 | | |
 
 ## Recursos
 - Presentaciones de cada clase → pestaña *Documentación* del aula.

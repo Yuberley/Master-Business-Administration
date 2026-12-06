@@ -2,7 +2,7 @@
 asignatura:
 actividad: Caso N
 puntos: <!-- 4,0 / 5,0 -->
-entrega: <!-- AAAA-MM-DD 17:59 (España) -->
+entrega: <!-- AAAA-MM-DD 17:59 (Colombia; 23:59 España) -->
 equipo: G004
 representante: <!-- quién entrega en esta asignatura -->
 estado: pendiente <!-- pendiente | en curso | entregado | calificado -->

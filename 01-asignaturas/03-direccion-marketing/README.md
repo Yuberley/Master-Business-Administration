@@ -46,6 +46,7 @@ Los **martes, 13:00 hora de Colombia**. ⚠️ La próxima clase (Tema 3, compor
 | 2026-11-17 (mar) | C1: presentación + Tema 1 | ✅ **en directo** | [nota](clases/2026-11-17-clase01.md) · [transcripción](clases/transcripciones/2026-11-17-clase01.md) |
 | 2026-11-24 (mar) | C2: Tema 2 + repaso + pautas del Caso 1 | ✅ **en directo** | [nota](clases/2026-11-24-clase02.md) · [transcripción](clases/transcripciones/2026-11-24-clase02.md) |
 | 2026-12-01 (mar) | C3: diagnóstico del Caso 1 + actividad 4P en salas | ✅ **en directo** (sala 4, Promoción) | [nota](clases/2026-12-01-clase03.md) · [transcripción](clases/transcripciones/2026-12-01-clase03.md) |
+| 2026-12-09 (mié) | próxima clase, 13:00 (60 min): Tema 3, comportamiento del consumidor (movida del martes 8, festivo en España) | | |
 
 ## Recursos
 - Caso 1 (The Wombat Company): **solo vídeo** (entrevista al CEO) + Word de instrucciones; no hay documento de 21 págs. (lo aclaró el profesor en el foro el 24 nov). Ver [ficha del caso](casos/caso-1/README.md).

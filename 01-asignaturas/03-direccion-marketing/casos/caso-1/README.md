@@ -2,7 +2,7 @@
 asignatura: Dirección de Marketing
 actividad: Caso 1
 puntos: 4,0
-entrega: 2026-12-13 17:59 (España)
+entrega: 2026-12-13 17:59 (Colombia; 23:59 España)
 equipo: G004
 representante: Vanessa Tafur (G004; sube hoja de control y PowerPoint)
 estado: pendiente
@@ -127,7 +127,7 @@ Propuesta del 2 dic, **pendiente de que el equipo la acepte** (detalle y reunion
 - [ ] Análisis del entorno y público objetivo (herramientas candidatas: PESTEL, 5 fuerzas, segmentación, propuesta de valor)
 - [ ] Borrador (máx. 4 págs. en Word y sin anexos; ver choque de formato arriba) + PowerPoint (7 diapositivas)
 - [ ] Revisión contra la rúbrica
-- [ ] Entrega en el campus (13 dic 17:59 España)
+- [ ] Entrega en el campus (13 dic 17:59 Colombia)
 - [ ] Debate en comité de dirección (semana del 14–18 dic)
 
 ## Análisis

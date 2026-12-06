@@ -10,7 +10,7 @@ Campus: [Mi espacio](https://campusvirtual.unir.net/p/home) · [Aulas](https://c
 
 ## 🔥 Próximas entregas
 
-| Fecha (17:59 España) | Asignatura | Actividad | Pts | Estado |
+| Fecha (17:59 Colombia) | Asignatura | Actividad | Pts | Estado |
 |---|---|---|---|---|
 | 29 nov 2026 | Prácticas | Solicitud de centro de prácticas y CV (enviada el 30 nov, fuera de plazo) | — | ✅ |
 | 30 nov 2026 | Las 5 asignaturas del 1Q | Representante de equipo (yo: Finanzas · Vanessa: Estratégica y Marketing · Mario: Innovación · Derly: Entorno) | — | ✅ |

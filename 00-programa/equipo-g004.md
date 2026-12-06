@@ -24,7 +24,7 @@
 
 ## Representantes por asignatura
 
-Cada asignatura pide un **representante de equipo**, que entrega antes del **30 nov 2026, 17:59 (España)** un formulario con su nombre, apellidos y equipo (actividad "Representante de equipo" en *Actividades y test*).
+Cada asignatura pide un **representante de equipo**, que entrega antes del **30 nov 2026, 17:59 (Colombia)** un formulario con su nombre, apellidos y equipo (actividad "Representante de equipo" en *Actividades y test*).
 
 | Asignatura | Representante | Formulario entregado |
 |---|---|---|
@@ -44,7 +44,7 @@ Reparto acordado en el chat del equipo el 25 nov 2026; los cuatro confirmaron la
 ## Propuesta de reparto para los Casos 1 del 13 dic (borrador del 2 dic; fechas rehechas el 5 dic)
 **Enviada al grupo el 5 dic 2026, 4:15–4:17 p. m.** (6 mensajes cortos, justo después de que Vanessa pidiera dividir el trabajo); pendiente de que el equipo la acepte. Cumple el protocolo: 3 reuniones y 3 tareas por persona en cada caso.
 
-**Reuniones** (Meet, 7 pm Colombia / 6 pm México; no chocan con ninguna clase): dom 6 dic (arranque, confirmar reparto y país/ruta de Marketing) · mié 9 dic (cada uno trae su parte en borrador; cumple lo que pidió Mario: tenerlo antes del 9) · vie 11 dic (unir, revisar contra la rúbrica, versión final). Sáb 12: Vanessa prepara hoja de control y PowerPoint. Dom 13 antes de las 11:59 am Colombia (17:59 España; no a las 5 pm como se dijo en el chat): todos suben el documento.
+**Reuniones** (Meet, 7 pm Colombia / 6 pm México; no chocan con ninguna clase): dom 6 dic (arranque, confirmar reparto y país/ruta de Marketing) · mié 9 dic (cada uno trae su parte en borrador; cumple lo que pidió Mario: tenerlo antes del 9) · vie 11 dic (unir, revisar contra la rúbrica, versión final). Sáb 12: Vanessa prepara hoja de control y PowerPoint. Dom 13 antes de las 17:59 Colombia (23:59 España; lo que se dijo en el chat, "5 pm", era correcto; corregido el 6 dic tras comprobarlo en Moodle), mejor con margen: todos suben el documento.
 
 | | Estratégica (Dualia, ≤ 10 págs., PDF) | Marketing (Wombat, ≤ 4 págs., Word, sin anexos) |
 |---|---|---|

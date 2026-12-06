@@ -1,7 +1,7 @@
 # Caso 1 — DUALIA (interpretación telefónica) · Dirección Estratégica
 
 - **Tipo:** caso práctico grupal (equipo G004)
-- **Fecha límite:** 13 dic 2026, 17:59 (hora España) · disponible desde 15 nov 2026
+- **Fecha límite:** 13 dic 2026, 17:59 (hora Colombia; 23:59 España) · disponible desde 15 nov 2026
 - **Estado:** ⬜ en curso — trabajado en clase en directo el 2 dic 2026 (pizarra Zoom; ver [nota de la clase](../../clases/2026-12-02-clase03.md)). El profesor unirá las 5 pizarras y enviará las conclusiones: archivarlas aquí cuando lleguen.
 - **Fuente:** campus, actividad `mod/assign/view.php?id=274645` (consultado 2 dic 2026); material: [enunciado-original.docx](enunciado-original.docx) y podcast con el CEO (`podcast-caso-dualia.mp4`, no se sube a git)
 

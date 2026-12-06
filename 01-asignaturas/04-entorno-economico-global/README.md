@@ -40,6 +40,7 @@
 |---|---|---|---|
 | 2026-11-20 (vie) | C1: presentación + Tema 1 | grabación | [nota](clases/2026-11-20-clase01.md) · [transcripción](clases/transcripciones/2026-11-20-clase01.md) |
 | 2026-11-26 (jue) | C2: Tema 1 (cont.) | ✅ **en directo** | [nota](clases/2026-11-26-clase02.md) · [transcripción](clases/transcripciones/2026-11-26-clase02.md) |
+| 2026-12-10 (jue) | próxima clase, 09:00 (60 min): Tema 2 — **la que falta para 2/2** | | |
 
 ## Recursos
 - **Política de uso de IA de UNIR** (en la plataforma): se permite, pero **hay que declararlo**.
