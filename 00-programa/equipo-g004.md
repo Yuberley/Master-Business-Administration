@@ -60,8 +60,11 @@ Reparto acordado en el chat del equipo el 25 nov 2026; los cuatro confirmaron la
 **Documentos de trabajo** (Google Docs creados el 6 dic 2026, uno en la subcarpeta de cada materia; traen portada, índice, cada sección con su responsable y extensión orientativa, guía en gris de qué va en cada parte y la página de uso de IA):
 - Dualia: https://docs.google.com/document/d/1fzdYkY_lHvem-4b4cYxwyyrDEa5gcTr_pT0zUswjlqw/edit
 - Wombat: https://docs.google.com/document/d/14blzza2IUv1d4hG4eIPwydWwkGLfL1EosHCNfJgPYSg/edit
-- Heredan el acceso de la carpeta (**Lector**): para que el equipo escriba hay que cambiar la carpeta a **Editor**.
+- Acceso: **cualquiera con el enlace puede editar** (comprobado el 6 dic en el cuadro Compartir del documento de Dualia).
+- Su guía decía "11:59 am de Colombia (17:59 España)"; corregida el 6 dic en los dos documentos a **5:59 pm de Colombia (23:59 España)**.
 
 ## Reuniones
 <!-- AAAA-MM-DD — asistentes — decisiones — tareas asignadas (sirve para la hoja de control) -->
 - 2026-12-06 14:00 — **1.ª reunión de los Casos 1** (Google Meet, https://meet.google.com/srw-tzon-auz). Asistentes: yo y Vanessa (casi toda la sesión); Derly solo una parte (se salió, no se sabe si por conexión); Mario no pudo unirse. Acuerdo: trabajar en un archivo compartido por caso, dentro de la subcarpeta de cada materia en el Drive (Dualia máx. 10 págs., Wombat máx. 4). Vanessa está de acuerdo con el reparto que propuse; a las 2:29 pm pedí en el grupo la opinión de Mario y Derly y avisé que creo los archivos y avanzo mis partes entre el 6 y el 7 dic. Antes, Vanessa preguntó por la hoja de control: es **una sola hoja por caso, con un bloque por integrante** (el nombre del archivo en el Drive dice "una por integrante" por error).
+- 2026-12-06, chat después de la reunión: **Derly está de acuerdo con su parte** ("así como lo planteaste"); **Mario** dice que hará lo que le toca, esté de acuerdo o no. Propuse la 2.ª reunión el **jue 10 en la noche** y la 3.ª el **sáb 12** para confirmar y subir; Vanessa aceptó ("reuniones cortas y al punto"). **Mario no puede jue 10 ni vie 11** (prepara un compromiso del 19 con su equipo de trabajo). Pendiente reubicar las reuniones 2 y 3.
+- 2026-12-06 16:16 — avisé en el grupo (7 mensajes) los enlaces de los dos documentos de trabajo (ya editables), la hora real de entrega (dom 13, 5:59 pm Colombia; meta: listo el sábado) y propuse a Mario la **2.ª reunión el mié 9 a las 9:30 pm Colombia / 8:30 pm México** y la **3.ª el sáb 12 en la tarde**. Pendiente su respuesta.
