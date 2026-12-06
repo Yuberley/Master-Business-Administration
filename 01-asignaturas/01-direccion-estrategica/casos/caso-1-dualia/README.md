@@ -86,6 +86,8 @@ Pizarra Zoom «Análisis del marco estratégico en Dualia» (solo lectura para a
 
 ## Reparto del equipo G004
 
+**Documento de trabajo compartido** (Google Docs, 6 dic 2026, en la subcarpeta del Drive del G004): https://docs.google.com/document/d/1fzdYkY_lHvem-4b4cYxwyyrDEa5gcTr_pT0zUswjlqw/edit. Acordado en la 1.ª reunión: cada uno escribe su sección ahí.
+
 _Pendiente de acordar._
 
 ## Feedback

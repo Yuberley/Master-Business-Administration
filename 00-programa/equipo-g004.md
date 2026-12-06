@@ -57,6 +57,11 @@ Reparto acordado en el chat del equipo el 25 nov 2026; los cuatro confirmaron la
 
 **Drive del equipo** (creado el 6 dic 2026 en mi Google Drive personal): carpeta [G004 MBA UNIR - Casos 1 (13 dic)](https://drive.google.com/drive/folders/1u3ODHD6GbuYNwsMmjBkVbSBmTwaHqdnr) organizada (6 dic) en dos subcarpetas: «Dirección Estratégica - Caso 1 Dualia» (enunciado) y «Marketing - Caso 1 Wombat» (instrucciones y diagnóstico de clase); la hoja de control queda en la raíz como plantilla para los dos. Acceso: cualquiera con el enlace, como **Lector** (para que editen hay que cambiarlo a Editor). El 6 dic a las 12:09 pm compartí en el grupo el enlace del documento de trabajo (Google Docs) y confirmé la reunión de las 2 pm.
 
+**Documentos de trabajo** (Google Docs creados el 6 dic 2026, uno en la subcarpeta de cada materia; traen portada, índice, cada sección con su responsable y extensión orientativa, guía en gris de qué va en cada parte y la página de uso de IA):
+- Dualia: https://docs.google.com/document/d/1fzdYkY_lHvem-4b4cYxwyyrDEa5gcTr_pT0zUswjlqw/edit
+- Wombat: https://docs.google.com/document/d/14blzza2IUv1d4hG4eIPwydWwkGLfL1EosHCNfJgPYSg/edit
+- Heredan el acceso de la carpeta (**Lector**): para que el equipo escriba hay que cambiar la carpeta a **Editor**.
+
 ## Reuniones
 <!-- AAAA-MM-DD — asistentes — decisiones — tareas asignadas (sirve para la hoja de control) -->
 - 2026-12-06 14:00 — **1.ª reunión de los Casos 1** (Google Meet, https://meet.google.com/srw-tzon-auz). Asistentes: yo y Vanessa (casi toda la sesión); Derly solo una parte (se salió, no se sabe si por conexión); Mario no pudo unirse. Acuerdo: trabajar en un archivo compartido por caso, dentro de la subcarpeta de cada materia en el Drive (Dualia máx. 10 págs., Wombat máx. 4). Vanessa está de acuerdo con el reparto que propuse; a las 2:29 pm pedí en el grupo la opinión de Mario y Derly y avisé que creo los archivos y avanzo mis partes entre el 6 y el 7 dic. Antes, Vanessa preguntó por la hoja de control: es **una sola hoja por caso, con un bloque por integrante** (el nombre del archivo en el Drive dice "una por integrante" por error).

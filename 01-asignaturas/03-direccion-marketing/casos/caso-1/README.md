@@ -108,6 +108,8 @@ Capturas: [Producto y Precio](../../clases/capturas/2026-12-01-clase03/resultado
 - **Promoción** (sala 4, la mía): ver [la nota de la clase](../../clases/2026-12-01-clase03.md#lo-que-respondió-mi-sala-sala-4-promoción).
 
 ## Reparto en el equipo G004
+
+**Documento de trabajo compartido** (Google Docs, 6 dic 2026, en la subcarpeta del Drive del G004): https://docs.google.com/document/d/14blzza2IUv1d4hG4eIPwydWwkGLfL1EosHCNfJgPYSg/edit. Acordado en la 1.ª reunión: cada uno escribe su sección ahí.
 Propuesta del 2 dic, **pendiente de que el equipo la acepte** (detalle y reuniones en [equipo-g004.md](../../../../00-programa/equipo-g004.md#propuesta-de-reparto-para-los-casos-1-del-13-dic-borrador-2-dic-2026)). Además del caso, va 1 página de uso de IA (20 % de la nota; ver [uso-ia-actividades.md](../../../../00-programa/uso-ia-actividades.md)).
 
 | Integrante | Parte asignada | Estado |
