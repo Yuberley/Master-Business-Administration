@@ -67,6 +67,23 @@ Pizarra Zoom «Análisis del marco estratégico en Dualia» (solo lectura para a
 - **Visión:** notas vacías (por completar en clase).
 - **Valores:** calidad profesional, disponibilidad, accesibilidad, inclusión, confianza, cercanía.
 
+## Borrador propio de misión, visión y valores (6 dic 2026, para la reunión del G004)
+
+> Base: podcast del CEO (minutos entre corchetes) y criterio del profesor en la clase del 19 nov [54:46–1:02]: la visión es de largo plazo y debe tener **cosas tangibles y concretas**; la misión es más específica. Falta citar el manual (Tema 1, apartado 1.10). Las cifras de la visión son una **propuesta** del equipo, no datos de la empresa.
+
+**Misión:** Hacer que cualquier persona u organización pueda entenderse en cualquier idioma, en el momento y el lugar en que lo necesite, conectándola en segundos con intérpretes profesionales humanos a través de una plataforma propia disponible 24/7 y con pago por minuto.
+- Qué: interpretación humana inmediata [01:09]. Para quién: de la sanidad pública al pequeño comercio [01:32–03:04]. Cómo: plataforma propia, 24/7, pago por consumo que "democratizó" el servicio [04:05–04:43].
+
+**Visión (2030):** Ser la red de interpretación humana bajo demanda de referencia en el mundo hispanohablante: presente en España y en al menos cuatro países de Latinoamérica (Colombia, México, Chile y Panamá), duplicando los minutos de interpretación actuales, y demostrando que en las situaciones donde entenderse es crítico —salud, emergencias, justicia y educación— el intérprete humano aporta lo que la IA no puede.
+- Concreta y medible: países citados por el CEO [06:28–07:31] y su KPI de minutos (~2,5 millones al año) [09:26–10:04]. Responde al reto de la IA [08:40–09:06].
+
+**Valores:**
+1. **Accesibilidad**: que entenderse no dependa de poder pagar un intérprete a jornada completa [00:22–00:51].
+2. **Calidad humana**: intérpretes profesionales, no traducción automática [08:40–09:06].
+3. **Fiabilidad**: servicio que "no se puede caer", con centralita duplicada [05:24–06:20].
+4. **Compromiso social**: 016, 024, refugiados, cárceles y colegios [01:32–03:04; 11:59–12:35].
+5. **Innovación con prudencia**: pioneros en tecnología, pero aprendiendo de los 400.000 € del call center físico [11:08–11:57].
+
 ## Reparto del equipo G004
 
 _Pendiente de acordar._
