@@ -85,6 +85,10 @@ Pizarra Zoom «Análisis del marco estratégico en Dualia» (solo lectura para a
 4. **Compromiso social**: 016, 024, refugiados, cárceles y colegios [01:32–03:04; 11:59–12:35].
 5. **Innovación con prudencia**: pioneros en tecnología, pero aprendiendo de los 400.000 € del call center físico [11:08–11:57].
 
+## Borradores
+
+- [Hito 1 — marco estratégico (v1, 8 dic 2026)](trabajo/hito-1-marco-estrategico-borrador.md): ≈ 2.000 palabras, con misión, visión y valores propuestos, su papel en España y Latinoamérica, y 3 recomendaciones. Pendiente de que el equipo lo revise y de pasarlo al documento compartido.
+
 ## Reparto del equipo G004
 
 **Documento de trabajo compartido** (Google Docs, 6 dic 2026, en la subcarpeta del Drive del G004): https://docs.google.com/document/d/1fzdYkY_lHvem-4b4cYxwyyrDEa5gcTr_pT0zUswjlqw/edit. Acordado en la 1.ª reunión: cada uno escribe su sección ahí.
