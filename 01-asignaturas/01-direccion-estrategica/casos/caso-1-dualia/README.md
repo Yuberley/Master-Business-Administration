@@ -87,7 +87,8 @@ Pizarra Zoom «Análisis del marco estratégico en Dualia» (solo lectura para a
 
 ## Borradores
 
-- [Hito 1 — marco estratégico (v1, 8 dic 2026)](trabajo/hito-1-marco-estrategico-borrador.md): ≈ 2.000 palabras, con misión, visión y valores propuestos, su papel en España y Latinoamérica, y 3 recomendaciones. Pendiente de que el equipo lo revise y de pasarlo al documento compartido.
+- [Hito 1 — marco estratégico (v1, 8 dic 2026)](trabajo/hito-1-marco-estrategico-borrador.md): ≈ 2.000 palabras, con misión, visión y valores propuestos, su papel en España y Latinoamérica, y 3 recomendaciones. Pendiente de que el equipo lo revise.
+- [Secciones de Yuberley pegadas en el documento compartido](trabajo/hito-1-secciones-yuberley.md) (8 dic 2026): **1.1 Misión, 1.2 Visión y 1.5 Retos frente a la IA**, que son las asignadas a mí. Las 1.3 (valores) y 1.4 (España y Latinoamérica) son de **Derly**; el borrador v1 tiene material para ellas (tabla de valores, contexto por país). Faltan por añadir a «Referencias» del documento: Dualia (s. f.), Ramírez (2026) y UNIR (s. f.-a).
 
 ## Reparto del equipo G004
 
