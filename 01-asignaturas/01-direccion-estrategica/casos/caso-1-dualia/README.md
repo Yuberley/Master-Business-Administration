@@ -11,6 +11,7 @@ Informe crítico sobre cómo la **misión, visión y valores** de Dualia orienta
 
 - **Hito 1 — Marco estratégico** (temas 1.2, 1.3, 1.10): misión, visión y valores; contribución a la estrategia y al alineamiento interno; contexto España + expansión a Latinoamérica; retos tecnológicos.
 - **Hito 2 — Valor compartido y stakeholders** (temas 1.7, 1.8, 2.2): valor para clientes, intérpretes, empleados, socios y sociedad; cómo el valor compartido defiende frente a la IA; sostenibilidad y reputación.
+- ⚠️ **Qué es cada apartado del manual** (leído el 8 dic 2026): 1.2 concepto de estrategia · 1.3 dirección estratégica · 1.10 marco estratégico · 1.7 creación de valor · 1.8 creación y apropiación de valor · **2.2 megatendencias** (no es grupos de interés: sirve para tratar la IA como megatendencia). El concepto de **valor compartido** solo se anuncia en 1.11 (RSC) y se desarrolla en el Tema 3. Apuntes con frases citables: [Tema 1](../../temas/tema-01-naturaleza-direccion-estrategica.md) · [Tema 2](../../temas/tema-02-herramientas-tradicionales-analisis-estrategico.md).
 - **Roles sugeridos:** coordinador, analista marco estratégico, analista creación de valor, editor, investigador.
 
 ## Formato

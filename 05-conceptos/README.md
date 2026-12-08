@@ -6,6 +6,8 @@ Al crear una nota, añadirla aquí en su categoría con el formato `- [Nombre](a
 Los conceptos marcados *(previsto)* aparecen en el temario y aún no tienen nota.
 
 ## Estrategia
+- [Marco estratégico (misión, visión, valores)](marco-estrategico.md) — Estratégica T1 ⭐ Caso 1
+- [Creación y apropiación de valor](creacion-de-valor.md) — Estratégica T1 ⭐ Caso 1
 - PESTEL *(previsto)* — Estratégica T2
 - 5+2 fuerzas de Porter *(previsto)* — Estratégica T2
 - Diamante de Porter *(previsto)* — Estratégica T2
@@ -57,7 +59,7 @@ Los conceptos marcados *(previsto)* aparecen en el temario y aún no tienen nota
 ## Economía global
 - Bloques económicos y acuerdos comerciales *(previsto)* — Entorno T1
 - Análisis de escenarios *(previsto)* — Entorno T2, Estratégica T2
-- Megatendencias *(previsto)* — Entorno T3, Estratégica T2
+- [Megatendencias](megatendencias.md) — Estratégica T2 ⭐ Caso 1, Entorno T3
 
 ## Gestión del cambio y organización
 - Modelos de cambio de Lewin y Kotter *(previsto)* — Estratégica T9, Fintech T5

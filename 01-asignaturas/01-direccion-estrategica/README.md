@@ -16,8 +16,8 @@
 
 | Tema | Título | Semana | Estado | Apuntes |
 |---|---|---|---|---|
-| 1 | La naturaleza de la dirección estratégica y enfoques tradicionales | 1 | 🟨 clase vista | [clase 1](clases/2026-11-19-clase01.md) |
-| 2 | Herramientas tradicionales de análisis estratégico | 2 | 🟨 clase vista | [clase 2](clases/2026-11-25-clase02.md) |
+| 1 | La naturaleza de la dirección estratégica y enfoques tradicionales | 1 | 🟨 manual leído | [apunte](temas/tema-01-naturaleza-direccion-estrategica.md) · [clase 1](clases/2026-11-19-clase01.md) |
+| 2 | Herramientas tradicionales de análisis estratégico | 2 | 🟨 manual leído | [apunte](temas/tema-02-herramientas-tradicionales-analisis-estrategico.md) · [clase 2](clases/2026-11-25-clase02.md) |
 | 3 | Actualidad y evolución de la dirección estratégica | 4 | ⬜ pendiente | |
 | 4 | Herramientas emergentes de análisis estratégico | 6 | ⬜ pendiente | |
 | 5 | Herramientas tradicionales de generación de opciones estratégicas | 8 | ⬜ pendiente | |
