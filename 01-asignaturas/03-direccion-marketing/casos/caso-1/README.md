@@ -122,7 +122,10 @@ Propuesta del 2 dic, **pendiente de que el equipo la acepte** (detalle y reunion
 ## Plan de trabajo
 - [x] Resumen del vídeo e instrucciones en esta ficha (30 nov). Conviene ver igualmente el vídeo antes de la clase del 1 dic
 - [x] Clase de diagnóstico estratégico (1 dic): ver [nota de la clase](../../clases/2026-12-01-clase03.md), con las preguntas de las 4P y la respuesta de la sala 4 (Promoción)
-- [ ] Elegir país y ruta estratégica (A/B/C) con el equipo — 6 dic: propuse **Colombia** en el grupo; pendiente que Mario confirme
+- [x] País: **Colombia** (propuesto el 6 dic; Mario ya escribe su sección como «Análisis del entorno en Colombia», visto el 9 dic)
+- [ ] Ruta: propongo la **B (tecnología e IA)**; falta que el equipo la acepte
+- [x] Borrador v1 de mis secciones (3, 4.3 y 4.4): [trabajo/secciones-yuberley.md](trabajo/secciones-yuberley.md) (9 dic). Sin pegar en el documento compartido
+- [ ] Página de uso de IA (la mía): declarar Claude y decidir cómo mostrar la evidencia sin anexos
 - [ ] Repartir tareas en el G004
 - [ ] Análisis del entorno y público objetivo (herramientas candidatas: PESTEL, 5 fuerzas, segmentación, propuesta de valor)
 - [ ] Borrador (máx. 4 págs. en Word y sin anexos; ver choque de formato arriba) + PowerPoint (7 diapositivas)
@@ -131,6 +134,8 @@ Propuesta del 2 dic, **pendiente de que el equipo la acepte** (detalle y reunion
 - [ ] Debate en comité de dirección (semana del 14–18 dic)
 
 ## Análisis
+- **Documento compartido, 9 dic 2026:** solo Mario ha empezado (entorno, con el Plan Nacional de Desarrollo). Faltan por escribir competencia y contexto digital (Mario), introducción (Vanessa), público objetivo y tácticas 1 y 2 (Derly).
+- Datos de Colombia comprobados en su fuente, útiles para todo el equipo: ver las notas del [borrador](trabajo/secciones-yuberley.md).
 <!-- Notas de trabajo, datos, frameworks aplicados -->
 
 ## Feedback del profesor
