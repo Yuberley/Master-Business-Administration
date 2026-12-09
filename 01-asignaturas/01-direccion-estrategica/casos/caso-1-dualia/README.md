@@ -88,7 +88,9 @@ Pizarra Zoom «Análisis del marco estratégico en Dualia» (solo lectura para a
 ## Borradores
 
 - [Hito 1 — marco estratégico (v1, 8 dic 2026)](trabajo/hito-1-marco-estrategico-borrador.md): ≈ 2.000 palabras, con misión, visión y valores propuestos, su papel en España y Latinoamérica, y 3 recomendaciones. Pendiente de que el equipo lo revise.
-- [Secciones de Yuberley pegadas en el documento compartido](trabajo/hito-1-secciones-yuberley.md) (8 dic 2026): **1.1 Misión, 1.2 Visión y 1.5 Retos frente a la IA**, que son las asignadas a mí. Las 1.3 (valores) y 1.4 (España y Latinoamérica) son de **Derly**; el borrador v1 tiene material para ellas (tabla de valores, contexto por país). Faltan por añadir a «Referencias» del documento: Dualia (s. f.), Ramírez (2026) y UNIR (s. f.-a).
+- [Secciones de Yuberley pegadas en el documento compartido](trabajo/hito-1-secciones-yuberley.md) (8 dic 2026): **1.1 Misión, 1.2 Visión y 1.5 Retos frente a la IA**, que son las asignadas a mí. Las 1.3 (valores) y 1.4 (España y Latinoamérica) son de **Derly**; el borrador v1 tiene material para ellas (tabla de valores, contexto por país). Faltan por añadir a «Referencias» (cada uno añade las suyas): Ramírez (2026) y UNIR (s. f.-a); Dualia (s. f.) ya está.
+- **Extensión (medida el 9 dic 2026):** el documento marca 11 páginas, pero 4 no cuentan o se borran (guía de trabajo, portada, índice y referencias) y la declaración de IA está en duda. Lo mío ocupa ≈ 2,4 páginas (asignadas 2,5) y lo de Vanessa (2.2 y 2.3, ya escritas) ≈ 1,9 (asignadas 2). Si Mario y Derly respetan lo suyo, el desarrollo queda en ≈ 9,3 de 10.
+- **Comentarios a Derly (9 dic 2026):** dejado en 1.3 y 1.4 el material del borrador v1 (5 valores con ejemplo; España y Latinoamérica).
 
 ## Reparto del equipo G004
 
