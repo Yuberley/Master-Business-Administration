@@ -19,7 +19,7 @@
 | 1 | Conceptos clave de innovación | 1 | 🟨 clase vista | [clase 1](clases/2026-11-18-clase01.md) |
 | 2 | Desarrollo de mentalidad innovadora | 2 | 🟨 clase vista | [clase 2](clases/2026-11-25-clase02.md) |
 | 3 | Identificación de oportunidades de innovación | 3 | 🟨 clase vista | [clase 3](clases/2026-12-02-clase03.md) |
-| 4 | Diseño y validación de estrategia de innovación | 4 y 6 | ⬜ pendiente | |
+| 4 | Diseño y validación de estrategia de innovación | 4 y 6 | 🟨 parte I vista (4.1–4.3) | [clase 4](clases/2026-12-09-clase04.md) |
 | 5 | Implementación de estrategias de innovación | 8 | ⬜ pendiente | |
 | 6 | Creación de cultura de innovación | 10 | ⬜ pendiente | |
 | 7 | Estructuras organizativas para la innovación | 13 | ⬜ pendiente | |
@@ -45,7 +45,8 @@ Los **miércoles, 09:00 hora de Colombia**.
 | 2026-11-18 (mié) | C1: presentación + Tema 1 | ✅ **en directo** (participé) | [nota](clases/2026-11-18-clase01.md) · [transcripción](clases/transcripciones/2026-11-18-clase01.md) |
 | 2026-11-25 (mié) | C2–C3: Tema 2 + repaso Bloque 1 | ✅ **en directo** (participé) | [nota](clases/2026-11-25-clase02.md) · [transcripción](clases/transcripciones/2026-11-25-clase02.md) |
 | 2026-12-02 (mié) | C4: Tema 3 (matriz de tendencias, design thinking, Gartner) | ✅ **en directo** | [nota](clases/2026-12-02-clase03.md) · [transcripción](clases/transcripciones/2026-12-02-clase03.md) |
-| 2026-12-09 (mié) | próxima clase, 09:00 (60 min): Tema 4 | | |
+| 2026-12-09 (mié) | C5: Tema 4, parte I (cuadro de mando integral, matriz DICIE, innovación abierta y cerrada) | ✅ **en directo** (participé) | [nota](clases/2026-12-09-clase04.md) · [transcripción](clases/transcripciones/2026-12-09-clase04.md) |
+| Semana del 14 dic | próxima clase (90 min): **diagnóstico del Caso 1** | | |
 
 ## Recursos
 - Presentaciones de cada clase → pestaña *Documentación* del aula.
@@ -55,3 +56,5 @@ Los **miércoles, 09:00 hora de Colombia**.
 - ⭐ **Modelo del paradigma competitivo** (4 condiciones para que haya disrupción) → [paradigma-competitivo](../../05-conceptos/paradigma-competitivo.md).
 - Inventar ≠ innovar (Kodak, Motorola/Nokia, Blockbuster).
 - Tema 2: pensamiento **divergente vs. convergente**; técnicas **SCAMPER** y **6 sombreros**; gestión del cambio con **Kübler-Ross**, **Kotter** y **ADKAR**. Para la innovación responsable, comparar con el **coche eléctrico**.
+- ⭐ Tema 4: **cuadro de mando integral** (4 perspectivas; objetivo ≠ indicador ≠ iniciativa) → [cuadro-de-mando-integral](../../05-conceptos/cuadro-de-mando-integral.md). El ROI es **necesario, pero no suficiente**.
+- ⭐ Tema 4: **innovación abierta vs. cerrada**: no se elige, se combina (proteger lo esencial, colaborar en lo complementario) → [innovacion-abierta-cerrada](../../05-conceptos/innovacion-abierta-cerrada.md). Nokia como desalineamiento → [matriz-dicie](../../05-conceptos/matriz-dicie.md).

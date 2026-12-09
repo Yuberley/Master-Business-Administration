@@ -30,7 +30,7 @@ Innovar es **implementar** algo nuevo o mejorado que **resuelve un problema y ge
 
 ## Relacionado con
 - [Paradigma competitivo](paradigma-competitivo.md)
-- Cultura de innovación (Innovación T6) · Innovación abierta vs. cerrada (T4) · Lean Startup (T4)
+- Cultura de innovación (Innovación T6) · [Innovación abierta vs. cerrada](innovacion-abierta-cerrada.md) (T4) · Lean Startup (T4)
 
 ## Fuentes
 - Dirección de la Innovación, clase 1 (2026-11-18) [00:48–01:16] → [nota](../01-asignaturas/02-direccion-innovacion/clases/2026-11-18-clase01.md)

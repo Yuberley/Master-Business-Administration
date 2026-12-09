@@ -3,7 +3,7 @@
 **Máster Universitario en Dirección y Administración de Empresas (MBA)** · UNIR · Plan 2025 · Edición octubre 2026 (PER 18403) · 60 ECTS
 Campus: [Mi espacio](https://campusvirtual.unir.net/p/home) · [Aulas](https://campusvirtual.postgrados.unir.net/my/) · Mentora: Lizeth Elena Tamara Hoyos · Equipo: [G004](00-programa/equipo-g004.md)
 
-> Última actualización: 2026-12-01 · Semana 3 del 1.er cuatrimestre
+> Última actualización: 2026-12-09 · Semana 4 del 1.er cuatrimestre
 
 ## 🚨 Urgente
 - **Matrícula con documentación pendiente** (MBA) — revisar en *Mi espacio › Documentación de matrícula*.

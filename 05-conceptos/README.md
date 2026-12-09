@@ -21,7 +21,7 @@ Los conceptos marcados *(previsto)* aparecen en el temario y aún no tienen nota
 - Matriz McKinsey / GE *(previsto)* — Estratégica T5
 - Matriz de Ansoff *(previsto)* — Estratégica T5
 - Matriz ADL *(previsto)* — Estratégica T6
-- Cuadro de mando integral y mapa estratégico *(previsto)* — Estratégica T7
+- [Cuadro de mando integral (Balanced Scorecard)](cuadro-de-mando-integral.md) — Innovación T4 ⭐ examen, Estratégica T7 (mapa estratégico)
 - Proceso de jerarquía analítica (AHP) *(previsto)* — Estratégica T7
 
 ## Innovación
@@ -30,7 +30,8 @@ Los conceptos marcados *(previsto)* aparecen en el temario y aún no tienen nota
 - [Design Thinking](design-thinking.md) — Innovación T3 ⭐ examen
 - [Matriz de tendencias](matriz-de-tendencias.md) — Innovación T3
 - [Ciclo de hype de Gartner](ciclo-hype-gartner.md) — Innovación T3 ⭐ examen
-- Innovación abierta vs. cerrada *(previsto)* — Innovación T4
+- [Innovación abierta vs. cerrada](innovacion-abierta-cerrada.md) — Innovación T4 ⭐ examen
+- [Matriz DICIE](matriz-dicie.md) — Innovación T4
 - Lean Startup *(previsto)* — Innovación T4
 - Lienzo de la propuesta de valor *(previsto)* — Estratégica T6, Marketing T1/T3
 - Business Model Canvas *(previsto)* — Marketing T5
