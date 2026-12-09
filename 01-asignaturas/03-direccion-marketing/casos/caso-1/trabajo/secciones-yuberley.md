@@ -1,6 +1,6 @@
 # Caso 1 Wombat — mis secciones (borrador v1, 9 dic 2026)
 
-> Apartados 3, 4.3 y 4.4 del [documento compartido](https://docs.google.com/document/d/14blzza2IUv1d4hG4eIPwydWwkGLfL1EosHCNfJgPYSg/edit). Extensión asignada: 1 página + ¼ + ¼. **Sin pegar todavía**: falta que el equipo acepte la ruta B.
+> Apartados 3, 4.3 y 4.4 del [documento compartido](https://docs.google.com/document/d/14blzza2IUv1d4hG4eIPwydWwkGLfL1EosHCNfJgPYSg/edit). Extensión asignada: 1 página + ¼ + ¼. **Pegado el 9 dic 2026** en el documento compartido (≈ 0,8 página la sección 3 y ≈ ¼ cada táctica). La bibliografía, que lleva Derly, **aún no tiene mis 5 referencias**. Falta que el equipo acepte la ruta B.
 > Las citas del CEO salen de la [transcripción del vídeo](../video/video-wombat-transcripcion.md). Las cifras externas se comprobaron en la página enlazada el 9 dic 2026.
 
 <!-- INICIO -->

@@ -124,7 +124,8 @@ Propuesta del 2 dic, **pendiente de que el equipo la acepte** (detalle y reunion
 - [x] Clase de diagnóstico estratégico (1 dic): ver [nota de la clase](../../clases/2026-12-01-clase03.md), con las preguntas de las 4P y la respuesta de la sala 4 (Promoción)
 - [x] País: **Colombia** (propuesto el 6 dic; Mario ya escribe su sección como «Análisis del entorno en Colombia», visto el 9 dic)
 - [ ] Ruta: propongo la **B (tecnología e IA)**; falta que el equipo la acepte
-- [x] Borrador v1 de mis secciones (3, 4.3 y 4.4): [trabajo/secciones-yuberley.md](trabajo/secciones-yuberley.md) (9 dic). Sin pegar en el documento compartido
+- [x] Borrador v1 de mis secciones (3, 4.3 y 4.4): [trabajo/secciones-yuberley.md](trabajo/secciones-yuberley.md) (9 dic), **ya pegado en el documento compartido**
+- [ ] Pasar mis 5 referencias a la bibliografía (la lleva Derly)
 - [ ] Página de uso de IA (la mía): declarar Claude y decidir cómo mostrar la evidencia sin anexos
 - [ ] Repartir tareas en el G004
 - [ ] Análisis del entorno y público objetivo (herramientas candidatas: PESTEL, 5 fuerzas, segmentación, propuesta de valor)
