@@ -3,6 +3,8 @@
 > Apartados 3, 4.3 y 4.4 del [documento compartido](https://docs.google.com/document/d/14blzza2IUv1d4hG4eIPwydWwkGLfL1EosHCNfJgPYSg/edit). Extensión asignada: 1 página + ¼ + ¼. **Pegado el 9 dic 2026** en el documento compartido (≈ 0,8 página la sección 3 y ≈ ¼ cada táctica). La bibliografía, que lleva Derly, **aún no tiene mis 5 referencias**. Falta que el equipo acepte la ruta B.
 > Las citas del CEO salen de la [transcripción del vídeo](../video/video-wombat-transcripcion.md). Las cifras externas se comprobaron en la página enlazada el 9 dic 2026.
 
+> **10 dic 2026:** tras la clase del 9 dic, añadida la propuesta de valor al final de la sección 3 y acotado el público de la táctica 4. Aplicado también en el documento compartido.
+
 <!-- INICIO -->
 ## 3. Recomendación ejecutiva: ruta estratégica
 
@@ -27,6 +29,8 @@ Comparamos las tres rutas con cinco criterios, puntuados de 1 (peor) a 5 (mejor)
 
 El riesgo es que la IA vuelva genérico el servicio y borre lo que distingue a Wombat, que es entender el negocio de cada cliente. Por eso la IA prepara y las personas deciden. Si en seis meses no se ahorra al menos un 15 % de horas por proyecto, o baja la retención de clientes, se frena la inversión y se revisa la ruta A.
 
+**Qué ganará el cliente.** «Vuelve a disfrutar de tu negocio: tus clientes te encuentran y tú sabes cada mes qué está funcionando». Detrás de esa promesa hay un diagnóstico gratuito, una hoja de ruta de un año (Martínez Nájera, 2026) y un panel mensual, algo que no ofrece quien solo vende servicios sueltos.
+
 ### 4.3 Táctica 3: protocolos con IA y panel del cliente
 
 Convertir cada servicio (SEO/GEO, redes, *email*) en un protocolo: la IA hace el primer borrador y una persona responsable lo revisa antes de entregarlo. El cliente recibe cada mes, por WhatsApp, un panel sencillo con su avance hacia la meta acordada en el diagnóstico y la siguiente decisión. Ese canal es el que mejor funciona en Latinoamérica (Martínez Nájera, 2026) y el que ya usa el 84,1 % de las tiendas *online* colombianas para vender (Lorduy, 2026b).
@@ -38,7 +42,7 @@ Convertir cada servicio (SEO/GEO, redes, *email*) en un protocolo: la IA hace el
 
 Lanzar un servicio de GEO, es decir, lograr que los buscadores con IA citen la marca del cliente. El momento es bueno: el 53 % de los consumidores colombianos probablemente usará IA para buscar ideas de regalo esta Navidad (Morales Herrera, 2026). Se presentaría en una sesión *online* para Colombia dentro de Viña SEO, el evento propio que ya se retransmite en *streaming*, con un caso real y un diagnóstico gratuito para los asistentes.
 
-- **A quién:** pymes con venta en línea. **Aporta:** posicionamiento como autoridad y generación de valor.
+- **A quién:** pymes que ya venden en línea y facturan lo suficiente para asumir una cuota mensual. **Aporta:** posicionamiento como autoridad y generación de valor.
 - **Metas de la primera edición:** 300 inscritos, 30 diagnósticos y 6 clientes nuevos en 90 días.
 
 ## Bibliografía (mis referencias)

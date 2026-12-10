@@ -94,14 +94,14 @@ Pizarra Zoom «Análisis del marco estratégico en Dualia» (solo lectura para a
 
 ## Pistas de la clase del 9 dic 2026
 
-> Fuente: [nota de la clase](../../clases/2026-12-09-clase04.md), contrastada con el documento compartido leído el 10 dic 2026. Son **propuestas**: nada de esto está aplicado en el documento.
+> Fuente: [nota de la clase](../../clases/2026-12-09-clase04.md), contrastada con el documento compartido leído el 10 dic 2026. **Aplicado en mis secciones el 10 dic**: citas a los autores con sus referencias (punto 1) y megatendencias en 1.5 (punto 2). Lo demás son propuestas para el equipo.
 
 1. **Citar al autor, no a UNIR** [00:43–00:45]. Se aplica cuando el manual recoge a un autor. Las frases propias del manual no tienen autor: ahí «UNIR, s. f.-a» sigue siendo lo correcto, y hacen falta ≥ 5 citas del material del curso.
-   - En mis secciones hay 11 citas a UNIR. Dos ya nombran al autor: Grant (2006) en 1.1 y Barney y Arikan (2001) en 1.5. Falta poner esas obras en «Referencias», porque ahora solo está UNIR.
-   - En 1.1, la idea de estrategia puede apoyarse en **Chandler**, que es a quien cita el manual (1.2).
+   - En mis secciones hay 11 citas a UNIR. Dos ya nombran al autor: Grant (2006) en 1.1 y Barney y Arikan (2001) en 1.5. ✅ Sus obras ya están en «Referencias».
+   - En 1.1, la idea de estrategia puede apoyarse en **Chandler**, que es a quien cita el manual (1.2). ✅ Hecho.
    - Tomar los datos de cada obra de la bibliografía del manual; no escribirlos de memoria. Si no se lee el original, APA pide «citado en».
-2. **Falta teoría que la rúbrica pide** (criterio 2, 3 pts). A 10 dic nadie cita los apartados 1.7, 1.8 ni 2.2:
-   - 2.2 (**megatendencias**): cabe en una frase de mi 1.5, presentando la IA como megatendencia.
+2. **Falta teoría que la rúbrica pide** (criterio 2, 3 pts). Antes de este ajuste nadie citaba los apartados 1.7, 1.8 ni 2.2:
+   - 2.2 (**megatendencias**): ✅ añadida en mi 1.5, presentando la IA como megatendencia.
    - 1.7 y 1.8 (**creación y apropiación de valor**): son de la sección 2.1, de Mario, aún sin escribir.
 3. **Valor compartido no es RSC** [00:03]: cambia el modelo de negocio. En Dualia lo social (016, refugiados, colegios) **es el negocio**. Refuerza la 2.2 de Vanessa, que ya cita a Porter y Kramer (2011).
 4. **Ordenar los grupos de interés** [00:05], como Mercadona, y decir qué da y qué recibe cada uno (relación de ida y vuelta). Para la 2.1 de Mario. Ahí se puede citar a **Freeman (1984)**, que está en la lista de referencias pero no en el texto.

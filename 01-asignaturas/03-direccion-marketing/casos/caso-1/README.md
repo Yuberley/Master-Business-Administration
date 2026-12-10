@@ -142,7 +142,7 @@ Propuesta del 2 dic, **pendiente de que el equipo la acepte** (detalle y reunion
 
 ## Pistas de la clase del 9 dic 2026
 
-> Fuente: [nota de la clase](../../clases/2026-12-09-clase04.md), contrastada con el documento compartido leído el 10 dic 2026. Son **propuestas**: nada de esto está aplicado en el documento.
+> Fuente: [nota de la clase](../../clases/2026-12-09-clase04.md), contrastada con el documento compartido leído el 10 dic 2026. **Aplicado en mis secciones el 10 dic**: propuesta de valor (sección 3) y público de la táctica 4. Lo demás son propuestas para el equipo.
 
 **Lo que pidió el profesor**
 - **Sin encuesta** ni investigación comercial [01:20, 01:24]. Corrigió lo que había dicho antes.
@@ -156,8 +156,9 @@ Propuesta del 2 dic, **pendiente de que el equipo la acepte** (detalle y reunion
 |---|---|
 | Ruta B (sección 3, mía) | ✅ Compara las tres, justifica con criterios y explica por qué no A ni C |
 | Táctica 3 (mía) | ✅ Es de la ruta B, concreta y con metas |
-| Táctica 4 (mía) | 🟨 Se dirige a «pymes con venta en línea» sin más. El profesor espera clientes con **facturación considerable**: acotarlo a pymes que ya venden en línea y pueden pagar una cuota mensual |
-| Propuesta de valor | ❌ No aparece en ninguna sección. Cabe en una frase al final de la 3 |
+| Táctica 4 (mía) | ✅ Acotada a pymes que ya venden en línea y pueden pagar una cuota mensual (el profesor espera clientes con **facturación considerable**) |
+| Propuesta de valor | ✅ Añadida al final de la sección 3 |
+| Introducción (Vanessa) | ✅ Escrita el 10 dic; unas 230 palabras, más del ¼ de página previsto (vigilar el máximo de 4 páginas) |
 | Público objetivo (Derly) | ⬜ Sin escribir. Perfil sugerido abajo |
 | Tácticas 1 y 2 (Derly) | ⬜ Sin escribir. Tienen que ser de la **ruta B** |
 | Entorno (Mario) | 🟨 Solo el Plan Nacional de Desarrollo. Faltan competencia (Porter), contexto digital y DAFO |
