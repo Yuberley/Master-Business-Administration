@@ -107,6 +107,17 @@ Pizarra Zoom «Análisis del marco estratégico en Dualia» (solo lectura para a
 4. **Ordenar los grupos de interés** [00:05], como Mercadona, y decir qué da y qué recibe cada uno (relación de ida y vuelta). Para la 2.1 de Mario. Ahí se puede citar a **Freeman (1984)**, que está en la lista de referencias pero no en el texto.
 5. **Test de ventaja competitiva** [00:14] para la red de intérpretes: ¿la valora el cliente? (sí, donde un error cuesta caro) · ¿tardarían en copiarla? (23 años, «un proceso muy lento») · ¿se nota en margen, cuota o fidelidad? (85 % de la sanidad española). Sirve para cerrar mi 1.5 o las conclusiones de Derly.
 
+## Evidencia de uso de IA (para la página de IA)
+
+**Vanessa** (secciones 2.2 y 2.3): [conversación compartida de ChatGPT](https://chatgpt.com/share/6b1abd35-4314-83e9-81b8-df70daa381e2), recibida y revisada el 10 dic 2026; abre bien. Comparada con el documento compartido:
+
+- **Tres prompts:** organizar los argumentos → hacerlo más concreto por el límite de 10 páginas → apoyo con cinco referencias que ya tenía.
+- **Diferencias entre el chat y el texto:** el texto aterriza el valor social en tres ámbitos (refugiados, líneas de ayuda, colegios); usa a Barney (1991) para la defensa frente a la IA, no para la reputación como sugería el chat; y cierra sin el tercer apartado que proponía. Que sean decisiones suyas lo tiene que confirmar ella.
+- **Límite que señaló la IA:** no afirmar resultados ambientales sin evidencia. El texto lo respeta («puede contribuir»).
+- ⚠️ **No está en el chat** la parte de la IA de la 2.2 (por qué el valor compartido protege, con los cuatro atributos). Preguntar si la escribió ella o si hay otra conversación: se pide la conversación completa.
+- ⚠️ **Gobierno de Navarra (2024):** el chat propone corregir la referencia (23 dic 2024, «Informe sobre el servicio de teletraducción prestado a los centros educativos durante los ejercicios 2023 y 2024»); en el documento sigue la versión anterior. El PDF que enlaza se llama «Abono factura servicio de teletraducción 2023 y 2024» y **no se pudo abrir** el 10 dic: sin verificar.
+- ⚠️ **Freeman (1984)** sigue en «Referencias» sin citarse en el texto.
+
 ## Reparto del equipo G004
 
 **Documento de trabajo compartido** (Google Docs, 6 dic 2026, en la subcarpeta del Drive del G004): https://docs.google.com/document/d/1fzdYkY_lHvem-4b4cYxwyyrDEa5gcTr_pT0zUswjlqw/edit. Acordado en la 1.ª reunión: cada uno escribe su sección ahí.
