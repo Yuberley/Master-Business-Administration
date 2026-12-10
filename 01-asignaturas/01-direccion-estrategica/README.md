@@ -18,7 +18,7 @@
 |---|---|---|---|---|
 | 1 | La naturaleza de la dirección estratégica y enfoques tradicionales | 1 | 🟨 manual leído | [apunte](temas/tema-01-naturaleza-direccion-estrategica.md) · [clase 1](clases/2026-11-19-clase01.md) |
 | 2 | Herramientas tradicionales de análisis estratégico | 2 | 🟨 manual leído | [apunte](temas/tema-02-herramientas-tradicionales-analisis-estrategico.md) · [clase 2](clases/2026-11-25-clase02.md) |
-| 3 | Actualidad y evolución de la dirección estratégica | 4 | ⬜ pendiente | |
+| 3 | Actualidad y evolución de la dirección estratégica | 4 | 🟨 clase vista | [clase 4](clases/2026-12-09-clase04.md) |
 | 4 | Herramientas emergentes de análisis estratégico | 6 | ⬜ pendiente | |
 | 5 | Herramientas tradicionales de generación de opciones estratégicas | 8 | ⬜ pendiente | |
 | 6 | Herramientas emergentes de generación de opciones estratégicas | 10 | ⬜ pendiente | |
@@ -47,7 +47,8 @@ Normalmente los **miércoles, 15:00 hora de Colombia**.
 | 2026-11-19 (jue) | C1: presentación + Tema 1 | ✅ **en directo** | [nota](clases/2026-11-19-clase01.md) · [transcripción](clases/transcripciones/2026-11-19-clase01.md) |
 | 2026-11-25 (mié) | C2–C3: Tema 2 + repaso Bloque I | ✅ **en directo** | [nota](clases/2026-11-25-clase02.md) · [transcripción](clases/transcripciones/2026-11-25-clase02.md) |
 | 2026-12-02 (mié) | C4: presentación del Caso 1 (Dualia) + pizarras en salas | ⬜ no cuenta (entré tarde; el campus marca "No has asistido") | [nota](clases/2026-12-02-clase03.md) · [transcripción](clases/transcripciones/2026-12-02-clase03.md) |
-| 2026-12-09 (mié) | próxima clase, 15:00 (60 min) | | |
+| 2026-12-09 (mié) | C5: Tema 3 + duda sobre las citas del Caso 1 | sin confirmar (no importa, ya tengo 2/2) | [nota](clases/2026-12-09-clase04.md) · [transcripción](clases/transcripciones/2026-12-09-clase04.md) |
+| semana del 14 al 18 dic | próxima clase: debate del Caso 1 (fecha por confirmar en el campus) | | |
 
 ## Recursos
 <!-- Lecturas, PDFs, enlaces útiles → archivos en recursos/ -->
@@ -56,4 +57,5 @@ Normalmente los **miércoles, 15:00 hora de Colombia**.
 - ⭐ (C1, de memoria del profesor) **Una semana antes del examen se reparte un caso**; en el examen se pregunta cómo **aplicar las herramientas y conceptos del curso a ese caso** → los casos de la continua son el entrenamiento.
 - Saber diferenciar los **3 niveles de estrategia** (funcional, competitivo, corporativo) y **misión vs. visión** (la visión con elementos concretos y tangibles).
 - Lo difícil y más valorado: **implantación y gestión del cambio** (temas 8–9).
+- Tema 3: diferencia entre **filantropía, RSC y valor compartido**; **test de ventaja competitiva** (la valora el cliente, cuesta copiarla, se nota en resultados); Porter = 3 estrategias y 4 posiciones; las 5 fases de McGrath.
 - Tema 2: orden **PESTEL → 5+2 fuerzas → diamante/grupos → análisis interno (cadena de valor, recursos y capacidades) → DAFO → CAME**. El DAFO cabe en **1 página**; del CAME se priorizan **máximo 3 estrategias**. Un recurso da ventaja si es escaso, relevante, sostenible y de la organización.
