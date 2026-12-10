@@ -14,9 +14,10 @@ Los conceptos marcados *(previsto)* aparecen en el temario y aún no tienen nota
 - Cadena de valor *(previsto)* — Estratégica T2
 - Recursos y capacidades (VRIO) *(previsto)* — Estratégica T2
 - DAFO y CAME *(previsto)* — Estratégica T2
-- Estrategias genéricas de Porter *(previsto)* — Estratégica T3
-- Ventajas competitivas transitorias *(previsto)* — Estratégica T3
-- Valor compartido *(previsto)* — Estratégica T3
+- [Ventaja competitiva](ventaja-competitiva.md) — Estratégica T3 ⭐ Caso 1, Marketing T4
+- [Estrategias genéricas de Porter](estrategias-genericas-porter.md) — Estratégica T3
+- [Ventajas competitivas transitorias](ventajas-competitivas-transitorias.md) — Estratégica T3
+- [Valor compartido y grupos de interés](valor-compartido.md) — Estratégica T3 ⭐ Caso 1
 - Matriz BCG *(previsto)* — Estratégica T5
 - Matriz McKinsey / GE *(previsto)* — Estratégica T5
 - Matriz de Ansoff *(previsto)* — Estratégica T5
@@ -38,7 +39,9 @@ Los conceptos marcados *(previsto)* aparecen en el temario y aún no tienen nota
 
 ## Marketing
 - [Marketing mix (4P)](marketing-mix.md) — Marketing clase 3 (Caso 1), T4 (6P)
-- Customer journey *(previsto)* — Marketing T3
+- [Segmentación y buyer persona](segmentacion-y-buyer-persona.md) — Marketing T3 ⭐ Caso 1
+- [Propuesta de valor](propuesta-de-valor.md) — Marketing T3 ⭐ Caso 1
+- [Customer journey](customer-journey.md) — Marketing T3, T8
 - Funnel de conversión *(previsto)* — Marketing T2/T8
 - CAC y CLTV *(previsto)* — Marketing T7
 - Posicionamiento de marca *(previsto)* — Marketing T5

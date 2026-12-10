@@ -20,7 +20,7 @@ El valor posible depende del sector, la competencia y la eficiencia. Se crea a l
 Dualia: el pago por minuto aumenta el valor capturado por el cliente (no paga un intérprete a jornada); la IA amenaza con bajar la disposición a pagar porque se percibe como más barata.
 
 ## Relacionado con
-- [Marco estratégico](marco-estrategico.md) · cadena de valor (T2.9) · RSC y valor compartido (T1.11, T3)
+- [Marco estratégico](marco-estrategico.md) · cadena de valor (T2.9) · [valor compartido](valor-compartido.md) (T1.11, T3)
 
 ## Fuentes
 - Manual de Dirección Estratégica, T1.7–1.9 (campus, consultado 2026-12-08) → [apunte](../01-asignaturas/01-direccion-estrategica/temas/tema-01-naturaleza-direccion-estrategica.md)
