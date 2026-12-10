@@ -14,7 +14,7 @@ Con Claude fuimos de lo general a lo concreto: primero una propuesta de misión 
 
 ## Qué decidimos nosotros
 
-**[Yuberley, decisión 1: las cifras de la visión.]** **[Yuberley, decisión 2: si la misión debe decir «intérpretes humanos».]** En 2.2, el texto final concreta el valor social en tres ámbitos y usa a Barney (1991) para la defensa frente a la IA, no para la reputación, como sugería ChatGPT **[Vanessa: confirmar que fue decisión suya y por qué]**.
+Mantuvimos las cifras de la visión solo como propuesta del equipo y lo aclaramos en el apartado 1.2, porque ninguna fuente las respalda **[Yuberley: por qué vale la pena dejarlas]**. **[Yuberley, decisión 2: si la misión debe decir «intérpretes humanos».]** En 2.2, el texto final concreta el valor social en tres ámbitos y usa a Barney (1991) para la defensa frente a la IA, no para la reputación, como sugería ChatGPT **[Vanessa: confirmar que fue decisión suya y por qué]**.
 
 ## Fortalezas, límites y efecto en el trabajo
 
@@ -32,7 +32,7 @@ ChatGPT: **[enlace de Vanessa]**. Claude: capturas en el anexo. **[Qué comprob�
 
 ## Qué falta para cerrarla
 
-1. **Decisión 1 (visión, 1.2):** la visión promete «duplicar los minutos» y el texto pone «20 % de los minutos en 2028». Ninguna fuente lo respalda; son propuestas de la IA. ¿Se quedan, se cambian o se quitan, y por qué?
+1. ✅ **Decisión 1 (visión, 1.2):** Yuberley decidió el 10 dic dejar las cifras como propuesta («duplicar los minutos», «20 % de los minutos en 2028»). Aclarado en el documento compartido. Falta su porqué.
 2. **Decisión 2 (misión, 1.1 y 1.5):** la misión dice «intérpretes profesionales humanos», pero la 1.5 advierte que atarla solo al intérprete humano puede volverla rígida. Las dos partes se contradicen: hay que elegir.
 3. **Verificación propia:** abrir el manual (Tema 1, apartados 1.2 y 1.10; Tema 2, 2.2) y el pódcast, y comprobar las citas de 1.1, 1.2 y 1.5. Hasta ahora solo las contrastó la IA.
 4. **Vanessa:** enlace final y confirmación de su decisión. Si hace un chat nuevo, presentarlo como revisión de la 2.2, no como su origen; y contar en «Cómo afinamos las preguntas» que también usó IA para la parte de la 2.2 frente a la IA.

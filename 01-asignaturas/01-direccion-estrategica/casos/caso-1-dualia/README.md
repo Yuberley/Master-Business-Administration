@@ -109,7 +109,7 @@ Pizarra Zoom «Análisis del marco estratégico en Dualia» (solo lectura para a
 
 ## Evidencia de uso de IA (para la página de IA)
 
-**Borrador v1 de la página** (10 dic 2026): [pagina-uso-ia-borrador.md](trabajo/pagina-uso-ia-borrador.md). Cabe en una página (29 líneas de unas 38, medido en Word). Sin pegar en el documento compartido: faltan dos decisiones de Yuberley, la verificación propia de las citas, el enlace de Vanessa y lo que usaran Mario y Derly.
+**Borrador v1 de la página** (10 dic 2026): [pagina-uso-ia-borrador.md](trabajo/pagina-uso-ia-borrador.md). Cabe en una página (29 líneas de unas 38, medido en Word). Sin pegar en el documento compartido: falta una decisión de Yuberley (la misión y el intérprete humano; las cifras de la visión se quedan como propuesta), la verificación propia de las citas, el enlace de Vanessa y lo que usaran Mario y Derly.
 
 **Vanessa** (secciones 2.2 y 2.3): [conversación compartida de ChatGPT](https://chatgpt.com/share/6b1abd35-4314-83e9-81b8-df70daa381e2), recibida y revisada el 10 dic 2026; abre bien. Comparada con el documento compartido:
 
