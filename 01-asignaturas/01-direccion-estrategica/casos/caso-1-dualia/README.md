@@ -72,7 +72,7 @@ Pizarra Zoom «Análisis del marco estratégico en Dualia» (solo lectura para a
 
 > Base: podcast del CEO (minutos entre corchetes) y criterio del profesor en la clase del 19 nov [54:46–1:02]: la visión es de largo plazo y debe tener **cosas tangibles y concretas**; la misión es más específica. Falta citar el manual (Tema 1, apartado 1.10). Las cifras de la visión son una **propuesta** del equipo, no datos de la empresa.
 
-**Misión:** Hacer que cualquier persona u organización pueda entenderse en cualquier idioma, en el momento y el lugar en que lo necesite, conectándola en segundos con intérpretes profesionales humanos a través de una plataforma propia disponible 24/7 y con pago por minuto.
+**Misión:** Hacer que cualquier persona u organización pueda entenderse en cualquier idioma, en el momento y el lugar en que lo necesite, conectándola en segundos con una interpretación profesional garantizada por personas, a través de una plataforma propia disponible 24/7 y con pago por minuto. _(Cambiada el 10 dic: antes decía «intérpretes profesionales humanos».)_
 - Qué: interpretación humana inmediata [01:09]. Para quién: de la sanidad pública al pequeño comercio [01:32–03:04]. Cómo: plataforma propia, 24/7, pago por consumo que "democratizó" el servicio [04:05–04:43].
 
 **Visión (2030):** Ser la red de interpretación humana bajo demanda de referencia en el mundo hispanohablante: presente en España y en al menos cuatro países de Latinoamérica (Colombia, México, Chile y Panamá), duplicando los minutos de interpretación actuales, y demostrando que en las situaciones donde entenderse es crítico —salud, emergencias, justicia y educación— el intérprete humano aporta lo que la IA no puede.
@@ -109,7 +109,7 @@ Pizarra Zoom «Análisis del marco estratégico en Dualia» (solo lectura para a
 
 ## Evidencia de uso de IA (para la página de IA)
 
-**Borrador v1 de la página** (10 dic 2026): [pagina-uso-ia-borrador.md](trabajo/pagina-uso-ia-borrador.md). Cabe en una página (29 líneas de unas 38, medido en Word). Sin pegar en el documento compartido: falta una decisión de Yuberley (la misión y el intérprete humano; las cifras de la visión se quedan como propuesta), la verificación propia de las citas, el enlace de Vanessa y lo que usaran Mario y Derly.
+**Borrador v1 de la página** (10 dic 2026): [pagina-uso-ia-borrador.md](trabajo/pagina-uso-ia-borrador.md). Cabe en una página (25 líneas de 30, medido en Word con Times 12 e interlineado 1,5). Sin pegar en el documento compartido: faltan los porqués de Yuberley sobre sus dos decisiones (cifras de la visión como propuesta; misión con «interpretación profesional garantizada por personas»), la verificación propia de las citas, el enlace de Vanessa y lo que usaran Mario y Derly.
 
 **Vanessa** (secciones 2.2 y 2.3): [conversación compartida de ChatGPT](https://chatgpt.com/share/6b1abd35-4314-83e9-81b8-df70daa381e2), recibida y revisada el 10 dic 2026; abre bien. Comparada con el documento compartido:
 
