@@ -123,6 +123,7 @@ Propuesta del 2 dic, **pendiente de que el equipo la acepte** (detalle y reunion
 - [x] Resumen del vídeo e instrucciones en esta ficha (30 nov). Conviene ver igualmente el vídeo antes de la clase del 1 dic
 - [x] Clase de diagnóstico estratégico (1 dic): ver [nota de la clase](../../clases/2026-12-01-clase03.md), con las preguntas de las 4P y la respuesta de la sala 4 (Promoción)
 - [x] País: **Colombia** (propuesto el 6 dic; Mario ya escribe su sección como «Análisis del entorno en Colombia», visto el 9 dic)
+- [x] Clase del Tema 3 (9 dic) con aclaraciones del caso: [pistas](#pistas-de-la-clase-del-9-dic-2026)
 - [ ] Ruta: propongo la **B (tecnología e IA)**; falta que el equipo la acepte
 - [x] Borrador v1 de mis secciones (3, 4.3 y 4.4): [trabajo/secciones-yuberley.md](trabajo/secciones-yuberley.md) (9 dic), **ya pegado en el documento compartido**
 - [ ] Pasar mis 5 referencias a la bibliografía (la lleva Derly)
@@ -138,6 +139,38 @@ Propuesta del 2 dic, **pendiente de que el equipo la acepte** (detalle y reunion
 - **Documento compartido, 9 dic 2026:** solo Mario ha empezado (entorno, con el Plan Nacional de Desarrollo). Faltan por escribir competencia y contexto digital (Mario), introducción (Vanessa), público objetivo y tácticas 1 y 2 (Derly).
 - Datos de Colombia comprobados en su fuente, útiles para todo el equipo: ver las notas del [borrador](trabajo/secciones-yuberley.md).
 <!-- Notas de trabajo, datos, frameworks aplicados -->
+
+## Pistas de la clase del 9 dic 2026
+
+> Fuente: [nota de la clase](../../clases/2026-12-09-clase04.md), contrastada con el documento compartido leído el 10 dic 2026. Son **propuestas**: nada de esto está aplicado en el documento.
+
+**Lo que pidió el profesor**
+- **Sin encuesta** ni investigación comercial [01:20, 01:24]. Corrigió lo que había dicho antes.
+- Pregunta 1 con **PESTEL, Porter y DAFO** [01:17]. Público objetivo en términos generales, con el cuadro de Kotler para empresas como referencia [01:29].
+- **Defender** la ruta con un porqué y sacar las 4 tácticas de esa misma ruta [01:22–01:24].
+- La propuesta de valor va dirigida a la empresa cliente: primero la emoción, después lo racional [01:13].
+
+**Cómo está nuestro documento**
+
+| Parte | Estado frente a lo que pidió |
+|---|---|
+| Ruta B (sección 3, mía) | ✅ Compara las tres, justifica con criterios y explica por qué no A ni C |
+| Táctica 3 (mía) | ✅ Es de la ruta B, concreta y con metas |
+| Táctica 4 (mía) | 🟨 Se dirige a «pymes con venta en línea» sin más. El profesor espera clientes con **facturación considerable**: acotarlo a pymes que ya venden en línea y pueden pagar una cuota mensual |
+| Propuesta de valor | ❌ No aparece en ninguna sección. Cabe en una frase al final de la 3 |
+| Público objetivo (Derly) | ⬜ Sin escribir. Perfil sugerido abajo |
+| Tácticas 1 y 2 (Derly) | ⬜ Sin escribir. Tienen que ser de la **ruta B** |
+| Entorno (Mario) | 🟨 Solo el Plan Nacional de Desarrollo. Faltan competencia (Porter), contexto digital y DAFO |
+
+**Ideas para completar** (propuesta propia, para discutir con el equipo)
+- **Propuesta de valor:** «Vuelve a disfrutar de tu negocio: tus clientes te encuentran y tú sabes cada mes qué está funcionando». Lo racional va detrás: diagnóstico gratuito, hoja de ruta de un año y panel mensual.
+- **Público objetivo** con los criterios de Kotler para empresas:
+  - Geográfico: Bogotá, Medellín y Cali.
+  - Demográfico: pymes de comercio y servicios que ya venden en línea, con unos años de actividad y equipo propio, pero sin departamento de marketing digital.
+  - Socioeconómico: facturación que aguante una cuota mensual. Las más pequeñas quedan fuera.
+  - Psicográfico (decisor): dueño o gerente que quiere crecer y está abierto a la tecnología.
+  - Conductual (decisor): ya probó redes o anuncios, conoce su valor, no tiene claro qué le funciona y prefiere WhatsApp.
+- **Tácticas 1 y 2 dentro de la ruta B:** diagnóstico gratuito **apoyado en IA** (segmentación y propuesta de valor) y captación por WhatsApp con **respuesta automatizada** y paso a una persona (experiencia de cliente).
 
 ## Feedback del profesor
 
