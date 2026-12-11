@@ -40,7 +40,7 @@
 
 **Decisión (11 dic 2026):** prefiero una empresa externa gestionada por UNIR, no la mía.
 
-**Respuesta:** borrador en Gmail, sin enviar, con el CV MBA adjunto ([PDF](documentos/CV_Yuberley_Guerrero_MBA.pdf); cambia "media jornada" por "horario flexible"). Pide corregir la disponibilidad y pregunta cómo se asigna el centro.
+**Respuesta enviada (11 dic 2026, 9:50):** CV MBA adjunto ([PDF](documentos/CV_Yuberley_Guerrero_MBA.pdf); dice "horario flexible" en lugar de "media jornada"), con la petición de usarlo en vez del de la solicitud. Pregunta cómo se asigna el centro y si puedo indicar áreas o sectores. El correo no menciona el cambio de horario ni la preferencia por empresa externa.
 
 **Referencia de carga:** 130 h repartidas entre el 19 abr y el 9 sep 2027 (unas 20 semanas) son unas 6,5 h por semana.
 
@@ -65,8 +65,9 @@
 - [x] Gestora asignada: **Carol García** (llamó el 11 dic 2026)
 - [x] Recibir su correo y anotar el contacto en [contactos](../00-programa/contactos.md)
 - [x] Decidir: centro externo buscado por UNIR (11 dic 2026)
-- [ ] **Enviar a Carol el CV MBA (plazo 14 dic 2026)**: borrador listo en Gmail
-- [ ] Confirmar con Carol el horario flexible y cómo se asigna el centro
+- [x] Enviar a Carol el CV MBA (enviado el 11 dic 2026; plazo 14 dic)
+- [ ] Respuesta de Carol: cómo se asigna el centro y si puedo indicar áreas
+- [ ] Dejar claro el horario flexible (la solicitud dice media jornada de mañana)
 - [ ] Comprobar que la EPS está activa
 - [x] CV orientado a gestión listo (30 nov 2026): `CV_Yuberley_Guerrero_MBA.pdf` en *CV Knowledge source* (fuente editable: el `.html` de al lado). La solicitud se envió con el CV general (el formulario enviado es de solo lectura); el **2 dic 2026** se envió el CV MBA respondiendo al correo de confirmación de Ximena Bustos (Área de Prácticas, ximena.bustos@unir.net), pidiendo que se use ese.
 - Urgencias del Área de Prácticas: practicas.colombia@unir.net con "URGENTE" en el asunto.
