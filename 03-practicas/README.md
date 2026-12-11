@@ -29,8 +29,18 @@
 
 **Sin resolver (preguntar por escrito a Carol):**
 - La solicitud dice "media jornada de mañana" y en la llamada dije que no puedo: pedir que conste **online con horario flexible**. El formulario exigía como mínimo media jornada en horario laboral, así que hay que confirmar si la flexibilidad es real.
-- Si elijo mi empresa: cómo se cambia la solicitud ya enviada, hasta qué fecha y qué documentos pide UNIR a la empresa.
 - CV: no confirmó si tienen el CV MBA enviado el 2 dic a Ximena Bustos. Mandará instrucciones para adjuntarlo de nuevo.
+
+**Correo de Carol (11 dic 2026, 9:24):**
+- **Hoja de vida actualizada: plazo 14 dic 2026.** Pide perfil, formación superior y complementaria, habilidades y experiencia con funciones; sugiere tres plantillas de Canva.
+- Son prácticas académicas curriculares, **no remuneradas**.
+- Pueden empezar después de la fecha de inicio, pero no terminar después de la fecha límite de la convocatoria.
+- Hace falta **EPS activa**: UNIR tramita la afiliación a la ARL antes de empezar.
+- No se puede tramitar a la vez un RTC (no lo presenté).
+
+**Decisión (11 dic 2026):** prefiero una empresa externa gestionada por UNIR, no la mía.
+
+**Respuesta:** borrador en Gmail, sin enviar, con el CV MBA adjunto ([PDF](documentos/CV_Yuberley_Guerrero_MBA.pdf); cambia "media jornada" por "horario flexible"). Pide corregir la disponibilidad y pregunta cómo se asigna el centro.
 
 **Referencia de carga:** 130 h repartidas entre el 19 abr y el 9 sep 2027 (unas 20 semanas) son unas 6,5 h por semana.
 
@@ -53,10 +63,11 @@
 - [x] Decidir: hacer prácticas vs. solicitar reconocimiento por experiencia (prácticas; el RTC venció sin pedirlo)
 - [x] Solicitar centro de prácticas (enviada 30 nov 2026; curriculares, online, media jornada mañana)
 - [x] Gestora asignada: **Carol García** (llamó el 11 dic 2026)
-- [ ] Recibir su correo (datos de contacto y paso a paso del CV) y anotar el contacto en [contactos](../00-programa/contactos.md)
-- [ ] Adjuntar el CV MBA siguiendo ese paso a paso
-- [ ] Aclarar con Carol el horario flexible y la opción de mi empresa
-- [ ] Decidir: mi empresa (otra área) o centro buscado por UNIR
+- [x] Recibir su correo y anotar el contacto en [contactos](../00-programa/contactos.md)
+- [x] Decidir: centro externo buscado por UNIR (11 dic 2026)
+- [ ] **Enviar a Carol el CV MBA (plazo 14 dic 2026)**: borrador listo en Gmail
+- [ ] Confirmar con Carol el horario flexible y cómo se asigna el centro
+- [ ] Comprobar que la EPS está activa
 - [x] CV orientado a gestión listo (30 nov 2026): `CV_Yuberley_Guerrero_MBA.pdf` en *CV Knowledge source* (fuente editable: el `.html` de al lado). La solicitud se envió con el CV general (el formulario enviado es de solo lectura); el **2 dic 2026** se envió el CV MBA respondiendo al correo de confirmación de Ximena Bustos (Área de Prácticas, ximena.bustos@unir.net), pidiendo que se use ese.
 - Urgencias del Área de Prácticas: practicas.colombia@unir.net con "URGENTE" en el asunto.
 - [ ] Centro asignado: _______ · Tutor externo: _______ · Tutor UNIR: _______

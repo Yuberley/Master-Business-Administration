@@ -10,7 +10,7 @@
 **Lizeth Nataly Quintero Espinosa** — lizethnataly.quintero@unir.net. Recibe los comprobantes de pago. Formas de pago → [pagos.md](pagos.md)
 
 ## Gestora de prácticas
-**Carol García** ("Caro") — Área de Prácticas. Solo para la solicitud de prácticas. Correo y WhatsApp (solo chat): pendientes, los envía por correo tras la llamada del 11 dic 2026. Detalle → [Prácticas](../03-practicas/README.md)
+**Carol Alexandra García Martínez** ("Caro") — carolalexandra.garcia@unir.net · (+57) 601 705 6868, ext. 7280 · lunes a viernes, 7:30–17:00. Solo para la solicitud de prácticas. En la llamada mencionó un WhatsApp (solo chat), pero su correo no lo trae. Detalle → [Prácticas](../03-practicas/README.md)
 - Urgencias del área: practicas.colombia@unir.net, con "URGENTE" en el asunto.
 
 ## Profesores 1.er cuatrimestre
