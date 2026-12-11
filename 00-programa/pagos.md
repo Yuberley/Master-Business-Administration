@@ -28,4 +28,4 @@ Los pagos en Colombia los recibe **InterGlobal Servicios Colombia S.A.S.** en no
 |---|---|---|---|---|
 | 2026-11-25 | Matrícula | | | ✅ (recepción confirmada por UNIR el 26 nov) |
 
-> 2 dic 2026: la gestora escribió ("Solicitud de Contacto - UNIR") preguntando si ya había podido pagar. Respondí ese mismo día que el pago se hizo el 25 nov y que el comprobante ya lo tenían (confirmado el 26 nov). Sin respuesta nueva a 4 dic.
+> 2 dic 2026: la gestora escribió ("Solicitud de Contacto - UNIR") preguntando si ya había podido pagar. Respondí ese mismo día que el pago se hizo el 25 nov y que el comprobante ya lo tenían (confirmado el 26 nov). El 10 dic confirmó que el pago está registrado en la plataforma: asunto cerrado.
