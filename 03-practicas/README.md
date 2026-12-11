@@ -13,9 +13,28 @@
 
 **Lo que se envió:** prácticas **curriculares gestionadas por UNIR**, **modalidad online**, **media jornada de mañana**; trabajando actualmente (sí); inglés B2 intermedio, sin certificado oficial; zona Colombia › Meta › Villavicencio; CV: `CV_Yuberley_Guerrero_General.pdf` (carpeta *CV Knowledge source*). Observaciones: trabajo a tiempo completo en remoto, por eso pido modalidad online/remota con media jornada; ciudades alternativas Villavicencio, Bogotá o Medellín.
 
-**Siguiente:** UNIR asigna un gestor, que contactará en los próximos días → busca centro → email con los datos del centro. Estado visible en *Mis prácticas* (botón *Ver solicitud enviada / gestor*).
+**Siguiente:** la gestora ya llamó (11 dic 2026, ver abajo) → envía correo con sus datos y el paso a paso del CV → busca centro → email con los datos del centro. Estado visible en *Mis prácticas* (botón *Ver solicitud enviada / gestor*).
 
-Referencia del proceso:
+## 📞 Llamada con la gestora (11 dic 2026)
+**Gestora:** Carol García ("Caro"), Área de Prácticas de UNIR. Solo lleva la solicitud de prácticas. Contacto por correo y por WhatsApp (solo chat, sin llamadas); los datos llegan en su correo. Fuente: transcripción de la llamada compartida por Yuberley.
+
+**Confirmado por ella:**
+- La solicitud está **dentro de plazo**. En su sistema figura cargada el 1 dic (aquí consta enviada el 30 nov).
+- Tipo: **curricular**, es decir, UNIR busca el centro. Las empresas hacen preselección (llamadas, entrevistas): estar pendiente del teléfono y del correo.
+- Duración: **130 horas**, presencial u online. El horario se acuerda directamente con la empresa.
+- Se realizan en el **2.º cuatrimestre**; hasta entonces solo se gestiona el centro.
+- **Sí se pueden hacer en la empresa donde trabajo**, con dos condiciones: que no sea propia ni familiar y que las funciones sean distintas de las habituales.
+
+**Qué dije yo:** me interesa explorar las dos vías (otra área de mi empresa u otra empresa). Con un empleo a tiempo completo, media jornada fija es prácticamente imposible; necesito horario flexible.
+
+**Sin resolver (preguntar por escrito a Carol):**
+- La solicitud dice "media jornada de mañana" y en la llamada dije que no puedo: pedir que conste **online con horario flexible**. El formulario exigía como mínimo media jornada en horario laboral, así que hay que confirmar si la flexibilidad es real.
+- Si elijo mi empresa: cómo se cambia la solicitud ya enviada, hasta qué fecha y qué documentos pide UNIR a la empresa.
+- CV: no confirmó si tienen el CV MBA enviado el 2 dic a Ximena Bustos. Mandará instrucciones para adjuntarlo de nuevo.
+
+**Referencia de carga:** 130 h repartidas entre el 19 abr y el 9 sep 2027 (unas 20 semanas) son unas 6,5 h por semana.
+
+## Referencia del proceso
 - **Dónde:** aula de Prácticas › pestaña **Mis prácticas** › tarjeta *Solicitud de centro* › **Iniciar solicitud**. El **CV se adjunta en ese mismo formulario** (campo *CV*, botón *Examinar*; .pdf/.doc/.docx…, máx. 10 MB). La actividad "Solicitud de centro de prácticas y CV" de *Actividades* **no tiene botón de subida**: solo remite a *Mis prácticas*.
 - **Qué pide el formulario** (consultado 2026-11-30): correo, dirección, país/departamento/municipio, celular, CV; nivel de inglés y si hay certificado oficial; ¿estás trabajando?; disponibilidad (media jornada mañana/tarde, completa, indiferente; mínimo media jornada en horario laboral); país/zona donde hacer las prácticas; modalidad: *gestión por UNIR (curriculares)*, *gestión por UNIR (mixtas)*, *propuesta cerrada previamente con un centro* o *en el lugar de trabajo habitual con relación laboral*; observaciones (p. ej. un centro ya contactado); aceptar condiciones.
 - Flujo posterior (Paso a paso): UNIR gestiona el centro → email con los datos del centro → contactar al centro → formalizar el **Anexo de aceptación** → inicio de las prácticas.
@@ -33,12 +52,16 @@ Referencia del proceso:
 - [ ] Revisar "Paso a paso" del aula de prácticas
 - [x] Decidir: hacer prácticas vs. solicitar reconocimiento por experiencia (prácticas; el RTC venció sin pedirlo)
 - [x] Solicitar centro de prácticas (enviada 30 nov 2026; curriculares, online, media jornada mañana)
-- [ ] Gestor asignado: _______
+- [x] Gestora asignada: **Carol García** (llamó el 11 dic 2026)
+- [ ] Recibir su correo (datos de contacto y paso a paso del CV) y anotar el contacto en [contactos](../00-programa/contactos.md)
+- [ ] Adjuntar el CV MBA siguiendo ese paso a paso
+- [ ] Aclarar con Carol el horario flexible y la opción de mi empresa
+- [ ] Decidir: mi empresa (otra área) o centro buscado por UNIR
 - [x] CV orientado a gestión listo (30 nov 2026): `CV_Yuberley_Guerrero_MBA.pdf` en *CV Knowledge source* (fuente editable: el `.html` de al lado). La solicitud se envió con el CV general (el formulario enviado es de solo lectura); el **2 dic 2026** se envió el CV MBA respondiendo al correo de confirmación de Ximena Bustos (Área de Prácticas, ximena.bustos@unir.net), pidiendo que se use ese.
-- [ ] Gestor: contactará la **2.ª semana de diciembre** (correo del Área de Prácticas, 2 dic 2026). Urgencias: practicas.colombia@unir.net con "URGENTE" en el asunto.
+- Urgencias del Área de Prácticas: practicas.colombia@unir.net con "URGENTE" en el asunto.
 - [ ] Centro asignado: _______ · Tutor externo: _______ · Tutor UNIR: _______
 - [ ] Convenio / documentación firmada (`documentos/`)
-- [ ] Realización de las prácticas (horas: ___)
+- [ ] Realización de las prácticas (130 horas)
 - [ ] Informe / memoria final
 
 ## Diario de prácticas

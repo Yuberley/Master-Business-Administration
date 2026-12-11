@@ -3,7 +3,7 @@
 **Máster Universitario en Dirección y Administración de Empresas (MBA)** · UNIR · Plan 2025 · Edición octubre 2026 (PER 18403) · 60 ECTS
 Campus: [Mi espacio](https://campusvirtual.unir.net/p/home) · [Aulas](https://campusvirtual.postgrados.unir.net/my/) · Mentora: Lizeth Elena Tamara Hoyos · Equipo: [G004](00-programa/equipo-g004.md)
 
-> Última actualización: 2026-12-10 · Semana 4 del 1.er cuatrimestre
+> Última actualización: 2026-12-11 · Semana 4 del 1.er cuatrimestre
 
 ## 🚨 Urgente
 - **Matrícula con documentación pendiente** (MBA) — revisar en *Mi espacio › Documentación de matrícula*.
@@ -50,7 +50,7 @@ Calendario completo de entregas y fechas clave → [calendario-academico.md](00-
 
 ## ✅ Pendientes (backlog)
 - [ ] **Acordar con el G004 el reparto de los Casos 1 de Estratégica y Marketing** (vencen el 13 dic). Hay propuesta lista para enviar: 3 reuniones y 3 tareas por persona en cada caso, o hay penalización individual → [Equipo G004](00-programa/equipo-g004.md) · [reglas](00-programa/actividades-grupales.md) · [uso de IA (20 % de la nota)](00-programa/uso-ia-actividades.md)
-- [ ] Prácticas: esperar el gestor asignado por UNIR (solicitud enviada el 30 nov) → [Prácticas](03-practicas/README.md)
+- [ ] Prácticas: la gestora Carol García llamó el 11 dic. Falta recibir su correo, adjuntar el CV MBA, aclarar el horario flexible y decidir entre mi empresa (otra área) o un centro de UNIR → [Prácticas](03-practicas/README.md)
 - [ ] Completar documentación de matrícula pendiente del MBA ("Continuing Education Certificate in Leadership": documentación validada como correcta el 3 dic 2026 por MIU; las claves del campus llegarán al empezar el curso)
 - [ ] Elegir tema del TFM y enviar el formulario de propuesta (abierto hasta el **15 feb 2027**) → [TFM](02-tfm/README.md)
 - [ ] Asistir a 2 clases en directo por asignatura (0,5 pts c/u). Llevo: Innovación 2/2 ✅ · Estratégica 2/2 ✅ · Marketing 2/2 ✅ · Finanzas 2/2 ✅ · Entorno 1/2
