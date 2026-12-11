@@ -161,7 +161,7 @@ Propuesta del 2 dic, **pendiente de que el equipo la acepte** (detalle y reunion
 | Introducción (Vanessa) | ✅ Escrita el 10 dic; unas 230 palabras, más del ¼ de página previsto (vigilar el máximo de 4 páginas) |
 | Público objetivo (Derly) | ✅ Escrito el 10 dic; cifras de comercio electrónico y barreras comprobadas en la fuente |
 | Tácticas 1 y 2 (Derly) | ✅ Escritas el 10 dic, dentro de la **ruta B** |
-| Entorno (Mario) | 🟨 Plan Nacional de Desarrollo y dos competidores (SUBE, Everest). Faltan Porter, contexto digital y DAFO |
+| Entorno (Mario) | 🟨 Leído el 11 dic: añadió el DAFO (un párrafo, con la entrevista), 4 referencias y su chat de Gemini. Faltan el contexto digital y Porter (solo describe dos agencias). Por corregir: cita el vídeo como Vázquez (2026) y mis secciones como Martínez Nájera (2026); Everest aparece como 2026 en el texto y s. f. en la bibliografía; pone la rotación de talento como amenaza, y es interna |
 
 **Ideas para completar** (propuesta propia, para discutir con el equipo)
 - **Propuesta de valor:** «Vuelve a disfrutar de tu negocio: tus clientes te encuentran y tú sabes cada mes qué está funcionando». Lo racional va detrás: diagnóstico gratuito, hoja de ruta de un año y panel mensual.

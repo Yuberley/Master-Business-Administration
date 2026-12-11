@@ -6,7 +6,7 @@
 <!-- inicio -->
 ## El problema y el papel de la IA
 
-La pregunta central era qué ruta debe seguir Wombat para crecer en Colombia y con qué tácticas. Yuberley usó Claude (Anthropic, 2026) en la sección 3 y en las tácticas 3 y 4: la herramienta resumió la entrevista al CEO, buscó datos de Colombia, propuso la tabla que compara las rutas y redactó la primera versión. **[Derly, Vanessa y Mario: si usaron IA y para qué.]**
+La pregunta central era qué ruta debe seguir Wombat para crecer en Colombia y con qué tácticas. Yuberley usó Claude (Anthropic, 2026) en la sección 3 y en las tácticas 3 y 4: la herramienta resumió la entrevista al CEO, buscó datos de Colombia, propuso la tabla que compara las rutas y redactó la primera versión. Mario usó Gemini (Google, 2026) para saber dónde buscar los datos del PESTEL, transcribir la entrevista y encontrar competidores. **[Derly y Vanessa: si usaron IA y para qué.]**
 
 ## Cómo afinamos las preguntas
 
@@ -28,6 +28,7 @@ Al revisar esa decisión vimos que nuestro motivo era débil: la reputación no 
 ## Referencias que se añaden a la bibliografía
 
 - Anthropic. (2026). *Claude* [Modelo de lenguaje de gran tamaño]. https://claude.ai
+- Google. (2026). *Gemini* [Modelo de lenguaje de gran tamaño]. https://gemini.google.com
 - Si la página nombra el 32 %, vuelve a hacer falta la referencia de Lorduy (2026, 14 de mayo) y se mantienen las letras «2026a» y «2026b».
 
 ## Qué falta para cerrarla
@@ -36,5 +37,5 @@ Al revisar esa decisión vimos que nuestro motivo era débil: la reputación no 
 2. **Yuberley:** abrir él mismo las dos notas. Hasta ahora solo las abrió la IA.
 3. **Equipo:** revisar los pesos y puntos de la tabla de rutas. Los propuso la IA y el documento dice «según el juicio del equipo»; hay que hacerlos propios o cambiarlos.
 4. **Equipo:** por qué aprobaron la ruta B, en una frase.
-5. **Derly, Vanessa y Mario:** si usaron IA, para qué, y su enlace.
+5. **Mario:** ✅ dejó su [chat de Gemini](https://share.gemini.google/Phe6YnMyYUwc) en el documento (3 preguntas, revisado el 11 dic). Falta que cuente qué aceptó y qué descartó. **Derly y Vanessa:** si usaron IA, para qué, y su enlace.
 6. **Evidencia:** Claude no da enlace público en este caso y Marketing va sin anexos. Preguntar al profesor en el foro (dudas hasta el sáb 12) si admite capturas.
