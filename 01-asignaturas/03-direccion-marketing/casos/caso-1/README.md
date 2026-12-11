@@ -124,7 +124,7 @@ Propuesta del 2 dic, **pendiente de que el equipo la acepte** (detalle y reunion
 - [x] Clase de diagnóstico estratégico (1 dic): ver [nota de la clase](../../clases/2026-12-01-clase03.md), con las preguntas de las 4P y la respuesta de la sala 4 (Promoción)
 - [x] País: **Colombia** (propuesto el 6 dic; Mario ya escribe su sección como «Análisis del entorno en Colombia», visto el 9 dic)
 - [x] Clase del Tema 3 (9 dic) con aclaraciones del caso: [pistas](#pistas-de-la-clase-del-9-dic-2026)
-- [ ] Ruta: propongo la **B (tecnología e IA)**; falta que el equipo la acepte
+- [x] Ruta: **B (tecnología e IA)**, aceptada en la reunión del 10 dic por Yuberley, Derly y Vanessa (Mario no asistió)
 - [x] Borrador v1 de mis secciones (3, 4.3 y 4.4): [trabajo/secciones-yuberley.md](trabajo/secciones-yuberley.md) (9 dic), **ya pegado en el documento compartido**
 - [ ] Pasar mis 5 referencias a la bibliografía (la lleva Derly)
 - [ ] Página de uso de IA (la mía): declarar Claude y decidir cómo mostrar la evidencia sin anexos
@@ -159,9 +159,9 @@ Propuesta del 2 dic, **pendiente de que el equipo la acepte** (detalle y reunion
 | Táctica 4 (mía) | ✅ Acotada a pymes que ya venden en línea y pueden pagar una cuota mensual (el profesor espera clientes con **facturación considerable**) |
 | Propuesta de valor | ✅ Añadida al final de la sección 3 |
 | Introducción (Vanessa) | ✅ Escrita el 10 dic; unas 230 palabras, más del ¼ de página previsto (vigilar el máximo de 4 páginas) |
-| Público objetivo (Derly) | ⬜ Sin escribir. Perfil sugerido abajo |
-| Tácticas 1 y 2 (Derly) | ⬜ Sin escribir. Tienen que ser de la **ruta B** |
-| Entorno (Mario) | 🟨 Solo el Plan Nacional de Desarrollo. Faltan competencia (Porter), contexto digital y DAFO |
+| Público objetivo (Derly) | ✅ Escrito el 10 dic; cifras de comercio electrónico y barreras comprobadas en la fuente |
+| Tácticas 1 y 2 (Derly) | ✅ Escritas el 10 dic, dentro de la **ruta B** |
+| Entorno (Mario) | 🟨 Plan Nacional de Desarrollo y dos competidores (SUBE, Everest). Faltan Porter, contexto digital y DAFO |
 
 **Ideas para completar** (propuesta propia, para discutir con el equipo)
 - **Propuesta de valor:** «Vuelve a disfrutar de tu negocio: tus clientes te encuentran y tú sabes cada mes qué está funcionando». Lo racional va detrás: diagnóstico gratuito, hoja de ruta de un año y panel mensual.

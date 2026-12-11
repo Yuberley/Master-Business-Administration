@@ -25,7 +25,7 @@ Comparamos las tres rutas con cinco criterios, puntuados de 1 (peor) a 5 (mejor)
 
 **Por qué no C.** Wombat ya tiene clientes en Latinoamérica y Estados Unidos: vender fuera no es su cuello de botella, atender bien a más clientes sí.
 
-**Por qué B.** Hay demanda: el 45 % de los empresarios colombianos quiere innovar con IA, pero solo el 32 % la ha implementado, por falta de infraestructura, talento y madurez digital (Lorduy, 2026a). Wombat puede vender justo esa preparación. Y hay ganancia interna: en las agencias, la IA bien organizada libera entre un 20 % y un 30 % del tiempo de planificación y creatividad (Abellán, 2026).
+**Por qué B.** Hay demanda: el 66 % de las mipymes colombianas ya usa IA, pero solo el 48 % tiene una estrategia formal para aplicarla (Microsoft, 2025). Wombat puede vender justo esa estrategia. Y hay ganancia interna: en las agencias, la IA bien organizada libera entre un 20 % y un 30 % del tiempo de planificación y creatividad (Abellán, 2026).
 
 El riesgo es que la IA vuelva genérico el servicio y borre lo que distingue a Wombat, que es entender el negocio de cada cliente. Por eso la IA prepara y las personas deciden. Si en seis meses no se ahorra al menos un 15 % de horas por proyecto, o baja la retención de clientes, se frena la inversión y se revisa la ruta A.
 
@@ -49,7 +49,7 @@ Lanzar un servicio de GEO, es decir, lograr que los buscadores con IA citen la m
 
 Abellán, P. (2026, 4 de marzo). *Del briefing al prompting: la IA redefine el talento en las agencias creativas y de medios*. MarketingDirecto. https://www.marketingdirecto.com/anunciantes-general/publicaciones/del-briefing-al-prompting-ia-redefine-talento-agencias-creativas-medios
 
-Lorduy, J. (2026a, 14 de mayo). *Cuatro de cada 10 MiPymes en Colombia no planean adoptar inteligencia artificial en el corto o mediano plazo*. Portafolio. https://www.portafolio.co/tecnologia/cuatro-de-cada-10-mipymes-en-colombia-no-planean-adoptar-inteligencia-artificial-en-el-corto-o-mediano-plazo-494000
+Microsoft. (2025, 31 de marzo). *2 de cada 3 MiPymes en Colombia ya usan inteligencia artificial para ganar productividad, asegurar continuidad y mejorar el servicio, revela estudio de Microsoft*. News Center Latinoamérica. https://news.microsoft.com/es-xl/2-de-cada-3-mipymes-en-colombia-ya-usan-inteligencia-artificial-para-ganar-productividad-asegurar-continuidad-y-mejorar-el-servicio-revela-estudio-de-microsoft/
 
 Lorduy, J. (2026b, 10 de marzo). *WhatsApp se consolida como aliado clave del comercio electrónico en Colombia, según informe de e-commerce*. Portafolio. https://www.portafolio.co/tecnologia/whatsapp-se-consolida-como-aliado-clave-del-comercio-electronico-en-colombia-segun-informe-de-e-commerce-489757
 
@@ -63,7 +63,8 @@ Morales Herrera, N. C. (2026, 20 de noviembre). *La IA se toma las compras de Na
 - **Qué es dato y qué es propuesta:** los pesos y puntos de la tabla, las metas y el umbral del 15 % son juicio nuestro; hay que poder defenderlos. La entrevista **no dice** que Wombat use IA por dentro.
 - **Prueba de la tabla:** con los cinco criterios pesando igual, B sigue primera (3,8 frente a 3,4 de A y 2,6 de C).
 - **Matiz de la fuente de Catenon (Abellán, 2026):** habla de agencias creativas y de medios en España y Europa, no de agencias pequeñas en Colombia. También da una rotación anual del 17 % en agencias de medios en España.
-- **Cifra que no usamos:** un estudio de Microsoft habla de 66 % de mipymes colombianas usando IA, muy por encima del 32 % de CINTEL (Lorduy, 2026a). No pude abrir el original. Buen ejemplo para la página de IA: por qué elegimos una cifra y no la otra.
+- **Cifra elegida (reunión del 10 dic 2026):** Yuberley y Derly se quedan con el 66 % de Microsoft por parecerles más creíble que el 32 % de Cintel ([Portafolio, 14 may 2026](https://www.portafolio.co/tecnologia/cuatro-de-cada-10-mipymes-en-colombia-no-planean-adoptar-inteligencia-artificial-en-el-corto-o-mediano-plazo-494000)). Claude había recomendado el 32 % porque Microsoft vende IA: buen ejemplo de decisión propia para la página de IA. Comprobado el 10 dic en la nota de Microsoft (66 % usa IA; 48 % tiene estrategia formal); la nota no dice el tamaño de la muestra (según Enter.co, unos 100 líderes).
+- **Pendiente de bibliografía:** al quitar Lorduy (2026a), «2026b» debe pasar a «2026» en todo el documento (secciones 2, 4.2 y 4.3).
 - **Depende de Derly:** la táctica 4 supone que el público prioritario son las **pymes con venta en línea**. Para evitar repetir, las tácticas 1 y 2 podrían ser el diagnóstico gratuito y la captación por WhatsApp.
 - **Datos útiles para los demás (comprobados):**
   - Publicidad digital en Colombia: 3,04 billones de pesos en 2025, +7,6 %, 59 % de la inversión en medios; las agencias facturaron 1,11 billones, +6,5 % ([Forbes Colombia, 30 mar 2026](https://forbes.co/tecnologia/inversion-en-publicidad-digital-en-colombia-supero-los-3-billones-en-2025-segun-estudio), con datos de IAB Colombia).
