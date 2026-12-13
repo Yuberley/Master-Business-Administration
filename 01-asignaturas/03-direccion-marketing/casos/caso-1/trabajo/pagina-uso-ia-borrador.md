@@ -22,7 +22,7 @@ Al revisar esa decisión vimos que nuestro motivo era débil: la reputación no 
 
 ## Evidencia y verificación
 
-**[Enlaces o capturas.]** Abrimos las notas de Microsoft y Portafolio para comprobar las cifras **[qué comprobó cada uno]**.
+**[Enlaces o capturas.]** Abrimos las fuentes originales para comprobar cada cifra: el 66 % y el 48 % en la nota de Microsoft; el 84,1 %, los $145,4 billones y el 37 % en Portafolio; el 20-30 % en MarketingDirecto, que lo refiere a agencias y no a Wombat. Derly, que usó Claude en su parte, comprobó también el 59 % de El Colombiano.
 <!-- fin -->
 
 ## Referencias que se añaden a la bibliografía

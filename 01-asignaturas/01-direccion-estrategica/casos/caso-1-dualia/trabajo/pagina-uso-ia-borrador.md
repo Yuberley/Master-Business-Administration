@@ -6,7 +6,7 @@
 <!-- inicio -->
 ## El problema y el papel de la IA
 
-La pregunta central era si la misión, la visión, los valores y el valor compartido de Dualia bastan para defenderla de la IA. Yuberley usó Claude (Anthropic, 2026) en 1.1, 1.2 y 1.5: la herramienta ordenó la entrevista al CEO, localizó los temas en el manual y redactó la primera versión. Vanessa usó ChatGPT (OpenAI, 2026) en 2.2 y 2.3 para organizar argumentos y ubicar referencias. **[Mario y Derly: si usaron IA y para qué.]**
+La pregunta central era si la misión, la visión, los valores y el valor compartido de Dualia bastan para defenderla de la IA. Yuberley usó Claude (Anthropic, 2026) en 1.1, 1.2 y 1.5: la herramienta ordenó la entrevista al CEO, localizó los temas en el manual y redactó la primera versión. Vanessa usó ChatGPT (OpenAI, 2026) en 2.2 y 2.3 para organizar argumentos y ubicar referencias. Derly usó Claude en su parte y descartó unas cifras de Hosteltur (2019) porque no coincidían con el pódcast. **[Mario: si usó IA y para qué.]**
 
 ## Cómo afinamos las preguntas
 
@@ -22,7 +22,7 @@ La IA ayudó a estructurar y a unir teoría y caso en poco tiempo, pero escribe 
 
 ## Evidencia y verificación
 
-ChatGPT: **[enlace]**. Claude: capturas en el anexo. **[Qué comprobó cada uno en la fuente original.]**
+ChatGPT: **[enlace]**. Claude: capturas en el anexo. Contrastamos con el audio del pódcast cada frase atribuida al CEO, con el manual cada cita de los temas 1 y 2, y con la web de Dualia su lema; Derly comprobó además la cita de Hinojosa (2019).
 <!-- fin -->
 
 ## Referencias que se añaden a la lista
