@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tablero Casos 1</title>
+<meta name="claude:search" content="Tablero sencillo de tareas en tres columnas (Pendiente, En curso, Hecho) para terminar dos trabajos en equipo. Cada tarjeta dice qué falta, quién lo hace y de qué caso es; se mueve con flechas y se filtra por persona. Arriba hay una cuenta atrás hasta la entrega. Parecido a un tablero kanban tipo Trello.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1116);--ink:light-dark(#111418,#eef1f5);--mute:light-dark(#5b6370,#9aa3b0);--line:light-dark(#e3e6ea,#262b33);--card:light-dark(#f6f7f9,#171b22);--red:#e6261f;--blue:#0a5cff;--amber:#ffb400;--green:#00a05a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}
+header{background:var(--blue);color:#fff;padding:20px 16px 18px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+header .wrap{padding:0}
+h1{font-size:clamp(28px,5vw,44px);line-height:1.05;margin:0 0 6px;font-weight:800}
+.sub{margin:0;opacity:.9}
+.stats{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:14px;font-weight:600}
+.stats b{font-size:26px;font-weight:800;margin-right:6px}
+.bar{height:8px;background:rgba(255,255,255,.25);border-radius:4px;margin-top:12px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--amber);width:0;transition:width .3s}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:14px 0}
+.chip{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:22px;padding:0 14px;height:40px;font:inherit;font-weight:600;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+form{display:flex;flex-wrap:wrap;gap:8px;padding:0 0 14px}
+input,select{font:inherit;font-size:16px;height:44px;border:1px solid var(--line);border-radius:10px;padding:0 10px;background:var(--bg);color:var(--ink)}
+form input{flex:1 1 260px}
+button.add{height:44px;border:0;border-radius:10px;padding:0 18px;background:var(--red);color:#fff;font:inherit;font-weight:800;cursor:pointer}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding-bottom:40px}
+@media(max-width:800px){.board{grid-template-columns:minmax(0,1fr)}}
+.col{border-top:6px solid var(--c);padding-top:10px}
+.col h2{font-size:20px;margin:0 0 10px;display:flex;justify-content:space-between}
+.col h2 span{color:var(--mute);font-weight:600}
+.card{background:var(--card);border-radius:12px;padding:12px;margin-bottom:10px;border-left:6px solid var(--k)}
+.card p{margin:0 0 8px;font-weight:600;overflow-wrap:anywhere}
+.meta{display:flex;flex-wrap:wrap;gap:6px;font-size:13px;color:var(--mute);margin-bottom:8px}
+.meta span{border:1px solid var(--line);border-radius:12px;padding:1px 8px}
+.acts{display:flex;gap:6px;flex-wrap:wrap}
+.acts button{height:36px;min-width:44px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
+.done p{text-decoration:line-through;color:var(--mute)}
+.empty{color:var(--mute);font-size:14px;padding:8px 0}
+.msg{padding:10px 0;color:var(--mute)}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>Casos 1 · lo que falta</h1>
+<p class="sub">Dualia (Estratégica, PDF, máx. 10 págs.) y Wombat (Marketing, .docx, máx. 4 págs.). Entrega: domingo 13 dic, 5:59 pm hora Colombia.</p>
+<div class="stats"><div><b id="left">–</b>para la entrega</div><div><b id="pend">–</b>por hacer</div><div><b id="pct">–</b>hecho</div></div>
+<div class="bar"><i id="fill"></i></div>
+</div></header>
+<main class="wrap">
+<div class="tools" id="who"></div>
+<form id="f">
+<input id="ft" placeholder="Nueva tarea…" required maxlength="160" aria-label="Nueva tarea">
+<select id="fw" aria-label="Quién"></select>
+<select id="fc" aria-label="Caso"><option>Dualia</option><option>Wombat</option><option>Ambos</option></select>
+<button class="add">Añadir</button>
+</form>
+<div class="msg" id="msg">Cargando tareas…</div>
+<div class="board" id="board"></div>
+</main>
+<script>
+{
+const PEOPLE=["Yuberley","Vanessa","Mario","Derly","Todos"];
+const COLS=[["todo","Pendiente","var(--red)"],["doing","En curso","var(--amber)"],["done","Hecho","var(--green)"]];
+const CASE={Dualia:"var(--blue)",Wombat:"var(--red)",Ambos:"var(--amber)"};
+const DUE=Date.UTC(2026,11,13,22,59);
+let rows=[],filter="Todas",db=null;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+$("fw").innerHTML=PEOPLE.map(p=>`<option>${p}</option>`).join("");
+function chips(){$("who").innerHTML=["Todas",...PEOPLE].map(p=>`<button class="chip" data-p="${p}" aria-pressed="${p===filter}">${p==="Todas"?"Todas las personas":p}</button>`).join("")}
+function tick(){const ms=DUE-Date.now();if(ms<=0){$("left").textContent="Vencido";return}const h=Math.floor(ms/36e5),m=Math.floor(ms%36e5/6e4);$("left").textContent=h>=1?`${h} h ${m} min`:`${m} min`}
+function render(){
+ const vis=rows.filter(r=>filter==="Todas"||r.who===filter);
+ $("board").innerHTML=COLS.map(([k,name,c])=>{
+  const items=vis.filter(r=>(r.col||"todo")===k).sort((a,b)=>(a.n||0)-(b.n||0));
+  return `<section class="col" style="--c:${c}"><h2>${name}<span>${items.length}</span></h2>${items.map(r=>{const i=COLS.findIndex(x=>x[0]===k);return `<div class="card ${k==="done"?"done":""}" style="--k:${CASE[r.caso]||"var(--line)"}"><p>${esc(r.t)}</p><div class="meta"><span>${esc(r.who)}</span><span>${esc(r.caso)}</span></div><div class="acts">${i>0?`<button data-a="mv" data-d="-1" data-id="${esc(r.id)}" aria-label="Mover a la izquierda">←</button>`:""}${i<2?`<button data-a="mv" data-d="1" data-id="${esc(r.id)}" aria-label="Mover a la derecha">${i===1?"Hecho ✓":"→"}</button>`:""}<button data-a="del" data-id="${esc(r.id)}" aria-label="Borrar">Borrar</button></div></div>`}).join("")||`<div class="empty">Nada aquí</div>`}</section>`}).join("");
+ const done=rows.filter(r=>r.col==="done").length;
+ $("pend").textContent=rows.length-done;
+ const p=rows.length?Math.round(done*100/rows.length):0;
+ $("pct").textContent=p+" %";$("fill").style.width=p+"%";
+}
+chips();tick();setInterval(tick,30000);render();
+$("who").addEventListener("click",e=>{const b=e.target.closest("[data-p]");if(!b)return;filter=b.dataset.p;chips();render()});
+$("board").addEventListener("click",async e=>{
+ const b=e.target.closest("button[data-a]");if(!b||!db)return;
+ const r=rows.find(x=>x.id===b.dataset.id);if(!r)return;
+ try{
+  if(b.dataset.a==="del"){await db.doc("tasks/"+r.id).delete();return}
+  const i=COLS.findIndex(x=>x[0]===(r.col||"todo"))+Number(b.dataset.d);
+  await db.doc("tasks/"+r.id).update({col:COLS[i][0],n:Date.now()});
+ }catch(err){$("msg").textContent="No se pudo guardar el cambio. Inténtalo otra vez."}
+});
+$("f").addEventListener("submit",async e=>{
+ e.preventDefault();const t=$("ft").value.trim();if(!t||!db)return;
+ const id="t"+Date.now().toString(36);
+ try{await db.doc("tasks/"+id).set({t,who:$("fw").value,caso:$("fc").value,col:"todo",n:Date.now()});$("ft").value=""}
+ catch(err){$("msg").textContent="No se pudo añadir la tarea."}
+});
+const timer=setTimeout(()=>{$("msg").textContent="Las tareas tardan en cargar. Revisa que tengas la sesión iniciada en Claude."},10000);
+claude.use("db").then(d=>{
+ if(!d){clearTimeout(timer);$("msg").textContent="Para ver y mover las tareas, abre esta página con tu sesión de Claude iniciada.";return}
+ db=d;
+ db.collection("tasks").onSnapshot(s=>{clearTimeout(timer);rows=s.docs.map(x=>({id:x.id,...x.data()}));$("msg").textContent=rows.length?"":"Todavía no hay tareas. Añade la primera arriba.";render()},()=>{clearTimeout(timer);$("msg").textContent="No se pudieron cargar las tareas."});
+});
+}
+</script>
+</body>
+</html>
