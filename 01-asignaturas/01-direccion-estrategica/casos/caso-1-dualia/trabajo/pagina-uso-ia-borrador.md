@@ -14,7 +14,7 @@ Con Claude fuimos de una propuesta de misión y visión, a partir del pódcast, 
 
 ## Qué decidimos nosotros
 
-Mantuvimos las cifras de la visión solo como propuesta, y así lo dice el 1.2, porque ninguna fuente las respalda **[Yuberley: por qué dejarlas]**. La IA señaló que su propio texto se contradecía: la misión hablaba de «intérpretes humanos» y el 1.5 advertía que eso la volvía rígida. Elegimos «interpretación profesional garantizada por personas» **[Yuberley: por qué]**. En 2.2 usamos a Barney (1991) para la defensa frente a la IA, no para la reputación, como sugería ChatGPT **[Vanessa: confirmar]**.
+Ninguna fuente respalda las cifras de la visión, pero las mantuvimos porque una visión debe ser ambiciosa y medible; por eso el 1.2 las presenta como propuesta nuestra y no como un dato. La IA señaló que su propio texto se contradecía: la misión hablaba de «intérpretes humanos» y el 1.5 advertía que eso la volvía rígida. Elegimos «interpretación profesional garantizada por personas» porque deja a Dualia usar la IA como apoyo, siempre que una persona responda por la calidad; «intérpretes humanos» la habría cerrado a la tecnología. En 2.2 usamos a Barney (1991) para la defensa frente a la IA, no para la reputación, como sugería ChatGPT **[Vanessa: confirmar]**.
 
 ## Fortalezas, límites y efecto en el trabajo
 
@@ -32,8 +32,8 @@ ChatGPT: **[enlace]**. Claude: capturas en el anexo. **[Qué comprobó cada uno 
 
 ## Qué falta para cerrarla
 
-1. ✅ **Decisión 1 (visión, 1.2):** Yuberley decidió el 10 dic dejar las cifras como propuesta («duplicar los minutos», «20 % de los minutos en 2028»). Aclarado en el documento compartido. Falta su porqué.
-2. ✅ **Decisión 2 (misión, 1.1 y 1.5):** Yuberley decidió el 10 dic cambiar la misión a «interpretación profesional garantizada por personas». La contradicción la señaló la IA al preparar esta página y propuso el cambio; él lo eligió. Aplicado en el documento compartido (1.1 y dos frases de 1.5). Falta su porqué.
+1. ✅ **Decisión 1 (visión, 1.2):** Yuberley decidió el 10 dic dejar las cifras como propuesta («duplicar los minutos», «20 % de los minutos en 2028»). Su porqué (aprobado el 12 dic): una visión debe ser ambiciosa y medible, y se presenta como propuesta. Ya en el texto.
+2. ✅ **Decisión 2 (misión, 1.1 y 1.5):** Yuberley decidió el 10 dic cambiar la misión a «interpretación profesional garantizada por personas». Su porqué (aprobado el 12 dic): permite usar la IA como apoyo con una persona que responde por la calidad. Ya en el texto.
 3. **Verificación propia:** abrir el manual (Tema 1, apartados 1.2 y 1.10; Tema 2, 2.2) y el pódcast, y comprobar las citas de 1.1, 1.2 y 1.5. Hasta ahora solo las contrastó la IA.
 4. **Vanessa:** enlace final y confirmación de su decisión. Si hace un chat nuevo, presentarlo como revisión de la 2.2, no como su origen; y contar en «Cómo afinamos las preguntas» que también usó IA para la parte de la 2.2 frente a la IA.
 5. **Mario y Derly:** si usaron IA, para qué, y su enlace.

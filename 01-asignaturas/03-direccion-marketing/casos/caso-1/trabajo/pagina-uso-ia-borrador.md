@@ -14,7 +14,7 @@ Empezamos por entender el vídeo y después pedimos comparar las tres rutas. Tra
 
 ## Qué decidimos nosotros
 
-La IA recomendó la ruta B y el equipo la aprobó en la reunión del 10 de diciembre **[por qué nos convenció]**. También detectó que el borrador usaba dos cifras distintas sobre las mipymes que ya aplican IA: 32 % (Cintel, citado en Portafolio) y 66 % (Microsoft, 2025). Recomendó la primera, porque Microsoft vende IA. Elegimos la segunda por la confianza que nos daba la marca y porque la noticia nos pareció poco respaldada.
+La IA recomendó la ruta B y el equipo la aprobó en la reunión del 10 de diciembre porque vemos una tendencia clara hacia la inteligencia artificial y queremos que Wombat crezca en esa dirección. También detectó que el borrador usaba dos cifras distintas sobre las mipymes que ya aplican IA: 32 % (Cintel, citado en Portafolio) y 66 % (Microsoft, 2025). Recomendó la primera, porque Microsoft vende IA. Elegimos la segunda por la confianza que nos daba la marca y porque la noticia nos pareció poco respaldada.
 
 ## Fortalezas, límites y efecto en el trabajo
 
@@ -33,9 +33,9 @@ Al revisar esa decisión vimos que nuestro motivo era débil: la reputación no 
 
 ## Qué falta para cerrarla
 
-1. **Yuberley:** confirmar que está de acuerdo con el párrafo sobre el 66 %. Su razón literal (10 dic): el periódico «no tenía como evidencia» y «Microsoft es Microsoft», «puede que esté equivocado». La reflexión posterior la planteó la IA: solo puede quedarse si de verdad la comparte.
+1. ✅ **Yuberley** aprobó el 12 dic dejar el párrafo sobre el 66 % tal como está (razón original floja, argumento que se sostiene con cualquiera de las dos cifras).
 2. **Yuberley:** abrir él mismo las dos notas. Hasta ahora solo las abrió la IA.
 3. **Equipo:** revisar los pesos y puntos de la tabla de rutas. Los propuso la IA y el documento dice «según el juicio del equipo»; hay que hacerlos propios o cambiarlos.
-4. **Equipo:** por qué aprobaron la ruta B, en una frase.
+4. ✅ **Ruta B:** razón dada por Yuberley el 12 dic (tendencia hacia la IA). Ya en el texto.
 5. **Mario:** ✅ dejó su [chat de Gemini](https://share.gemini.google/Phe6YnMyYUwc) en el documento (3 preguntas, revisado el 11 dic). Falta que cuente qué aceptó y qué descartó. **Derly y Vanessa:** si usaron IA, para qué, y su enlace.
 6. **Evidencia:** Claude no da enlace público en este caso y Marketing va sin anexos. Preguntar al profesor en el foro (dudas hasta el sáb 12) si admite capturas.
