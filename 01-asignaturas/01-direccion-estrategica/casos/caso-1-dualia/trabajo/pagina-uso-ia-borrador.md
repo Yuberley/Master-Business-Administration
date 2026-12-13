@@ -22,7 +22,7 @@ La IA ayudó a estructurar y a unir teoría y caso en poco tiempo, pero escribe 
 
 ## Evidencia y verificación
 
-ChatGPT: **[enlace]**. Claude: capturas en el anexo. Contrastamos con el audio del pódcast cada frase atribuida al CEO, con el manual cada cita de los temas 1 y 2, y con la web de Dualia su lema; Derly comprobó además la cita de Hinojosa (2019).
+ChatGPT (Vanessa): https://chatgpt.com/share/6b1abd35-4314-83e9-81b8-df70daa381e2 y https://chatgpt.com/share/6b1ac67b-6c44-83e9-90c7-ebd77a13b634. Claude: capturas en el anexo. Contrastamos con el audio del pódcast cada frase atribuida al CEO, con el manual cada cita de los temas 1 y 2, y con la web de Dualia su lema; Derly comprobó además la cita de Hinojosa (2019).
 <!-- fin -->
 
 ## Referencias que se añaden a la lista
@@ -35,6 +35,6 @@ ChatGPT: **[enlace]**. Claude: capturas en el anexo. Contrastamos con el audio d
 1. ✅ **Decisión 1 (visión, 1.2):** Yuberley decidió el 10 dic dejar las cifras como propuesta («duplicar los minutos», «20 % de los minutos en 2028»). Su porqué (aprobado el 12 dic): una visión debe ser ambiciosa y medible, y se presenta como propuesta. Ya en el texto.
 2. ✅ **Decisión 2 (misión, 1.1 y 1.5):** Yuberley decidió el 10 dic cambiar la misión a «interpretación profesional garantizada por personas». Su porqué (aprobado el 12 dic): permite usar la IA como apoyo con una persona que responde por la calidad. Ya en el texto.
 3. **Verificación propia:** abrir el manual (Tema 1, apartados 1.2 y 1.10; Tema 2, 2.2) y el pódcast, y comprobar las citas de 1.1, 1.2 y 1.5. Hasta ahora solo las contrastó la IA.
-4. **Vanessa:** enlace final y confirmación de su decisión. Si hace un chat nuevo, presentarlo como revisión de la 2.2, no como su origen; y contar en «Cómo afinamos las preguntas» que también usó IA para la parte de la 2.2 frente a la IA.
+4. **Vanessa:** ✅ enlaces puestos (los dos chats del 10 dic; el 12 dic confirmó que son esos). Falta que confirme lo de Barney (1991) y contar en «Cómo afinamos las preguntas» que también usó IA para la parte de la 2.2 frente a la IA.
 5. **Mario y Derly:** si usaron IA, para qué, y su enlace.
 6. **Anexo:** capturas de la conversación con Claude sobre Dualia (sesiones del 6, 8 y 10 dic), sin mensajes personales ni de WhatsApp.
