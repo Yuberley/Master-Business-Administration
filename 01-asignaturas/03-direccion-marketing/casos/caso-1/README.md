@@ -5,7 +5,7 @@ puntos: 4,0
 entrega: 2026-12-13 17:59 (Colombia; 23:59 España)
 equipo: G004
 representante: Vanessa Tafur (G004; sube hoja de control y PowerPoint)
-estado: pendiente
+estado: entregado (13 dic 2026, 4:38 pm; archivo en entrega/G004_Actividad1.pdf; Vanessa como representante a las 3:15 pm)
 nota:
 ---
 

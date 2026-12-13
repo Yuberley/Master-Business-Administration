@@ -14,8 +14,8 @@ Campus: [Mi espacio](https://campusvirtual.unir.net/p/home) · [Aulas](https://c
 |---|---|---|---|---|
 | 29 nov 2026 | Prácticas | Solicitud de centro de prácticas y CV (enviada el 30 nov, fuera de plazo) | — | ✅ |
 | 30 nov 2026 | Las 5 asignaturas del 1Q | Representante de equipo (yo: Finanzas · Vanessa: Estratégica y Marketing · Mario: Innovación · Derly: Entorno) | — | ✅ |
-| **13 dic 2026** | Dirección Estratégica | Caso 1 | 4,0 | ⬜ |
-| **13 dic 2026** | Dirección de Marketing | Caso 1 | 4,0 | ⬜ |
+| **13 dic 2026** | Dirección Estratégica | Caso 1 | 4,0 | ✅ |
+| **13 dic 2026** | Dirección de Marketing | Caso 1 | 4,0 | ✅ |
 | **20 dic 2026** | Finanzas Corporativas | Caso 1 | 4,0 | ⬜ |
 | 17 ene 2027 | Dirección de la Innovación | Caso 1 | 4,0 | ⬜ |
 | 17 ene 2027 | Entorno Económico Global | Caso 1 | 5,0 | ⬜ |

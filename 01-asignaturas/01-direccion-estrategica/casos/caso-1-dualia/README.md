@@ -2,7 +2,7 @@
 
 - **Tipo:** caso práctico grupal (equipo G004)
 - **Fecha límite:** 13 dic 2026, 17:59 (hora Colombia; 23:59 España) · disponible desde 15 nov 2026
-- **Estado:** ⬜ en curso — trabajado en clase en directo el 2 dic 2026 (pizarra Zoom; ver [nota de la clase](../../clases/2026-12-02-clase03.md)). El profesor unirá las 5 pizarras y enviará las conclusiones: archivarlas aquí cuando lleguen.
+- **Estado:** ✅ entregado el 13 dic 2026, 4:38 pm (Yuberley: [G004_Actividad1.pdf](entrega/G004_Actividad1.pdf), con documento, diapositivas y hoja de control; Vanessa, como representante, a las 3:15 pm). Revisión final: [revision-final-casos-1.md](../../../../00-programa/revision-final-casos-1.md). Antes: en curso — trabajado en clase en directo el 2 dic 2026 (pizarra Zoom; ver [nota de la clase](../../clases/2026-12-02-clase03.md)). El profesor unirá las 5 pizarras y enviará las conclusiones: archivarlas aquí cuando lleguen.
 - **Fuente:** campus, actividad `mod/assign/view.php?id=274645` (consultado 2 dic 2026); material: [enunciado-original.docx](enunciado-original.docx) y podcast con el CEO (`podcast-caso-dualia.mp4`, no se sube a git)
 
 ## Enunciado (síntesis)
