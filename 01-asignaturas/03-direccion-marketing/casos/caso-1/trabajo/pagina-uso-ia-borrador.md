@@ -1,6 +1,6 @@
 # Página de uso de IA de Wombat — borrador v1 (10 dic 2026)
 
-> Para la sección «Declaración de uso de la inteligencia artificial» del documento compartido. **Aún no está pegada.** Norma: [uso de IA en las actividades](../../../../../00-programa/uso-ia-actividades.md) (máx. 1 página, Times New Roman 12, interlineado 1,5; 20 % de la nota).
+> Para la sección «Declaración de uso de la inteligencia artificial» del documento compartido. **Pegada en el documento compartido el 12 dic (22:20).** Solo queda pendiente lo que va entre corchetes allí. Norma: [uso de IA en las actividades](../../../../../00-programa/uso-ia-actividades.md) (máx. 1 página, Times New Roman 12, interlineado 1,5; 20 % de la nota).
 > Solo cuenta hechos comprobados en las sesiones de trabajo y en el historial del repositorio. Lo que va entre **[corchetes]** falta y no se puede inventar.
 
 <!-- inicio -->
