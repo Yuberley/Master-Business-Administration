@@ -74,18 +74,27 @@ Regla del profesor: separar **dato** («el EBIT cae»), **interpretación** («p
 - Las instrucciones hablan de inventarios al alza; en 2024 **bajan** de 22,4 a 17,8 M€ (aunque siguen por encima de 2019–2022).
 - La directora financiera es Elena Collado en las instrucciones y Marta Collado en el PDF.
 
-## Reparto en el equipo G004
-| Integrante | Parte asignada | Estado |
+## Reparto en el equipo G004 (propuesta del 14 dic, sin enviar)
+Cada persona tiene 3 tareas, para cumplir la hoja de control. No hace falta PowerPoint: las instrucciones de Finanzas no lo piden.
+
+| Integrante | Tareas | Criterios de la rúbrica |
 |---|---|---|
-| Mario | | |
-| Derly | | |
-| Yuberley (yo) | Representante: simulador, hoja de control | |
-| Vanessa | | |
+| Yuberley | Simulador y su resumen · 1. Situación financiera (ratios ya calculados) · resumen ejecutivo, página de IA, hoja de control y entrega | 1 (2 pts) |
+| Derly | 2. Ciclo de caja y NOF · análisis del capital circulante (inventarios, cobros y pagos frente al sector) · bibliografía en APA | 2 y 5 (3 pts) |
+| Vanessa | 3. ROE descompuesto · 4. Medidas de mejora · pasar a Word con el formato (Calibri 11, interlineado 1,5, índice) | 3 y 4 (3 pts) |
+| Mario | 5. Expansión internacional (filial o distribuidor, Anexo 3) · 6. Reflexión sobre las decisiones del simulador · conclusiones | 6 (1,5 pts) |
+
+## Calendario propuesto
+- **Reunión 1, mar 15 dic, 9 pm Colombia (8 pm México):** el simulador entre todos (unos 45 minutos). Guardar el resumen.
+- **Jue 17 dic, 9 pm:** reunión 2. Cada uno trae su parte en borrador.
+- **Sáb 19 dic, 10 am:** reunión 3. Revisión contra la rúbrica; Vanessa lo pasa a Word.
+- **Dom 20 dic antes del mediodía:** todos suben el mismo documento (vence a las 5:59 pm Colombia).
 
 ## Plan de trabajo
-- [ ] Asistir a la clase de diagnóstico (11 dic, 16:00)
-- [ ] Acordar fecha para hacer el simulador en equipo y guardar el resumen
-- [ ] Reparto, borrador, revisión contra la rúbrica y entrega
+- [x] Asistir a la clase de diagnóstico (11 dic, 16:00): me tocó el grupo 1, diagnóstico financiero
+- [ ] Enviar la propuesta de reparto y reuniones al G004
+- [ ] Simulador en equipo y resumen guardado
+- [ ] Borradores, revisión contra la rúbrica y entrega
 
 ## Conceptos
 [Ratios](../../../../05-conceptos/ratios-financieros.md) · [NOF](../../../../05-conceptos/necesidades-operativas-de-fondos.md) · [Fondo de maniobra](../../../../05-conceptos/fondo-de-maniobra.md) · [ROA, ROE y DuPont](../../../../05-conceptos/rentabilidad-roa-roe-dupont.md) · [EBITDA](../../../../05-conceptos/ebitda-cuenta-de-resultados.md)
