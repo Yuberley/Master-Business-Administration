@@ -34,7 +34,7 @@
 | Actividad | Pts | Entrega | Estado | Nota |
 |---|---|---|---|---|
 | Asistencia a 2 clases en directo | 1,0 (2 × 0,5) | durante el cuatrimestre | ✅ 2/2 (27 nov y 4 dic; el campus marca ambas en directo, comprobado 6 dic) | |
-| Caso 1 | 4,0 | 20 dic 2026 17:59 | ⬜ pendiente | |
+| [Caso 1 — Quesos Sierra Alba](casos/caso-1/README.md) | 4,0 | 20 dic 2026 17:59 | ⬜ pendiente | |
 | Caso 2 | 5,0 | 7 feb 2027 17:59 | ⬜ pendiente | |
 | Caso 3 | 5,0 | 28 feb 2027 17:59 | ⬜ pendiente | |
 
@@ -53,6 +53,7 @@ Los **viernes, 15:00 hora de Colombia** (algunos días hay seminario + clase).
 
 ## Recursos
 <!-- Lecturas, PDFs, enlaces útiles → archivos en recursos/ -->
+- **Tests de tema (Test Tema 1–10, en Actividades y test): de práctica, no dan nota.** No están en Calificaciones, que solo recoge los 3 casos y las 2 asistencias (comprobado el 2026-12-11).
 
 ## Notas para el examen
 - ⭐ **Examen = caso práctico parecido a las actividades**, por ejemplo **analizar una compañía respondiendo 3 preguntas**.
