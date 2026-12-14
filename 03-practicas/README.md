@@ -42,6 +42,16 @@
 
 **Respuesta enviada (11 dic 2026, 9:50):** CV MBA adjunto ([PDF](documentos/CV_Yuberley_Guerrero_MBA.pdf); dice "horario flexible" en lugar de "media jornada"), con la petición de usarlo en vez del de la solicitud. Pregunta cómo se asigna el centro y si puedo indicar áreas o sectores. El correo no menciona el cambio de horario ni la preferencia por empresa externa.
 
+## 🏥 Afiliación a la ARL (correo del 14 dic 2026)
+De: Área de Gestión de Prácticas, practicas.colombiaarl@unir.net. La ARL es el seguro de riesgos laborales; UNIR la paga y la tramita.
+- Para empezar las prácticas hay que estar **afiliado y activo en una EPS**.
+- La afiliación a la ARL es obligatoria aunque ya tengas seguridad social por el trabajo. Se hace según el Decreto 055 de 2015 y cubre solo el periodo de prácticas.
+- **No enviar nada todavía.** La persona encargada pedirá los documentos días antes del inicio; lo que llegue antes no se tiene en cuenta.
+- Documentos que pedirán:
+  - Cédula por ambas caras, legible.
+  - Certificado de afiliación a la EPS expedido hace **30 días o menos**: sacarlo cuando lo pidan, no antes.
+- No sirven ADRES, RUAF, Sisbén ni planillas de pago.
+
 **Referencia de carga:** 130 h repartidas entre el 19 abr y el 9 sep 2027 (unas 20 semanas) son unas 6,5 h por semana.
 
 ## Referencia del proceso
@@ -69,6 +79,7 @@
 - [ ] Respuesta de Carol: cómo se asigna el centro y si puedo indicar áreas
 - [ ] Dejar claro el horario flexible (la solicitud dice media jornada de mañana)
 - [ ] Comprobar que la EPS está activa
+- [ ] ARL: cuando la pidan (días antes de empezar), enviar la cédula por ambas caras y un certificado de EPS reciente (≤ 30 días)
 - [x] CV orientado a gestión listo (30 nov 2026): `CV_Yuberley_Guerrero_MBA.pdf` en *CV Knowledge source* (fuente editable: el `.html` de al lado). La solicitud se envió con el CV general (el formulario enviado es de solo lectura); el **2 dic 2026** se envió el CV MBA respondiendo al correo de confirmación de Ximena Bustos (Área de Prácticas, ximena.bustos@unir.net), pidiendo que se use ese.
 - Urgencias del Área de Prácticas: practicas.colombia@unir.net con "URGENTE" en el asunto.
 - [ ] Centro asignado: _______ · Tutor externo: _______ · Tutor UNIR: _______
