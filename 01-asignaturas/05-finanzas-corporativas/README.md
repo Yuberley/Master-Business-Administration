@@ -49,7 +49,7 @@ Los **viernes, 15:00 hora de Colombia** (algunos días hay seminario + clase).
 | 2026-11-20 (vie) 16:00 | C1: presentación + Tema 1 | grabación | [nota](clases/2026-11-20-clase01.md) · [transcripción](clases/transcripciones/2026-11-20-clase01.md) |
 | 2026-11-27 (vie) 15:00 | C3: Tema 2 (balance, fondo de maniobra, ratios, NOF) | ✅ **en directo** | [nota](clases/2026-11-27-clase03.md) · [transcripción](clases/transcripciones/2026-11-27-clase03.md) |
 | 2026-12-04 (vie) 15:00 | C4: Temas 3 y 4 (cuenta de resultados, EBITDA, ROA/ROE/DuPont, flujo de efectivo) | ✅ **en directo** | [nota](clases/2026-12-04-clase04.md) · [transcripción](clases/transcripciones/2026-12-04-clase04.md) |
-| 2026-12-11 (vie) 15:00 y 16:00 | Seminario + **presentación del Caso 1** | | |
+| 2026-12-11 (vie) 15:00 y 16:00 | Seminario II + **presentación del Caso 1** | ✅ **en directo** (las dos) | ⬜ falta ingestar |
 
 ## Recursos
 <!-- Lecturas, PDFs, enlaces útiles → archivos en recursos/ -->

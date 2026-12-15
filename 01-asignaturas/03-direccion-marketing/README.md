@@ -46,7 +46,7 @@ Los **martes, 13:00 hora de Colombia**. La del Tema 3 pasó al miércoles 9 dic 
 | 2026-11-17 (mar) | C1: presentación + Tema 1 | ✅ **en directo** | [nota](clases/2026-11-17-clase01.md) · [transcripción](clases/transcripciones/2026-11-17-clase01.md) |
 | 2026-11-24 (mar) | C2: Tema 2 + repaso + pautas del Caso 1 | ✅ **en directo** | [nota](clases/2026-11-24-clase02.md) · [transcripción](clases/transcripciones/2026-11-24-clase02.md) |
 | 2026-12-01 (mar) | C3: diagnóstico del Caso 1 + actividad 4P en salas | ✅ **en directo** (sala 4, Promoción) | [nota](clases/2026-12-01-clase03.md) · [transcripción](clases/transcripciones/2026-12-01-clase03.md) |
-| 2026-12-09 (mié) | C5: Tema 3 + aclaraciones del Caso 1 | ✅ en directo (participé; ya tenía 2/2) | [nota](clases/2026-12-09-clase04.md) · [transcripción](clases/transcripciones/2026-12-09-clase04.md) |
+| 2026-12-09 (mié) | C5: Tema 3 + aclaraciones del Caso 1 | participé, pero el campus marca "No has asistido" (no importa, ya tenía 2/2) | [nota](clases/2026-12-09-clase04.md) · [transcripción](clases/transcripciones/2026-12-09-clase04.md) |
 | semana del 14 al 18 dic | próxima clase: debate del Caso 1 (en martes; fecha por confirmar en el campus) | | |
 
 ## Recursos

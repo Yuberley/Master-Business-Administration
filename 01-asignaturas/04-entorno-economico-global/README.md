@@ -27,7 +27,7 @@
 
 | Actividad | Pts | Entrega | Estado | Nota |
 |---|---|---|---|---|
-| Asistencia a 2 clases en directo | 1,0 (2 × 0,5) | durante el cuatrimestre | 🟨 1/2 (26 nov, por confirmar en Calificaciones) | |
+| Asistencia a 2 clases en directo | 1,0 (2 × 0,5) | durante el cuatrimestre | ✅ 2/2 (26 nov y 10 dic; marca del campus comprobada el 15 dic) | |
 | Caso 1 | 5,0 | 17 ene 2027 17:59 | ⬜ pendiente | |
 | Caso 2 | 9,0 | 7 mar 2027 17:59 | ⬜ pendiente | |
 
@@ -40,7 +40,7 @@
 |---|---|---|---|
 | 2026-11-20 (vie) | C1: presentación + Tema 1 | grabación | [nota](clases/2026-11-20-clase01.md) · [transcripción](clases/transcripciones/2026-11-20-clase01.md) |
 | 2026-11-26 (jue) | C2: Tema 1 (cont.) | ✅ **en directo** | [nota](clases/2026-11-26-clase02.md) · [transcripción](clases/transcripciones/2026-11-26-clase02.md) |
-| 2026-12-10 (jue) | próxima clase, 09:00 (60 min): Tema 2 — **la que falta para 2/2** | | |
+| 2026-12-10 (jue) | C3: Tema 2 | ✅ **en directo** | ⬜ falta ingestar |
 
 ## Recursos
 - **Política de uso de IA de UNIR** (en la plataforma): se permite, pero **hay que declararlo**.
