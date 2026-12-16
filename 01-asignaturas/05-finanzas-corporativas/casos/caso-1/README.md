@@ -91,6 +91,25 @@ Cada persona tiene 3 tareas, para cumplir la hoja de control. No hace falta Powe
 | Vanessa | 3. ROE descompuesto · 4. Medidas de mejora · pasar a Word con el formato (Calibri 11, interlineado 1,5, índice) | 3 y 4 (3 pts) |
 | Mario | 5. Expansión internacional (filial o distribuidor, Anexo 3) · 6. Reflexión sobre las decisiones del simulador · conclusiones | 6 (1,5 pts) |
 
+
+## Reparto de Vanessa (16 dic) y revisión
+Archivo: [trabajo/indice-y-reparto-vanessa-2026-12-16.docx](trabajo/indice-y-reparto-vanessa-2026-12-16.docx), hecho con IA. El simulador se hace entre los cuatro.
+- Mario: 1.1 Situación financiera.
+- Yuberley: 1.2 Ciclo de caja y NOF.
+- Derly: 1.3 ROE y 1.4 Medidas de mejora.
+- Vanessa: 1.5 Expansión y 1.6 Reflexión, más la revisión de coherencia, índice y bibliografía.
+
+**Bien:** cubre los seis apartados, el simulador se decide en grupo, pide relacionar cada parte con las decisiones del simulador y prohíbe inventar cifras.
+
+**Ajustes propuestos:**
+1. Falta asignar el **resumen ejecutivo** (obligatorio en la estructura) y la **página de IA**.
+2. El **capital circulante** puntúa aparte (criterio 5, 1,5 pts): en la 1.2 hay que comparar existencias, clientes y proveedores con el sector (Anexo 2) y proponer mejoras pensando en EE. UU.
+3. Faltan **plazos internos** y **páginas por apartado** (máximo 10 en total).
+4. Faltan los datos de formato: Calibri 11, interlineado 1,5, APA, número de equipo en la portada y nombre del archivo `G004_Actividad1`.
+5. El caso **sí da** los días (58 de inventario, 61 de cobro y 47 de pago) y las NOF (26,5 M€): no hace falta el «si faltan datos».
+6. Cuidado con el «aumento de inventarios»: en 2024 las existencias **bajan** (de 22,4 a 17,8 M€).
+7. Riesgo: la 1.1 vale 2 puntos y es de Mario, que no puede reunirse de jueves a sábado. Yuberley ya tiene esos ratios calculados. Opción: cambiar la 1.1 por la 1.2.
+
 ## Calendario propuesto
 - **Reunión 1, mar 15 dic, 9 pm Colombia (8 pm México):** el simulador entre todos (unos 45 minutos). Guardar el resumen.
 - **Jue 17 dic, 9 pm:** reunión 2. Cada uno trae su parte en borrador.
