@@ -81,7 +81,7 @@ Regla del profesor: separar **dato** («el EBIT cae»), **interpretación** («p
 - Las instrucciones hablan de inventarios al alza; en 2024 **bajan** de 22,4 a 17,8 M€ (aunque siguen por encima de 2019–2022).
 - La directora financiera es Elena Collado en las instrucciones y Marta Collado en el PDF.
 
-## Reparto en el equipo G004 (propuesta del 14 dic, sin enviar)
+## Reparto en el equipo G004 (propuesta del 14 dic, no enviada: Vanessa mandó otra el 16 dic, ver equipo-g004.md)
 Cada persona tiene 3 tareas, para cumplir la hoja de control. No hace falta PowerPoint: las instrucciones de Finanzas no lo piden.
 
 | Integrante | Tareas | Criterios de la rúbrica |
@@ -99,7 +99,8 @@ Cada persona tiene 3 tareas, para cumplir la hoja de control. No hace falta Powe
 
 ## Plan de trabajo
 - [x] Asistir a la clase de diagnóstico (11 dic, 16:00): me tocó el grupo 1, diagnóstico financiero
-- [ ] Enviar la propuesta de reparto y reuniones al G004
+- [ ] Revisar el índice y reparto de Vanessa (16 dic)
+- [ ] Reunión 1 y simulador: mié 16 dic, 4 pm (Derly se une después de las 6 pm)
 - [ ] Simulador en equipo y resumen guardado
 - [ ] Borradores, revisión contra la rúbrica y entrega
 
