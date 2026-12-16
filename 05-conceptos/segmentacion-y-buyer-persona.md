@@ -33,3 +33,4 @@ En B2B los tres primeros describen a la **organización** y los dos últimos a *
 
 ## Fuentes
 - Clase 4 de Marketing (9 dic 2026) [00:25–00:52] → [nota](../01-asignaturas/03-direccion-marketing/clases/2026-12-09-clase04.md)
+- Clase 5 de Marketing (15 dic 2026) [00:17–00:21]: en B2B, lo psicográfico y lo conductual se miden en el **decisor** (el gerente que firma), y la solvencia de la empresa importa porque la publicidad tarda meses en rendir → [nota](../01-asignaturas/03-direccion-marketing/clases/2026-12-15-clase05.md)

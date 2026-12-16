@@ -32,7 +32,7 @@
 | Actividad | Pts | Entrega | Estado | Nota |
 |---|---|---|---|---|
 | Asistencia a 2 clases en directo | 1,0 (2 × 0,5) | durante el cuatrimestre | ✅ 2/2 (el campus marca en directo 17 nov, 24 nov y 1 dic; comprobado 2 dic) | |
-| [Caso 1](casos/caso-1/README.md) — The Wombat Company | 4,0 | 13 dic 2026 17:59 | ⬜ pendiente | |
+| [Caso 1](casos/caso-1/README.md) — The Wombat Company | 4,0 | 13 dic 2026 17:59 | ✅ entregado (13 dic) | pendiente |
 | Caso 2 | 5,0 | 31 ene 2027 17:59 | ⬜ pendiente | |
 | Caso 3 | 5,0 | 21 feb 2027 17:59 | ⬜ pendiente | |
 
@@ -47,7 +47,8 @@ Los **martes, 13:00 hora de Colombia**. La del Tema 3 pasó al miércoles 9 dic 
 | 2026-11-24 (mar) | C2: Tema 2 + repaso + pautas del Caso 1 | ✅ **en directo** | [nota](clases/2026-11-24-clase02.md) · [transcripción](clases/transcripciones/2026-11-24-clase02.md) |
 | 2026-12-01 (mar) | C3: diagnóstico del Caso 1 + actividad 4P en salas | ✅ **en directo** (sala 4, Promoción) | [nota](clases/2026-12-01-clase03.md) · [transcripción](clases/transcripciones/2026-12-01-clase03.md) |
 | 2026-12-09 (mié) | C5: Tema 3 + aclaraciones del Caso 1 | participé, pero el campus marca "No has asistido" (no importa, ya tenía 2/2) | [nota](clases/2026-12-09-clase04.md) · [transcripción](clases/transcripciones/2026-12-09-clase04.md) |
-| semana del 14 al 18 dic | próxima clase: debate del Caso 1 (en martes; fecha por confirmar en el campus) | | |
+| 2026-12-15 (mar) | C6: debate del comité de dirección, cierre del Caso 1 | ✅ **en directo** | [nota](clases/2026-12-15-clase05.md) · [transcripción](clases/transcripciones/2026-12-15-clase05.md) |
+| 2027-01-12 (mar) | próxima clase, tras las vacaciones (fecha por confirmar en el campus) | | |
 
 ## Recursos
 - Caso 1 (The Wombat Company): **solo vídeo** (entrevista al CEO) + Word de instrucciones; no hay documento de 21 págs. (lo aclaró el profesor en el foro el 24 nov). Ver [ficha del caso](casos/caso-1/README.md).
@@ -59,4 +60,5 @@ Los **martes, 13:00 hora de Colombia**. La del Tema 3 pasó al miércoles 9 dic 
 - Marketing = fenómeno **humano, social y económico** (conquistar y convencer); **3 pilares**: persona, tecnología, planeta.
 - Sistemas de información en marketing: componentes y niveles (operativo, táctico, estratégico); marketing **relacional vs. transaccional**.
 - Tema 3: investigación **cuantitativa (qué) vs. cualitativa (porqué)**; criterios de **Kotler** en personas y en empresas; ***buyer persona***; fases del *customer journey*; la propuesta de valor dice lo que **gana el cliente**. **No se evalúan** las técnicas avanzadas (neuromarketing, minería de datos…).
+- Marketing = disciplina **interpretativa**: no hay respuesta única; se puntúa justificar y comparar opciones. **Diagnóstico** (PESTEL, Porter, DAFO) ≠ **estrategia** (acciones). En B2B, lo psicográfico y lo conductual se miden en el **decisor** (clase del 15 dic).
 - ⚠️ **Big data NO entra** en el examen ni en los trabajos (lo dijo el profesor).
