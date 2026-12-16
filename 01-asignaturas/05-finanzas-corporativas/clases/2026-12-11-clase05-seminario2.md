@@ -41,6 +41,9 @@ Cierra el bloque 1 (temas 1 a 4) y adelanta los temas 5, 6 y 7. Idea de partida:
 - **Si el VAN y la TIR no coinciden, manda el VAN** [00:41:17–00:48:00]. En la encuesta, el proyecto A tenía VAN 2.000 y TIR 18 %, y el B, VAN 5.000 y TIR 15 %. La mayoría votó A; **lo correcto es B**, porque el VAN es dinero y la TIR es solo un porcentaje.
 - Ver [VAN, TIR y payback](../../../05-conceptos/van-tir-payback.md).
 
+## Diapositivas
+- [WACC: fórmula y regla de oro](capturas/2026-12-11-clase05-seminario2/wacc.jpg) · [VAN, ejemplo numérico](capturas/2026-12-11-clase05-seminario2/van-ejemplo.jpg) · [TIR: reglas de decisión](capturas/2026-12-11-clase05-seminario2/tir-reglas.jpg)
+
 ## Lo que el profesor enfatizó (posible examen)
 - ⭐ **VAN frente a TIR: elegir por el VAN**, el ejemplo de la encuesta.
 - ⭐ Qué entra en el flujo de caja: **no** los costes hundidos; **sí** el coste de oportunidad y la canibalización.
