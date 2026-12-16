@@ -17,7 +17,7 @@
 | Tema | Título | Semana | Estado | Apuntes |
 |---|---|---|---|---|
 | 1 | Fundamentos de la economía global y su contexto geopolítico | 1–2 | 🟨 clases vistas | [clase 1](clases/2026-11-20-clase01.md) · [clase 2](clases/2026-11-26-clase02.md) |
-| 2 | Análisis del entorno económico global y evaluación de riesgos | 4 | ⬜ pendiente | |
+| 2 | Análisis del entorno económico global y evaluación de riesgos | 4 | 🟨 clase vista | [clase 3](clases/2026-12-10-clase03.md) |
 | 3 | Impacto de las nuevas tecnologías y tendencias en la economía global | 8 | ⬜ pendiente | |
 | 4 | Estrategia empresarial y competitividad en el contexto internacional | 10 | ⬜ pendiente | |
 
@@ -40,7 +40,8 @@
 |---|---|---|---|
 | 2026-11-20 (vie) | C1: presentación + Tema 1 | grabación | [nota](clases/2026-11-20-clase01.md) · [transcripción](clases/transcripciones/2026-11-20-clase01.md) |
 | 2026-11-26 (jue) | C2: Tema 1 (cont.) | ✅ **en directo** | [nota](clases/2026-11-26-clase02.md) · [transcripción](clases/transcripciones/2026-11-26-clase02.md) |
-| 2026-12-10 (jue) | C3: Tema 2 | ✅ **en directo** | ⬜ falta ingestar |
+| 2026-12-10 (jue) | C3: Tema 2 (creación y desviación de comercio, riesgo país, entorno político y legal) | ✅ **en directo** | [nota](clases/2026-12-10-clase03.md) · [transcripción](clases/transcripciones/2026-12-10-clase03.md) |
+| 2026-12-17 (jue) | C4, 09:00 (90 min): revisión del Caso 1 — **llegar con el caso leído** | | |
 
 ## Recursos
 - **Política de uso de IA de UNIR** (en la plataforma): se permite, pero **hay que declararlo**.

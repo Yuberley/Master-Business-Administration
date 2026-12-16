@@ -55,13 +55,16 @@ Los conceptos marcados *(previsto)* aparecen en el temario y aún no tienen nota
 - [EBITDA y cuenta de resultados](ebitda-cuenta-de-resultados.md) — Finanzas T3 ⭐ Caso 1
 - [ROA, ROE y análisis DuPont](rentabilidad-roa-roe-dupont.md) — Finanzas T3 ⭐ Caso 1
 - [Estado de flujos de efectivo](estado-flujos-de-efectivo.md) — Finanzas T4
-- VAN y TIR *(previsto)* — Finanzas T5
+- [VAN, TIR y payback](van-tir-payback.md) — Finanzas T5
+- [WACC (coste medio ponderado del capital)](wacc-coste-de-capital.md) — Finanzas T5 · Caso 1 (coste de capital 8,5 %)
 - Valor terminal *(previsto)* — Finanzas T5
 - Valoración de empresas (DCF, múltiplos) *(previsto)* — Finanzas T9
 - Cobertura de riesgo cambiario *(previsto)* — Finanzas T8, Entorno T4
 
 ## Economía global
 - Bloques económicos y acuerdos comerciales *(previsto)* — Entorno T1
+- [Creación y desviación de comercio](creacion-desviacion-comercio.md) — Entorno T1–T2
+- [Riesgo país y grado de inversión](riesgo-pais.md) — Entorno T2
 - Análisis de escenarios *(previsto)* — Entorno T2, Estratégica T2
 - [Megatendencias](megatendencias.md) — Estratégica T2 ⭐ Caso 1, Entorno T3
 

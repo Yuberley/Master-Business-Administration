@@ -45,6 +45,13 @@ Taller con pizarra de Zoom. Según las diapositivas, cada grupo trabaja **una** 
 
 Regla del profesor: separar **dato** («el EBIT cae»), **interpretación** («presiona la rentabilidad») y **recomendación** («revisar márgenes y costes»).
 
+**Conclusión común de la clase** ([nota completa](../../clases/2026-12-11-clase06.md)):
+- Sin pérdidas, financiada sobre todo con los accionistas, sin problemas de liquidez ni de deuda. El problema es el **margen**, que baja cada año.
+- Circulante: la palanca más clara son los **cobros**. El inventario es difícil de reducir porque el queso madura. Pedir más plazo a los proveedores puede dañar la relación.
+- ROE: lo bajan la **rotación** (más existencias y más activo) y el **apalancamiento** (crece con fondos propios). Relacionar las NOF con la rotación.
+- Expansión: **piloto con un distribuidor**, con presupuesto, metas y condiciones de salida. Aplazar la filial y exigir más del 8,5 % de coste de capital.
+- ⭐ El profesor recordó **subir la hoja de control**. A quien no trabaje se le puntúa con un porcentaje de la nota de los demás.
+
 ## Datos clave (miles de €; ratios de cálculo propio con el Anexo 1)
 | | 2022 | 2023 | 2024 |
 |---|---|---|---|

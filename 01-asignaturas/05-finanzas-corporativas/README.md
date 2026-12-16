@@ -20,7 +20,7 @@
 | 2 | Análisis del balance. Indicadores clave de equilibrio | 2 | 🟨 clase vista | [clase 3](clases/2026-11-27-clase03.md) |
 | 3 | Análisis de la cuenta de pérdidas y ganancias | 3 | 🟨 clase vista | [clase 4](clases/2026-12-04-clase04.md) |
 | 4 | Otros estados financieros | 3 | 🟨 clase vista | [clase 4](clases/2026-12-04-clase04.md) |
-| 5 | Estrategia y análisis de las inversiones productivas | 5 | ⬜ pendiente | |
+| 5 | Estrategia y análisis de las inversiones productivas | 5 | 🟨 introducido en el Seminario II | [seminario II](clases/2026-12-11-clase05-seminario2.md) |
 | 6 | Estrategia de financiación empresarial | 7 | ⬜ pendiente | |
 | 7 | Expansión internacional e impacto en finanzas corporativas | 9 | ⬜ pendiente | |
 | 8 | Gestión del riesgo financiero global | 12 | ⬜ pendiente | |
@@ -49,7 +49,8 @@ Los **viernes, 15:00 hora de Colombia** (algunos días hay seminario + clase).
 | 2026-11-20 (vie) 16:00 | C1: presentación + Tema 1 | grabación | [nota](clases/2026-11-20-clase01.md) · [transcripción](clases/transcripciones/2026-11-20-clase01.md) |
 | 2026-11-27 (vie) 15:00 | C3: Tema 2 (balance, fondo de maniobra, ratios, NOF) | ✅ **en directo** | [nota](clases/2026-11-27-clase03.md) · [transcripción](clases/transcripciones/2026-11-27-clase03.md) |
 | 2026-12-04 (vie) 15:00 | C4: Temas 3 y 4 (cuenta de resultados, EBITDA, ROA/ROE/DuPont, flujo de efectivo) | ✅ **en directo** | [nota](clases/2026-12-04-clase04.md) · [transcripción](clases/transcripciones/2026-12-04-clase04.md) |
-| 2026-12-11 (vie) 15:00 y 16:00 | Seminario II + **presentación del Caso 1** | ✅ **en directo** (las dos) | ⬜ falta ingestar |
+| 2026-12-11 (vie) 15:00 | C5: **Seminario II** (temas 5–7: WACC, flujos de caja, payback, VAN y TIR) | ✅ **en directo** | [nota](clases/2026-12-11-clase05-seminario2.md) · [transcripción](clases/transcripciones/2026-12-11-clase05-seminario2.md) |
+| 2026-12-11 (vie) 16:00 | C6: **diagnóstico del Caso 1** por grupos | ✅ **en directo** | [nota](clases/2026-12-11-clase06.md) · [transcripción](clases/transcripciones/2026-12-11-clase06.md) |
 
 ## Recursos
 <!-- Lecturas, PDFs, enlaces útiles → archivos en recursos/ -->
