@@ -110,6 +110,20 @@ Archivo: [trabajo/indice-y-reparto-vanessa-2026-12-16.docx](trabajo/indice-y-rep
 6. Cuidado con el «aumento de inventarios»: en 2024 las existencias **bajan** (de 22,4 a 17,8 M€).
 7. Riesgo: la 1.1 vale 2 puntos y es de Mario, que no puede reunirse de jueves a sábado. Yuberley ya tiene esos ratios calculados. Opción: cambiar la 1.1 por la 1.2.
 
+### Versión 2 de Vanessa (16 dic, 11:15) con el cambio de Mario
+Archivo: [trabajo/indice-y-reparto-vanessa-2026-12-16-v2.docx](trabajo/indice-y-reparto-vanessa-2026-12-16-v2.docx). Vanessa aceptó el cambio por privado (11:10, «hágale pues»).
+- **Yuberley:** 1.1 Situación financiera y 1.2 Ciclo de caja y NOF; en la revisión final verifica que las decisiones del simulador estén bien registradas.
+- **Mario:** 1.5 Expansión internacional; en la revisión final revisa cálculos con Derly.
+- **Derly:** 1.3 ROE y 1.4 Medidas.
+- **Vanessa:** 1.6 Reflexión y resumen ejecutivo; coherencia, índice y bibliografía.
+
+**Revisión:** ya recoge el cambio y el resumen ejecutivo. Quedan:
+1. En la parte de Mario dice «Textos de los apartados 5 y 6… y reflexión»: sobra, la 6 es de Vanessa.
+2. Sigue sin dueño la **página de IA**.
+3. Siguen sin **fechas internas** ni páginas por apartado, y la portada tiene en blanco equipo y lote (G004).
+4. Lo del «si el caso aporta los datos» y el «aumento de inventarios» está en la parte de Yuberley: se resuelve al redactarla (el caso da 58/61/47 días y las existencias bajan) y ahí va la comparación del capital circulante con el sector.
+5. La 1.5 dice «tomando como base los apartados anteriores»: Mario puede adelantarla con los datos del caso sin esperar a nadie.
+
 ## Calendario propuesto
 - **Reunión 1, mar 15 dic, 9 pm Colombia (8 pm México):** el simulador entre todos (unos 45 minutos). Guardar el resumen.
 - **Jue 17 dic, 9 pm:** reunión 2. Cada uno trae su parte en borrador.
@@ -118,7 +132,7 @@ Archivo: [trabajo/indice-y-reparto-vanessa-2026-12-16.docx](trabajo/indice-y-rep
 
 ## Plan de trabajo
 - [x] Asistir a la clase de diagnóstico (11 dic, 16:00): me tocó el grupo 1, diagnóstico financiero
-- [ ] Revisar el índice y reparto de Vanessa (16 dic)
+- [x] Revisar el índice y reparto de Vanessa (16 dic): v1 revisada, cambio de Mario aceptado, v2 revisada
 - [ ] Reunión 1 y simulador: mié 16 dic, 4 pm (Derly se une después de las 6 pm)
 - [ ] Simulador en equipo y resumen guardado
 - [ ] Borradores, revisión contra la rúbrica y entrega
