@@ -105,6 +105,9 @@ Otros datos: hasta 2020, modelo casi solo **B2G** (vender a gobiernos), 1–5 un
 - OECD y Eurostat (2018). *Oslo Manual 2018* (4.ª ed.). OECD Publishing.
 - Faltan fuentes sectoriales con cifras del New Space (p. ej. informes de la ESA, la OCDE sobre economía espacial o Euroconsult).
 
+## Material relacionado
+- [Caso Nespresso resuelto (vídeos del temario, transcritos)](../../recursos/videos/caso-nespresso-transcripcion.md): modelo de cómo resolver con los 4 tipos de Oslo. ⭐ Nestlé creó una marca separada para entrar en el lujo, un precedente de la opción C.
+
 ## Reparto en el equipo G004
 | Integrante | Parte asignada | Estado |
 |---|---|---|
