@@ -22,3 +22,4 @@ Primer elemento en la formulación de la estrategia. Se compone de **visión, mi
 ## Fuentes
 - Manual de Dirección Estratégica, T1.10 (campus, consultado 2026-12-08) → [apunte](../01-asignaturas/01-direccion-estrategica/temas/tema-01-naturaleza-direccion-estrategica.md)
 - Clase 1 de Estratégica (19 nov 2026) [55:00–1:02]
+- Clase 5 de Estratégica (16 dic 2026) [00:03–00:15]: resolución de Dualia. **Misión = qué hacemos hoy, para quién y por qué; visión = a dónde queremos llegar**; una frase puede tener parte de ambas. **Propósito ≠ servicio** (el servicio es el medio actual). Los valores se infieren de las decisiones. El propósito se baja a cada función como **criterio de trabajo → riesgo → KPI** → [nota](../01-asignaturas/01-direccion-estrategica/clases/2026-12-16-clase05.md)

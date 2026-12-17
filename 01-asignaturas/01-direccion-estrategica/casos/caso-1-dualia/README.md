@@ -60,6 +60,10 @@ Transcripción automática (Whisper, con errores): [podcast-transcripcion.md](po
 - **Errores y lecciones** [11:08–11:57]: invirtieron **400.000 €** en un call center físico cuando una centralita de 5.000 € bastaba; "no cerramos de milagro". Rechazaron inversores (crecer más lento, sin arrepentirse).
 - **Valor social** [11:59–12:35]: satisfacción de "haber ayudado a infinidad de personas" y aportar a la sociedad; balance positivo. Socio cofundador: Juan Carlos.
 
+## Resolución en clase (16 dic 2026)
+
+El profesor lo resolvió como comité de dirección → [nota de la clase](../../clases/2026-12-16-clase05.md). Claves: misión (qué hacemos hoy) vs. visión (a dónde vamos); valores inferidos de decisiones (fiabilidad, accesibilidad, compromiso social); criterio → riesgo → KPI por función; quién contrata, usa y se beneficia; cobrar por minutos sin empeorar a los intérpretes; IA solo en conexión y asignación, con pilotos; prioridad estratégica = "depende".
+
 ## Pizarra de clase (2 dic 2026)
 
 Pizarra Zoom «Análisis del marco estratégico en Dualia» (solo lectura para alumnos), con tres filas:

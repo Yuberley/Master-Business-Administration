@@ -33,7 +33,7 @@
 | Actividad | Pts | Entrega | Estado | Nota |
 |---|---|---|---|---|
 | Asistencia a 2 clases en directo | 1,0 (2 × 0,5) | durante el cuatrimestre | ✅ 2/2 (19 y 25 nov; el campus marca ambas en directo, comprobado 2 dic) | |
-| Caso 1 | 4,0 | 13 dic 2026 17:59 | ⬜ pendiente | |
+| [Caso 1 — Dualia](casos/caso-1-dualia/README.md) | 4,0 | 13 dic 2026 17:59 | ✅ entregado 13 dic, pendiente de nota | |
 | Caso 2 | 5,0 | 31 ene 2027 17:59 | ⬜ pendiente | |
 | Caso 3 | 5,0 | 28 feb 2027 17:59 | ⬜ pendiente | |
 
@@ -47,8 +47,8 @@ Normalmente los **miércoles, 15:00 hora de Colombia**.
 | 2026-11-19 (jue) | C1: presentación + Tema 1 | ✅ **en directo** | [nota](clases/2026-11-19-clase01.md) · [transcripción](clases/transcripciones/2026-11-19-clase01.md) |
 | 2026-11-25 (mié) | C2–C3: Tema 2 + repaso Bloque I | ✅ **en directo** | [nota](clases/2026-11-25-clase02.md) · [transcripción](clases/transcripciones/2026-11-25-clase02.md) |
 | 2026-12-02 (mié) | C4: presentación del Caso 1 (Dualia) + pizarras en salas | ⬜ no cuenta (entré tarde; el campus marca "No has asistido") | [nota](clases/2026-12-02-clase03.md) · [transcripción](clases/transcripciones/2026-12-02-clase03.md) |
-| 2026-12-09 (mié) | C5: Tema 3 + duda sobre las citas del Caso 1 | sin confirmar (no importa, ya tengo 2/2) | [nota](clases/2026-12-09-clase04.md) · [transcripción](clases/transcripciones/2026-12-09-clase04.md) |
-| semana del 14 al 18 dic | próxima clase: debate del Caso 1 (fecha por confirmar en el campus) | | |
+| 2026-12-09 (mié) | C5: Tema 3 + duda sobre las citas del Caso 1 | ⬜ el campus marca "No has asistido" (no importa, ya tengo 2/2) | [nota](clases/2026-12-09-clase04.md) · [transcripción](clases/transcripciones/2026-12-09-clase04.md) |
+| 2026-12-16 (mié) | C6: resolución del Caso 1 (Dualia) como comité de dirección | ✅ **en directo** (el campus lo marca) | [nota](clases/2026-12-16-clase05.md) · [transcripción](clases/transcripciones/2026-12-16-clase05.md) |
 
 ## Recursos
 <!-- Lecturas, PDFs, enlaces útiles → archivos en recursos/ -->

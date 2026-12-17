@@ -45,7 +45,8 @@ Además, la estructura pide un **análisis interno**: recursos clave, capacidade
 - Estructura: portada (lote, n.º de equipo e integrantes) · índice · introducción · grado de novedad + análisis interno · Oslo + comparación de alternativas · recomendación · conclusiones · bibliografía APA.
 - **Diapositivas**: máx. **6**.
 - Cada integrante sube el mismo documento; el representante añade la **hoja de control**. Nombre: `G004_Actividad1.docx`.
-- Incluir el apartado de [uso de IA](../../../../00-programa/uso-ia-actividades.md).
+- ⚠️ **Este caso NO se hace con IA y no lleva hoja de uso de IA** (lo dijo el profesor en la clase del 16 dic [00:18:41]; la IA es para las actividades 2 y 3). Se pueden usar y citar otras fuentes.
+- ⚠️ **Cada integrante sube el informe y la presentación**; si no, no se puede evaluar. El representante sube además la hoja de control.
 
 ## Datos clave del caso
 | Concepto | Misiones institucionales (Old Space) | Constelaciones (New Space) |
@@ -106,6 +107,7 @@ Otros datos: hasta 2020, modelo casi solo **B2G** (vender a gobiernos), 1–5 un
 - Faltan fuentes sectoriales con cifras del New Space (p. ej. informes de la ESA, la OCDE sobre economía espacial o Euroconsult).
 
 ## Material relacionado
+- [Clase de diagnóstico del 16 dic](../../clases/2026-12-16-clase05.md): ideas de la pizarra por tipo de Oslo (pruebas por lotes, reprocesar unidades defectuosas, componentes adaptables, mercados emergentes, innovación abierta, trabajo por estaciones) y método **definir → analizar con evidencias → concluir** en cada apartado.
 - [Caso Nespresso resuelto (vídeos del temario, transcritos)](../../recursos/videos/caso-nespresso-transcripcion.md): modelo de cómo resolver con los 4 tipos de Oslo. ⭐ Nestlé creó una marca separada para entrar en el lujo, un precedente de la opción C.
 
 ## Reparto en el equipo G004
@@ -118,7 +120,8 @@ Otros datos: hasta 2020, modelo casi solo **B2G** (vender a gobiernos), 1–5 un
 
 ## Plan de trabajo
 - [x] Descargar el caso, las instrucciones y la rúbrica (16 dic)
-- [ ] Clase de diagnóstico (16 dic): anotar las pistas del profesor
+- [x] Clase de diagnóstico (16 dic): anotar las pistas del profesor → [nota](../../clases/2026-12-16-clase05.md)
+- [ ] Descargar de *Documentación* la pizarra de la clase y el minicaso **Vibram** (modelo de definir → argumentar con evidencias → concluir)
 - [ ] Acordar el reparto con el G004
 - [ ] Buscar el «perfil de identidad» en el manual
 - [ ] Borrador del resumen ejecutivo y las 6 diapositivas

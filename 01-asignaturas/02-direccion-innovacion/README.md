@@ -46,7 +46,7 @@ Los **miércoles, 09:00 hora de Colombia**.
 | 2026-11-25 (mié) | C2–C3: Tema 2 + repaso Bloque 1 | ✅ **en directo** (participé) | [nota](clases/2026-11-25-clase02.md) · [transcripción](clases/transcripciones/2026-11-25-clase02.md) |
 | 2026-12-02 (mié) | C4: Tema 3 (matriz de tendencias, design thinking, Gartner) | ✅ **en directo** | [nota](clases/2026-12-02-clase03.md) · [transcripción](clases/transcripciones/2026-12-02-clase03.md) |
 | 2026-12-09 (mié) | C5: Tema 4, parte I (cuadro de mando integral, matriz DICIE, innovación abierta y cerrada) | ✅ **en directo** (participé) | [nota](clases/2026-12-09-clase04.md) · [transcripción](clases/transcripciones/2026-12-09-clase04.md) |
-| 2026-12-16 (mié) | C6: **diagnóstico del Caso 1 (Airbus Crisa)** | | [ficha del caso](casos/caso-1/README.md) |
+| 2026-12-16 (mié) | C6: **diagnóstico del Caso 1 (Airbus Crisa)**: pizarra de Oslo por grupos + método definir → analizar → concluir | ✅ **en directo** | [nota](clases/2026-12-16-clase05.md) · [transcripción](clases/transcripciones/2026-12-16-clase05.md) · [ficha del caso](casos/caso-1/README.md) |
 
 ## Recursos
 - Presentaciones de cada clase → pestaña *Documentación* del aula.

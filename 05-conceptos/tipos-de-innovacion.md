@@ -34,4 +34,5 @@ Innovar es **implementar** algo nuevo o mejorado que **resuelve un problema y ge
 
 ## Fuentes
 - Dirección de la Innovación, clase 1 (2026-11-18) [00:48–01:16] → [nota](../01-asignaturas/02-direccion-innovacion/clases/2026-11-18-clase01.md)
+- Dirección de la Innovación, clase 5 (2026-12-16), diagnóstico del Caso 1 (Airbus Crisa): pizarra con los 4 tipos de Oslo. Una innovación puede ser **híbrida** (reprocesar unidades defectuosas = proceso que se vuelve producto). Lo que puntúa es **justificar la clasificación**: definir → analizar con evidencias → concluir → [nota](../01-asignaturas/02-direccion-innovacion/clases/2026-12-16-clase05.md)
 - OCDE/Eurostat, *Manual de Oslo*

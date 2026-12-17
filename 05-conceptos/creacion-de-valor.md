@@ -19,6 +19,8 @@ El valor posible depende del sector, la competencia y la eficiencia. Se crea a l
 ## Ejemplo
 Dualia: el pago por minuto aumenta el valor capturado por el cliente (no paga un intérprete a jornada); la IA amenaza con bajar la disposición a pagar porque se percibe como más barata.
 
+En la clase de resolución (16 dic) el profesor distinguió, en un hospital, **quién contrata** (el hospital o la administración: cobertura y pago por uso), **quién usa** (el personal sanitario: comunicación fiable) y **quién se beneficia** (pacientes y familias: comprender y ser comprendidos). Crear valor exige considerar también a quien no paga directamente.
+
 ## Relacionado con
 - [Marco estratégico](marco-estrategico.md) · cadena de valor (T2.9) · [valor compartido](valor-compartido.md) (T1.11, T3)
 
