@@ -134,7 +134,8 @@ Archivo: [trabajo/indice-y-reparto-vanessa-2026-12-16-v2.docx](trabajo/indice-y-
 - [x] Asistir a la clase de diagnóstico (11 dic, 16:00): me tocó el grupo 1, diagnóstico financiero
 - [x] Revisar el índice y reparto de Vanessa (16 dic): v1 revisada, cambio de Mario aceptado, v2 revisada
 - [ ] Reunión 1 y simulador: mié 16 dic, 4 pm (Derly se une después de las 6 pm)
-- [ ] Simulador en equipo y resumen guardado
+- [x] Simulador en equipo y resumen guardado (17 dic): [captura](trabajo/simulador-resumen-decisiones-2026-12-17.png). Liquidez 80, crecimiento 95, riesgo 10; margen EBIT 8,7 %, ROI 16,7 %
+  - Decisiones: 1 optimizar circulante selectiva y segmentada · 2 mantener deuda con prudencia · 3 reducir costes con eficiencia · 4 reducir el ciclo actuando sobre cobros e inventarios · 5 actuar sobre márgenes · 6 optimizar procesos sin grandes inversiones · 7 reducir inversiones para autofinanciar · 8 subidas moderadas · 9 pilotos controlados · 10 entrada gradual
 - [ ] Borradores, revisión contra la rúbrica y entrega
 
 ## Conceptos
