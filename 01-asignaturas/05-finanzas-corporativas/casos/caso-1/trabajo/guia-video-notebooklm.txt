@@ -1,0 +1,57 @@
+GUIA PARA EXPLICAR EL CASO QUESOS SIERRA ALBA (apartados 1.1 y 1.2)
+Para un estudiante de MBA que parte de cero en finanzas. Cifras en miles de euros, tomadas del Anexo 1 del caso (página 9: balance y cuenta de pérdidas y ganancias). La comparación con el sector sale del Anexo 2 (página 10).
+
+1. EL PROBLEMA EN UNA FRASE
+Quesos Sierra Alba es una quesera familiar española. Vende cada vez más (138.130 en 2024, un 10,2 % más que en 2023), pero gana cada vez menos: su resultado de explotación (EBIT) bajó de 21.780 a 12.078, un 44,5 % menos. El Comité debe decidir si entra ya a Estados Unidos o si primero ordena sus finanzas.
+EBIT = lo que gana el negocio con su actividad normal, antes de intereses e impuestos. Fila "Resultado de explotación (EBIT)" de la cuenta de pérdidas y ganancias.
+
+2. COMO LEER EL ANEXO 1
+- Balance de situación: una foto al 31 de diciembre de lo que la empresa tiene (activo) y de cómo lo financia (patrimonio neto, que es dinero de los dueños, y pasivo, que es deuda).
+- Activo corriente: lo que se vuelve dinero en menos de un año (existencias, deudores comerciales, efectivo).
+- Pasivo corriente: lo que hay que pagar en menos de un año (bancos a corto plazo, proveedores).
+- Cuenta de pérdidas y ganancias: la película del año. Arriba las ventas ("Importe neto de la cifra de negocios"), luego los gastos, y abajo el resultado.
+- Los números entre paréntesis son negativos (gastos).
+
+3. LO QUE ESTA BIEN (2024)
+- Liquidez corriente = Activo corriente / Pasivo corriente = 56.152 / 21.515 = 2,61. Por cada euro que debe pagar este año tiene 2,61 euros que se vuelven dinero en ese plazo. En 2023 era 2,54 y en 2022, 1,61.
+- Prueba ácida = (Activo corriente - Existencias) / Pasivo corriente = (56.152 - 17.756) / 21.515 = 1,78. Aun sin vender el queso de la bodega, paga todo. Importa porque el queso tarda meses en madurar.
+- Caja: fila "Efectivo y otros activos líquidos equivalentes" = 14.700 (en 2022 era 4.889).
+- Endeudamiento = Pasivo total / Activo total = (577 + 21.515) / 72.286 = 30,6 %. Solo el 30,6 % de lo que tiene está financiado con deuda (48,1 % en 2022). El 69,4 % es dinero de los dueños, más que el tercer cuartil del sector (64,17 %, Anexo 2, R22).
+- Deuda con bancos: fila "Deudas con entidades de crédito a C/P" = 4.053. Equivale a 0,29 veces el EBITDA (EBIT + amortización = 12.078 + 1.665 = 13.743): la pagaría con unos cuatro meses de resultado.
+- Solvencia = Activo total / Pasivo total = 72.286 / 22.092 = 3,27. Por cada euro que debe tiene 3,27 euros de activo. La liquidez mira el corto plazo; la solvencia mira la empresa completa.
+Conclusión: no hay problema de liquidez, ni de deuda, ni de solvencia.
+
+4. LO QUE ESTA MAL: EL MARGEN
+- Margen EBIT = EBIT / Ventas. 2023: 21.780 / 125.346 = 17,4 %. 2024: 12.078 / 138.130 = 8,7 %. De cada 100 euros vendidos ganaba 17,40 y ahora 8,70. Se partió a la mitad.
+- Causa principal: la materia prima (leche). Materia prima consumida = (Aprovisionamientos - Variación de existencias) / Ventas.
+  2023: (103.850 - 7.956) / 125.346 = 76,5 %.
+  2024: (111.505 + 4.988) / 138.130 = 84,3 %.
+  La variación de existencias de 2024 es negativa (-4.988): la empresa vendió queso que tenía guardado, y ese coste se suma.
+  La leche pasó de costar 76,5 a 84,3 euros por cada 100 vendidos: explica 7,8 de los 8,7 puntos de margen perdidos. La empresa no trasladó ese coste a sus precios.
+- Causa secundaria: otros gastos de explotación, de 3,3 % (4.183 / 125.346) a 4,3 % (5.983 / 138.130) de las ventas.
+- ROA (el simulador lo llama ROI) = EBIT / Activo total = 12.078 / 72.286 = 16,7 % (35,5 % en 2023). Baja porque cae el EBIT y el activo crece (más caja y 4.500 invertidos en la filial).
+- ROE = Resultado del ejercicio / Patrimonio neto = 9.383 / 50.195 = 18,7 % (79,8 % en 2022). Aún supera el tercer cuartil del sector (16,92 %, Anexo 2, R12). El problema no es el nivel, es la tendencia.
+
+5. CICLO DE CAJA (apartado 1.2)
+Idea: cuántos días pasan desde que la empresa paga la leche hasta que cobra el queso. Se compra la leche, el queso madura en bodega, se vende a crédito y luego se cobra. El proveedor da un plazo para pagar, y eso ayuda.
+- Días de inventario = Existencias / Aprovisionamientos x 365 = 17.756 / 111.505 x 365 = 58 días (79 en 2023, 50 en 2022).
+- Días de cobro = Deudores comerciales / Ventas x 365 = 23.632 / 138.130 x 365 = 62 días (59 en 2023, 44 en 2022). El caso (Anexo 3, H8) dice 61.
+- Días de pago = Acreedores comerciales / Aprovisionamientos x 365 = 14.687 / 111.505 x 365 = 48 días. El caso dice 47.
+- Ciclo de caja = inventario + cobro - pago = 58 + 62 - 48 = 72 días (98 en 2023). El "menos 48" no es un número negativo: se restan porque durante ese tiempo el proveedor financia a la empresa.
+- Los cobros son lo peor: los deudores equivalen al 17,1 % de las ventas, por encima del tercer cuartil del sector (13,15 %, Anexo 2, R18). Un día de ventas son 138.130 / 365 = 378. Cobrar 10 días antes libera unos 3,8 millones de euros.
+- Inventarios: el salto fue en 2023 (de 14.081 a 22.423). En 2024 bajaron a 17.756.
+- NOF (necesidades operativas de fondos) = Existencias + Deudores - Acreedores comerciales = 17.756 + 23.632 - 14.687 = 26.701. Es el dinero que la empresa necesita tener metido en la operación. El fondo de maniobra (Activo corriente - Pasivo corriente = 34.637) lo cubre y sobran 7.936, que es la caja.
+
+6. ESTADOS UNIDOS
+Según el Anexo 3 (hipótesis H8), en Estados Unidos el ciclo sería de 85 + 75 - 45 = 115 días: más dinero atrapado. Por eso conviene entrar de forma gradual mientras se arreglan el margen y los cobros.
+
+7. DECISIONES DEL SIMULADOR
+El simulador parte de liquidez 60, crecimiento 40 y riesgo 20.
+- Decisión 1, liquidez: optimizar el circulante de forma selectiva (+15 liquidez, +10 crecimiento, -5 riesgo). La liquidez ya es buena; se actúa solo donde falla: los cobros.
+- Decisión 2, deuda: mantenerla con prudencia (+10, +5, -5). La deuda es baja; subirla añadía 30 puntos de riesgo.
+- Decisión 3, rentabilidad: reducir costes con eficiencia (+10, +5, -10). Ataca la causa: la materia prima.
+- Decisión 4, ciclo de caja: reducirlo actuando sobre cobros e inventarios (+20, -5, -10). Cobrar antes puede hacer que algunos clientes compren menos; por eso resta crecimiento.
+Resultado final de las 10 decisiones: liquidez 80, crecimiento 95, riesgo 10; margen EBIT 8,7 %; ROI 16,7 %.
+
+8. MENSAJE FINAL
+Empresa sana pero menos rentable. Primero recuperar el margen (costes y precios) y los cobros; después crecer poco a poco con su propia caja.
