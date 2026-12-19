@@ -136,6 +136,9 @@ Archivo: [trabajo/indice-y-reparto-vanessa-2026-12-16-v2.docx](trabajo/indice-y-
 - [ ] Reunión 1 y simulador: mié 16 dic, 4 pm (Derly se une después de las 6 pm)
 - [x] Simulador en equipo y resumen guardado (17 dic): [captura](trabajo/simulador-resumen-decisiones-2026-12-17.png). Liquidez 80, crecimiento 95, riesgo 10; margen EBIT 8,7 %, ROI 16,7 %
   - Decisiones: 1 optimizar circulante selectiva y segmentada · 2 mantener deuda con prudencia · 3 reducir costes con eficiencia · 4 reducir el ciclo actuando sobre cobros e inventarios · 5 actuar sobre márgenes · 6 optimizar procesos sin grandes inversiones · 7 reducir inversiones para autofinanciar · 8 subidas moderadas · 9 pilotos controlados · 10 entrada gradual
+- [x] Efecto de cada opción en el simulador (leído del código de la página, 18 dic): parte de liquidez 60, crecimiento 40, riesgo 20. Elegidas: D1 +15/+10/−5 · D2 +10/+5/−5 · D3 +10/+5/−10 · D4 +20/−5/−10 · D5 +10/−5/−5 · D6 +15/+10/−5 · D7 +10/−5/−10 · D8 +10/+5/−5 · D9 −5/+15/−5 · D10 −15/+20/+10 (topes 0-100) → 80/95/10
+- [x] Apartados 1.1 y 1.2 de Yuberley pegados en el documento del equipo (18 dic): [borrador](trabajo/apartados-1-1-y-1-2-borrador.md). Documento de trabajo de Vanessa: https://docs.google.com/document/d/1ZgXo3L7ObuYVivYbjwI1YK0H9J-_tILJ/edit
+- [ ] Reunión hoy vie 18 dic, 7:30 pm Colombia
 - [ ] Borradores, revisión contra la rúbrica y entrega
 
 ## Conceptos
