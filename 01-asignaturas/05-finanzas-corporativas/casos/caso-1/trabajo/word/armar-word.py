@@ -112,7 +112,7 @@ centrado('Actividad 1. Caso práctico grupal', 20, negrita=True)
 centrado('Quesos Sierra Alba: informe de análisis financiero al Comité de Dirección', 14, cursiva=True)
 for _ in range(2): d.add_paragraph()
 centrado('Equipo G004', 12, negrita=True)
-centrado('Lote: [completar]', 12, pendiente=True)
+centrado('Lote: PER 18403 200L J OCT26', 12)
 d.add_paragraph()
 centrado('Integrantes', 12, negrita=True)
 for nombre in ('Derly Xiomara Díaz Correa', 'Yeferson Yuberley Guerrero Castro', 'Mario Antonio Monzón Frías', 'Vanessa Tafur Restrepo'):
