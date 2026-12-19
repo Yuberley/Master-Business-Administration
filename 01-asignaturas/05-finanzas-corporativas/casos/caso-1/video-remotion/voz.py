@@ -1,7 +1,7 @@
 import asyncio, json, os, sys
 import edge_tts
 from mutagen.mp3 import MP3
-VOZ = sys.argv[1] if len(sys.argv) > 1 else "es-CO-SalomeNeural"
+VOZ = sys.argv[1] if len(sys.argv) > 1 else "es-CO-GonzaloNeural"
 guion = json.load(open("src/guion.json", encoding="utf-8"))
 os.makedirs("public/audio", exist_ok=True)
 async def uno(texto, ruta):
@@ -9,7 +9,7 @@ async def uno(texto, ruta):
         return
     for intento in range(4):
         try:
-            await edge_tts.Communicate(texto, VOZ, rate="-4%").save(ruta)
+            await edge_tts.Communicate(texto, VOZ, rate="+22%").save(ruta)
             return
         except Exception as e:
             print("reintento", ruta, e); await asyncio.sleep(2)

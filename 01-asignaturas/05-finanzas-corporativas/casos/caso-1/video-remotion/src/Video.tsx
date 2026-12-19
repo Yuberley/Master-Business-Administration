@@ -5,9 +5,9 @@ import timing from './timing.json';
 import {C, FUENTE} from './tema';
 
 export const FPS = 30;
-const GAP = 0.45; // pausa tras cada frase (s)
+const GAP = 0.3; // pausa tras cada frase (s)
 const INICIO = 0.4; // pausa al empezar la escena (s)
-const FIN = 1.0; // pausa al terminar la escena (s)
+const FIN = 0.7; // pausa al terminar la escena (s)
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
 const guion: any[] = guionRaw as any[];
