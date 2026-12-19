@@ -1,0 +1,848 @@
+[
+  {
+    "tipo": "titulo",
+    "titulo": "Quesos Sierra Alba",
+    "subtitulo": "Caso 1 de Finanzas Corporativas, explicado paso a paso",
+    "pie": "Cifras en miles de euros · Anexos 1, 2 y 3 del caso",
+    "beats": [
+      "Quesos Sierra Alba: el caso explicado paso a paso.",
+      "Vamos a resolverlo desde cero: qué le pasa a la empresa, de dónde sale cada número y qué decisiones tomamos en el simulador."
+    ]
+  },
+  {
+    "tipo": "puntos",
+    "titulo": "La historia",
+    "puntos": [
+      "Quesera familiar española, quesos de alto valor",
+      "Vende 138 millones de euros al año (+10 %)",
+      "Pero su EBIT cayó de 21,8 a 12,1 millones",
+      "¿Entrar ya a Estados Unidos o estabilizar primero?"
+    ],
+    "beats": [
+      "Quesos Sierra Alba es una quesera familiar española que vende quesos de alto valor.",
+      "En 2024 vendió ciento treinta y ocho millones de euros, un diez por ciento más que el año anterior.",
+      "Pero su resultado de explotación cayó de veintiún millones ochocientos mil a doce millones de euros.",
+      "El Comité de Dirección debe decidir si entra ya al mercado de Estados Unidos, o si primero ordena sus finanzas. Nosotros somos los asesores."
+    ]
+  },
+  {
+    "tipo": "anexo",
+    "titulo": "Todo sale del Anexo 1 (página 9 del caso)",
+    "focos": [
+      {
+        "y0": 0,
+        "y1": 1,
+        "etiqueta": "Cifras en miles de euros: 138.130 = 138 millones"
+      },
+      {
+        "y0": 0.09,
+        "y1": 0.635,
+        "etiqueta": "Balance de situación: una foto al 31 de diciembre"
+      },
+      {
+        "y0": 0.66,
+        "y1": 1,
+        "etiqueta": "Cuenta de pérdidas y ganancias: la película del año"
+      }
+    ],
+    "beats": [
+      "Todas las cifras salen del Anexo 1, en la página nueve del caso. Están en miles de euros: cuando veas ciento treinta y ocho mil ciento treinta, son ciento treinta y ocho millones.",
+      "La primera tabla es el balance de situación. Es una foto, al treinta y uno de diciembre, de lo que la empresa tiene y de cómo lo paga.",
+      "La segunda es la cuenta de pérdidas y ganancias. Es la película del año: arriba lo que vendió, en medio lo que gastó y abajo lo que ganó. Los números entre paréntesis son gastos."
+    ]
+  },
+  {
+    "tipo": "puntos",
+    "titulo": "El balance en pocas palabras",
+    "puntos": [
+      "Activo: todo lo que la empresa tiene",
+      "Activo corriente: se vuelve dinero en menos de un año",
+      "Patrimonio neto: el dinero de los dueños",
+      "Pasivo: las deudas (corriente = menos de un año)",
+      "Activo = Patrimonio neto + Pasivo = 72.286"
+    ],
+    "beats": [
+      "El activo es todo lo que la empresa tiene: máquinas, queso en la bodega, lo que le deben los clientes y el dinero en el banco.",
+      "El activo corriente es la parte que se convierte en dinero en menos de un año: el inventario, los cobros pendientes y la caja. El no corriente se queda varios años, como la planta y las máquinas.",
+      "Del otro lado está cómo se financia todo eso. El patrimonio neto es el dinero de los dueños: el capital que pusieron y las ganancias que dejaron dentro de la empresa.",
+      "Y el pasivo son las deudas. El pasivo corriente es lo que hay que pagar en menos de un año, como los proveedores o el banco a corto plazo.",
+      "Siempre se cumple que el activo es igual al patrimonio neto más el pasivo. En 2024, setenta y dos millones doscientos ochenta y seis mil en los dos lados."
+    ]
+  },
+  {
+    "tipo": "barras",
+    "titulo": "El problema: vende más, pero gana menos",
+    "series": [
+      {
+        "nombre": "Ventas (importe neto de la cifra de negocios)",
+        "valores": [
+          135723,
+          125346,
+          138130
+        ],
+        "color": "#e8b34b"
+      },
+      {
+        "nombre": "EBIT (resultado de explotación)",
+        "valores": [
+          25712,
+          21780,
+          12078
+        ],
+        "color": "#e5615c"
+      }
+    ],
+    "nota": "2024 frente a 2023: ventas +10,2 % · EBIT −44,5 %",
+    "beats": [
+      "Empecemos por el problema. Estas son las ventas de los últimos tres años: la primera fila de la cuenta de pérdidas y ganancias, llamada importe neto de la cifra de negocios.",
+      "Y este es el EBIT, el resultado de explotación: lo que gana el negocio con su actividad normal, antes de pagar intereses e impuestos.",
+      "En 2024 las ventas subieron un diez por ciento, pero el EBIT cayó un cuarenta y cuatro por ciento. Vende más y gana menos. Para entender por qué, revisamos cuatro cosas: liquidez, deuda, solvencia y rentabilidad."
+    ]
+  },
+  {
+    "tipo": "formula",
+    "seccion": "1. Liquidez",
+    "titulo": "Liquidez corriente",
+    "pregunta": "¿Puede pagar lo que vence este año?",
+    "filas": [
+      {
+        "tabla": "Balance",
+        "nombre": "Activo corriente",
+        "valor": "56.152"
+      },
+      {
+        "tabla": "Balance",
+        "nombre": "Pasivo corriente",
+        "valor": "21.515"
+      }
+    ],
+    "formula": "Activo corriente ÷ Pasivo corriente",
+    "sustitucion": "56.152 ÷ 21.515",
+    "resultado": "2,61",
+    "serie": {
+      "valores": [
+        1.61,
+        2.54,
+        2.61
+      ],
+      "texto": [
+        "1,61",
+        "2,54",
+        "2,61"
+      ]
+    },
+    "significado": "Por cada euro que debe pagar este año, tiene 2,61 € que se vuelven dinero",
+    "beats": [
+      "Primera pregunta: ¿puede la empresa pagar lo que debe en los próximos doce meses? Para eso está la liquidez corriente.",
+      "Buscamos dos filas del balance, en la columna de 2024: el activo corriente, cincuenta y seis millones ciento cincuenta y dos mil, y el pasivo corriente, veintiún millones quinientos quince mil.",
+      "La fórmula es el activo corriente dividido entre el pasivo corriente.",
+      "Cincuenta y seis mil ciento cincuenta y dos dividido entre veintiún mil quinientos quince da dos coma sesenta y uno.",
+      "En 2022 era uno coma sesenta y uno, y en 2023, dos coma cincuenta y cuatro. Ha mejorado cada año.",
+      "Significa que por cada euro que tiene que pagar este año, tiene dos euros con sesenta y un céntimos que se volverán dinero. Si el resultado pasa de uno, le alcanza. Aquí le sobra."
+    ]
+  },
+  {
+    "tipo": "formula",
+    "seccion": "1. Liquidez",
+    "titulo": "Prueba ácida",
+    "pregunta": "¿Y si no vende el queso que tiene guardado?",
+    "filas": [
+      {
+        "tabla": "Balance",
+        "nombre": "Activo corriente",
+        "valor": "56.152"
+      },
+      {
+        "tabla": "Balance",
+        "nombre": "Existencias",
+        "valor": "17.756"
+      },
+      {
+        "tabla": "Balance",
+        "nombre": "Pasivo corriente",
+        "valor": "21.515"
+      }
+    ],
+    "formula": "(Activo corriente − Existencias) ÷ Pasivo corriente",
+    "sustitucion": "(56.152 − 17.756) ÷ 21.515",
+    "resultado": "1,78",
+    "serie": {
+      "valores": [
+        0.97,
+        1.4,
+        1.78
+      ],
+      "texto": [
+        "0,97",
+        "1,40",
+        "1,78"
+      ]
+    },
+    "significado": "Aun sin vender inventario, paga todo lo que vence este año",
+    "beats": [
+      "Pero el queso tarda meses en madurar y no se vende de un día para otro. Por eso miramos la prueba ácida: la misma cuenta, pero sin el inventario.",
+      "Además de las dos filas anteriores, usamos la fila existencias, que es el inventario: diecisiete millones setecientos cincuenta y seis mil.",
+      "Al activo corriente le restamos las existencias, y el resultado lo dividimos entre el pasivo corriente.",
+      "Cincuenta y seis mil ciento cincuenta y dos menos diecisiete mil setecientos cincuenta y seis da treinta y ocho mil trescientos noventa y seis. Dividido entre veintiún mil quinientos quince, da uno coma setenta y ocho.",
+      "En 2022 era cero coma noventa y siete: sin vender inventario, no le alcanzaba. Hoy sí.",
+      "Conclusión: aunque no venda ni un queso más, puede pagar todo lo que vence este año."
+    ]
+  },
+  {
+    "tipo": "formula",
+    "seccion": "1. Liquidez",
+    "titulo": "Fondo de maniobra y caja",
+    "pregunta": "¿Cuánto activo corriente le sobra después de cubrir el pasivo corriente?",
+    "filas": [
+      {
+        "tabla": "Balance",
+        "nombre": "Activo corriente",
+        "valor": "56.152"
+      },
+      {
+        "tabla": "Balance",
+        "nombre": "Pasivo corriente",
+        "valor": "21.515"
+      },
+      {
+        "tabla": "Balance",
+        "nombre": "Efectivo y otros activos líquidos",
+        "valor": "14.700"
+      }
+    ],
+    "formula": "Activo corriente − Pasivo corriente",
+    "sustitucion": "56.152 − 21.515",
+    "resultado": "34.637",
+    "serie": {
+      "valores": [
+        13325,
+        30379,
+        34637
+      ],
+      "texto": [
+        "13.325",
+        "30.379",
+        "34.637"
+      ]
+    },
+    "significado": "Un colchón: parte del activo corriente se paga con dinero de largo plazo",
+    "beats": [
+      "Otra forma de ver la liquidez es el fondo de maniobra: cuánto activo corriente le sobra después de cubrir todo el pasivo corriente.",
+      "Usamos las mismas dos filas. Y de paso miramos la caja, la fila efectivo: catorce millones setecientos mil euros, frente a cuatro millones ochocientos mil en 2022.",
+      "Aquí no se divide, se resta: activo corriente menos pasivo corriente.",
+      "Cincuenta y seis mil ciento cincuenta y dos menos veintiún mil quinientos quince da treinta y cuatro mil seiscientos treinta y siete.",
+      "Ha crecido cada año: trece mil en 2022, treinta mil en 2023 y casi treinta y cinco mil en 2024.",
+      "Que sea positivo quiere decir que una parte del activo corriente está pagada con dinero de largo plazo, sobre todo de los dueños. Es un colchón de seguridad. Lo volveremos a usar más adelante."
+    ],
+    "nombreFormula": "Fondo de maniobra"
+  },
+  {
+    "tipo": "formula",
+    "seccion": "2. Deuda",
+    "titulo": "Endeudamiento",
+    "pregunta": "¿Cuánto depende de las deudas?",
+    "filas": [
+      {
+        "tabla": "Balance",
+        "nombre": "Pasivo no corriente",
+        "valor": "577"
+      },
+      {
+        "tabla": "Balance",
+        "nombre": "Pasivo corriente",
+        "valor": "21.515"
+      },
+      {
+        "tabla": "Balance",
+        "nombre": "Total activo",
+        "valor": "72.286"
+      }
+    ],
+    "formula": "Pasivo total ÷ Activo total",
+    "sustitucion": "(577 + 21.515) ÷ 72.286",
+    "resultado": "30,6 %",
+    "serie": {
+      "valores": [
+        48.1,
+        33.2,
+        30.6
+      ],
+      "texto": [
+        "48,1 %",
+        "33,2 %",
+        "30,6 %"
+      ]
+    },
+    "significado": "Solo el 30,6 % se paga con deuda; el 69,4 % es de los dueños",
+    "beats": [
+      "Segunda gran pregunta: ¿cuánto depende la empresa de las deudas?",
+      "Sumamos todas las deudas: el pasivo no corriente, quinientos setenta y siete mil, y el pasivo corriente, veintiún millones quinientos quince mil. Y lo comparamos con el total del activo, setenta y dos millones doscientos ochenta y seis mil.",
+      "La fórmula es el pasivo total dividido entre el activo total.",
+      "Quinientos setenta y siete más veintiún mil quinientos quince son veintidós mil noventa y dos. Dividido entre setenta y dos mil doscientos ochenta y seis, da treinta coma seis por ciento.",
+      "En 2022 era cuarenta y ocho por ciento. La deuda ha ido bajando.",
+      "Solo el treinta coma seis por ciento de lo que tiene está pagado con deuda. El resto es dinero de los dueños, más que en tres de cada cuatro empresas del sector, según el Anexo 2. Y la deuda con bancos, cuatro millones cincuenta y tres mil, la podría pagar con unos cuatro meses de resultado."
+    ]
+  },
+  {
+    "tipo": "formula",
+    "seccion": "3. Solvencia",
+    "titulo": "Solvencia",
+    "pregunta": "Si tuviera que pagar todas sus deudas, ¿le alcanzaría?",
+    "filas": [
+      {
+        "tabla": "Balance",
+        "nombre": "Total activo",
+        "valor": "72.286"
+      },
+      {
+        "tabla": "Balance",
+        "nombre": "Pasivo total (577 + 21.515)",
+        "valor": "22.092"
+      }
+    ],
+    "formula": "Activo total ÷ Pasivo total",
+    "sustitucion": "72.286 ÷ 22.092",
+    "resultado": "3,27",
+    "serie": {
+      "valores": [
+        2.08,
+        3.01,
+        3.27
+      ],
+      "texto": [
+        "2,08",
+        "3,01",
+        "3,27"
+      ]
+    },
+    "significado": "Tiene 3,27 € de activo por cada euro que debe",
+    "beats": [
+      "La solvencia mira la empresa completa: si tuviera que pagar todas sus deudas, de corto y de largo plazo, ¿le alcanzaría con todo lo que tiene?",
+      "Usamos el total del activo y el total de las deudas que acabamos de sumar: veintidós millones noventa y dos mil.",
+      "La fórmula es el activo total dividido entre el pasivo total.",
+      "Setenta y dos mil doscientos ochenta y seis dividido entre veintidós mil noventa y dos da tres coma veintisiete.",
+      "También mejora cada año: dos coma cero ocho, tres coma cero uno y tres coma veintisiete.",
+      "Tiene tres euros con veintisiete de activo por cada euro que debe. La diferencia con la liquidez es el plazo: la liquidez mira solo este año; la solvencia, todo el negocio."
+    ]
+  },
+  {
+    "tipo": "puntos",
+    "titulo": "Primer diagnóstico",
+    "puntos": [
+      "✔ Liquidez: puede pagar lo de este año",
+      "✔ Deuda: depende poco de los bancos",
+      "✔ Solvencia: le alcanza para todo lo que debe",
+      "✖ Entonces, ¿por qué gana menos?"
+    ],
+    "beats": [
+      "Hasta aquí, la empresa está sana. Puede pagar lo de este año,",
+      "depende poco de los bancos,",
+      "y le alcanza para responder por todo lo que debe.",
+      "Entonces, ¿por qué gana menos? La respuesta está en la cuenta de pérdidas y ganancias: en la rentabilidad."
+    ]
+  },
+  {
+    "tipo": "formula",
+    "seccion": "4. Rentabilidad",
+    "titulo": "Margen EBIT",
+    "pregunta": "¿Cuánto gana por cada 100 € que vende?",
+    "filas": [
+      {
+        "tabla": "Pérdidas y ganancias",
+        "nombre": "Importe neto de la cifra de negocios",
+        "valor": "138.130"
+      },
+      {
+        "tabla": "Pérdidas y ganancias",
+        "nombre": "Resultado de explotación (EBIT)",
+        "valor": "12.078"
+      }
+    ],
+    "formula": "EBIT ÷ Ventas",
+    "sustitucion": "12.078 ÷ 138.130",
+    "resultado": "8,7 %",
+    "serie": {
+      "valores": [
+        18.9,
+        17.4,
+        8.7
+      ],
+      "texto": [
+        "18,9 %",
+        "17,4 %",
+        "8,7 %"
+      ]
+    },
+    "significado": "De cada 100 € vendidos ganaba 17,40 €; ahora gana 8,70 €",
+    "beats": [
+      "El margen de explotación dice cuánto gana la empresa por cada cien euros que vende.",
+      "Tomamos dos filas de la cuenta de pérdidas y ganancias: el importe neto de la cifra de negocios, que son las ventas, y el resultado de explotación, el EBIT.",
+      "La fórmula es el EBIT dividido entre las ventas.",
+      "En 2024: doce mil setenta y ocho dividido entre ciento treinta y ocho mil ciento treinta da ocho coma siete por ciento.",
+      "En 2023 era diecisiete coma cuatro por ciento. En un solo año se partió a la mitad.",
+      "Antes, de cada cien euros vendidos le quedaban diecisiete con cuarenta. Ahora, ocho con setenta. Este es el verdadero problema del caso."
+    ]
+  },
+  {
+    "tipo": "formula",
+    "seccion": "4. Rentabilidad",
+    "titulo": "La causa: la materia prima",
+    "pregunta": "¿Qué gasto creció más que las ventas?",
+    "filas": [
+      {
+        "tabla": "Pérdidas y ganancias",
+        "nombre": "Aprovisionamientos",
+        "valor": "(111.505)"
+      },
+      {
+        "tabla": "Pérdidas y ganancias",
+        "nombre": "Variación de existencias",
+        "valor": "(4.988)"
+      },
+      {
+        "tabla": "Pérdidas y ganancias",
+        "nombre": "Importe neto de la cifra de negocios",
+        "valor": "138.130"
+      }
+    ],
+    "formula": "(Aprovisionamientos − Variación de existencias) ÷ Ventas",
+    "sustitucion": "(111.505 + 4.988) ÷ 138.130",
+    "resultado": "84,3 %",
+    "serie": {
+      "valores": [
+        76.3,
+        76.5,
+        84.3
+      ],
+      "texto": [
+        "76,3 %",
+        "76,5 %",
+        "84,3 %"
+      ]
+    },
+    "significado": "La leche explica 7,8 de los 8,7 puntos de margen perdidos",
+    "beats": [
+      "Para encontrar la causa comparamos cada gasto con las ventas. Se llama análisis vertical.",
+      "El gasto más grande es la materia prima, sobre todo la leche. Está en dos filas: aprovisionamientos, que son las compras, y variación de existencias.",
+      "La materia prima consumida es aprovisionamientos menos la variación de existencias, dividido entre las ventas. En 2024 la variación es negativa: la empresa vendió queso que tenía guardado, y ese costo se suma.",
+      "Ciento once mil quinientos cinco más cuatro mil novecientos ochenta y ocho son ciento dieciséis mil cuatrocientos noventa y tres. Dividido entre las ventas, ochenta y cuatro coma tres por ciento.",
+      "En 2023 era setenta y seis coma cinco por ciento. La leche pasó de costar setenta y seis con cincuenta a ochenta y cuatro con treinta por cada cien euros vendidos.",
+      "Esa subida explica siete coma ocho de los ocho coma siete puntos de margen perdidos. El resto viene de otros gastos de explotación, que pasaron del tres coma tres al cuatro coma tres por ciento. La leche subió y la empresa no subió sus precios."
+    ],
+    "nombreFormula": "Materia prima consumida"
+  },
+  {
+    "tipo": "formula",
+    "seccion": "4. Rentabilidad",
+    "titulo": "ROA (el simulador lo llama ROI)",
+    "pregunta": "¿Cuánto rinde cada euro invertido en la empresa?",
+    "filas": [
+      {
+        "tabla": "Pérdidas y ganancias",
+        "nombre": "Resultado de explotación (EBIT)",
+        "valor": "12.078"
+      },
+      {
+        "tabla": "Balance",
+        "nombre": "Total activo",
+        "valor": "72.286"
+      }
+    ],
+    "formula": "EBIT ÷ Activo total",
+    "sustitucion": "12.078 ÷ 72.286",
+    "resultado": "16,7 %",
+    "serie": {
+      "valores": [
+        54.5,
+        35.5,
+        16.7
+      ],
+      "texto": [
+        "54,5 %",
+        "35,5 %",
+        "16,7 %"
+      ]
+    },
+    "significado": "Baja porque cae el EBIT y crecen los activos (caja y filial)",
+    "beats": [
+      "Ahora, la rentabilidad económica, o ROA. El simulador la llama ROI. Responde: ¿cuánto rinde cada euro invertido en la empresa?",
+      "Usamos el EBIT de la cuenta de pérdidas y ganancias y el total del activo del balance.",
+      "La fórmula es el EBIT dividido entre el activo total.",
+      "Doce mil setenta y ocho dividido entre setenta y dos mil doscientos ochenta y seis da dieciséis coma siete por ciento. Es exactamente el ROI que muestra el simulador.",
+      "En 2022 era cincuenta y cuatro coma cinco por ciento.",
+      "Baja por dos razones: el EBIT cae, y los activos crecen, por la caja acumulada y por cuatro millones y medio invertidos en la filial."
+    ]
+  },
+  {
+    "tipo": "formula",
+    "seccion": "4. Rentabilidad",
+    "titulo": "ROE",
+    "pregunta": "¿Cuánto gana el dueño por cada euro que tiene puesto?",
+    "filas": [
+      {
+        "tabla": "Pérdidas y ganancias",
+        "nombre": "Resultado del ejercicio",
+        "valor": "9.383"
+      },
+      {
+        "tabla": "Balance",
+        "nombre": "Patrimonio neto",
+        "valor": "50.195"
+      }
+    ],
+    "formula": "Resultado del ejercicio ÷ Patrimonio neto",
+    "sustitucion": "9.383 ÷ 50.195",
+    "resultado": "18,7 %",
+    "serie": {
+      "valores": [
+        79.8,
+        40.5,
+        18.7
+      ],
+      "texto": [
+        "79,8 %",
+        "40,5 %",
+        "18,7 %"
+      ]
+    },
+    "significado": "Aún supera al sector (16,9 %), pero la tendencia preocupa",
+    "beats": [
+      "La rentabilidad financiera, o ROE, mira al dueño: ¿cuánto gana por cada euro que tiene puesto en la empresa?",
+      "Usamos la última fila de la cuenta de pérdidas y ganancias, el resultado del ejercicio, que es el beneficio neto, y el patrimonio neto del balance.",
+      "La fórmula es el resultado del ejercicio dividido entre el patrimonio neto.",
+      "Nueve mil trescientos ochenta y tres dividido entre cincuenta mil ciento noventa y cinco da dieciocho coma siete por ciento.",
+      "Bajó desde setenta y nueve coma ocho por ciento en 2022.",
+      "Todavía es mejor que tres de cada cuatro empresas del sector, que según el Anexo 2 están por debajo de dieciséis coma nueve por ciento. El problema no es el número de hoy, sino que viene cayendo."
+    ]
+  },
+  {
+    "tipo": "dupont",
+    "titulo": "ROE en tres piezas (análisis DuPont)",
+    "filas": [
+      {
+        "nombre": "Margen neto",
+        "formula": "Resultado del ejercicio ÷ Ventas",
+        "texto": [
+          "14,4 %",
+          "13,2 %",
+          "6,8 %"
+        ]
+      },
+      {
+        "nombre": "Rotación del activo",
+        "formula": "Ventas ÷ Activo total",
+        "texto": [
+          "2,87",
+          "2,04",
+          "1,91"
+        ]
+      },
+      {
+        "nombre": "Apalancamiento",
+        "formula": "Activo total ÷ Patrimonio neto",
+        "texto": [
+          "1,93",
+          "1,50",
+          "1,44"
+        ]
+      },
+      {
+        "nombre": "ROE",
+        "formula": "Margen × Rotación × Apalancamiento",
+        "texto": [
+          "79,8 %",
+          "40,5 %",
+          "18,7 %"
+        ]
+      }
+    ],
+    "beats": [
+      "El ROE se puede partir en tres piezas. Es el análisis DuPont: margen neto, rotación del activo y apalancamiento.",
+      "El margen neto es el beneficio neto entre las ventas: nueve mil trescientos ochenta y tres entre ciento treinta y ocho mil ciento treinta, seis coma ocho por ciento. Era trece coma dos en 2023.",
+      "La rotación es ventas entre activo: cuántas veces venden los activos en un año. Uno coma noventa y uno veces, frente a dos coma cero cuatro.",
+      "El apalancamiento es activo entre patrimonio neto: cuánto activo se sostiene con cada euro de los dueños. Uno coma cuarenta y cuatro, frente a uno coma cincuenta.",
+      "Multiplicando las tres piezas sale el ROE: dieciocho coma siete por ciento. Las tres bajaron, pero en el último año la que más pesa es el margen, que se partió a la mitad. Este es el apartado de Derly."
+    ]
+  },
+  {
+    "tipo": "ciclo",
+    "titulo": "El ciclo de caja",
+    "beats": [
+      "Pasemos al ciclo de caja: cuántos días pasan desde que la empresa paga la leche hasta que cobra el queso.",
+      "Primero compra la leche y la convierte en queso, que madura en la bodega. Son los días de inventario.",
+      "Luego vende el queso, pero a crédito: el cliente paga después. Son los días de cobro.",
+      "Pero el proveedor de leche también le da un plazo para pagar. Esos días de pago se restan, porque durante ese tiempo es el proveedor quien pone el dinero.",
+      "Por eso, el ciclo de caja es igual a días de inventario, más días de cobro, menos días de pago."
+    ]
+  },
+  {
+    "tipo": "dias",
+    "titulo": "Cómo se calculan los días (2024)",
+    "tarjetas": [
+      {
+        "nombre": "Días de inventario",
+        "formula": "Existencias ÷ Aprovisionamientos × 365",
+        "sustitucion": "17.756 ÷ 111.505 × 365",
+        "resultado": "58 días"
+      },
+      {
+        "nombre": "Días de cobro",
+        "formula": "Deudores comerciales ÷ Ventas × 365",
+        "sustitucion": "23.632 ÷ 138.130 × 365",
+        "resultado": "62 días"
+      },
+      {
+        "nombre": "Días de pago",
+        "formula": "Acreedores comerciales ÷ Aprovisionamientos × 365",
+        "sustitucion": "14.687 ÷ 111.505 × 365",
+        "resultado": "48 días"
+      },
+      {
+        "nombre": "Ciclo de caja",
+        "formula": "Inventario + Cobro − Pago",
+        "sustitucion": "58 + 62 − 48",
+        "resultado": "72 días"
+      }
+    ],
+    "beats": [
+      "Días de inventario: existencias entre aprovisionamientos, por trescientos sesenta y cinco. Diecisiete mil setecientos cincuenta y seis entre ciento once mil quinientos cinco, por trescientos sesenta y cinco: cincuenta y ocho días.",
+      "Días de cobro: deudores comerciales entre ventas, por trescientos sesenta y cinco. Veintitrés mil seiscientos treinta y dos entre ciento treinta y ocho mil ciento treinta, por trescientos sesenta y cinco: sesenta y dos días.",
+      "Días de pago: acreedores comerciales entre aprovisionamientos, por trescientos sesenta y cinco. Catorce mil seiscientos ochenta y siete entre ciento once mil quinientos cinco, por trescientos sesenta y cinco: cuarenta y ocho días.",
+      "Ciclo de caja: cincuenta y ocho más sesenta y dos menos cuarenta y ocho, setenta y dos días. El caso, en su hipótesis H8, da sesenta y uno y cuarenta y siete por redondeo, y el ciclo sale igual: setenta y dos días."
+    ]
+  },
+  {
+    "tipo": "evolucion",
+    "titulo": "Lo que más retrasa la caja: los cobros",
+    "filas": [
+      {
+        "nombre": "Días de inventario",
+        "texto": [
+          "50",
+          "79",
+          "58"
+        ]
+      },
+      {
+        "nombre": "Días de cobro",
+        "texto": [
+          "44",
+          "59",
+          "62"
+        ],
+        "destacar": true
+      },
+      {
+        "nombre": "Días de pago",
+        "texto": [
+          "42",
+          "40",
+          "48"
+        ]
+      },
+      {
+        "nombre": "Ciclo de caja",
+        "texto": [
+          "51",
+          "98",
+          "72"
+        ]
+      }
+    ],
+    "nota": "1 día de ventas = 138.130 ÷ 365 = 378 → 10 días menos liberan 3.784 (unos 3,8 millones)",
+    "beats": [
+      "Mira cómo ha cambiado. En 2022 el ciclo era de cincuenta y un días. En 2023 saltó a noventa y ocho por el inventario, que pasó de cincuenta a setenta y nueve días. Y en 2024 bajó a setenta y dos.",
+      "Pero los cobros solo empeoran: de cuarenta y cuatro a cincuenta y nueve, y a sesenta y dos días. Lo que le deben los clientes equivale al diecisiete por ciento de las ventas, peor que en tres de cada cuatro empresas del sector.",
+      "Un día de ventas son trescientos setenta y ocho mil euros: ciento treinta y ocho mil ciento treinta entre trescientos sesenta y cinco. Si cobrara diez días antes, liberaría unos tres coma ocho millones de euros de caja."
+    ]
+  },
+  {
+    "tipo": "formula",
+    "seccion": "Ciclo de caja",
+    "titulo": "NOF: necesidades operativas de fondos",
+    "pregunta": "¿Cuánto dinero necesita tener metido en el día a día?",
+    "filas": [
+      {
+        "tabla": "Balance",
+        "nombre": "Existencias",
+        "valor": "17.756"
+      },
+      {
+        "tabla": "Balance",
+        "nombre": "Deudores comerciales",
+        "valor": "23.632"
+      },
+      {
+        "tabla": "Balance",
+        "nombre": "Acreedores comerciales",
+        "valor": "14.687"
+      }
+    ],
+    "formula": "Existencias + Deudores − Acreedores comerciales",
+    "sustitucion": "17.756 + 23.632 − 14.687",
+    "resultado": "26.701",
+    "serie": {
+      "valores": [
+        18433,
+        31242,
+        26701
+      ],
+      "texto": [
+        "18.433",
+        "31.242",
+        "26.701"
+      ]
+    },
+    "significado": "Fondo de maniobra 34.637 > NOF 26.701: sobran 7.936, que es la caja",
+    "beats": [
+      "Las necesidades operativas de fondos, o NOF, responden: ¿cuánto dinero necesita la empresa tener metido en el día a día para funcionar?",
+      "Son tres filas del balance: existencias, deudores comerciales, y acreedores comerciales, que es lo que le debe a los proveedores.",
+      "Lo que tiene en inventario, más lo que le deben, menos lo que debe a sus proveedores.",
+      "Diecisiete mil setecientos cincuenta y seis, más veintitrés mil seiscientos treinta y dos, menos catorce mil seiscientos ochenta y siete: veintiséis mil setecientos uno. El diecinueve por ciento de las ventas.",
+      "En 2023 llegaron a treinta y un mil, por el salto del inventario.",
+      "¿Y quién paga esas NOF? El fondo de maniobra, que era de treinta y cuatro mil seiscientos treinta y siete. Alcanza, y sobran siete mil novecientos treinta y seis, que es justamente la caja. En 2022 no alcanzaba y la empresa tuvo que pedir crédito al banco."
+    ],
+    "nombreFormula": "NOF"
+  },
+  {
+    "tipo": "puntos",
+    "titulo": "Medidas de mejora",
+    "puntos": [
+      "1. Cobrar antes: 10 días menos = 3,8 millones de caja",
+      "2. Recuperar margen: 1 punto = 1.381 de EBIT al año",
+      "3. Ajustar el inventario sobrante, no la maduración",
+      "4. No alargar el pago a los ganaderos"
+    ],
+    "beats": [
+      "Con este diagnóstico, ¿qué medidas proponemos? Primera: cobrar antes. Clasificar a los clientes por riesgo y ofrecer descuento por pronto pago. Diez días menos liberan tres coma ocho millones: mejora la liquidez y bajan las NOF.",
+      "Segunda: recuperar el margen. Comprar mejor la leche, ganar eficiencia y subir precios de forma moderada. Cada punto de margen sobre ciento treinta y ocho millones de ventas son un millón trescientos ochenta mil euros más de EBIT al año, y eso sube el ROE.",
+      "Tercera: ajustar el inventario de producto terminado que sobra, sin acortar la maduración, que es la calidad del queso.",
+      "Y lo que no conviene: alargar más el pago a los ganaderos, porque ya está en lo alto del sector y podría dañar la relación. Este es el apartado de medidas, también de Derly."
+    ]
+  },
+  {
+    "tipo": "puntos",
+    "titulo": "¿Entrar a Estados Unidos?",
+    "puntos": [
+      "Ciclo en EE. UU.: 85 + 75 − 45 = 115 días (España: 72)",
+      "Opción A, filial propia: 6 millones + 1 millón al año",
+      "Opción B, distribuidor: 0,5 millones, menos control",
+      "Recomendación: entrada gradual con un piloto"
+    ],
+    "beats": [
+      "Ahora, la gran decisión: Estados Unidos. Según el Anexo 3, allí el inventario duraría ochenta y cinco días, el cobro setenta y cinco y el pago cuarenta y cinco: un ciclo de ciento quince días, frente a setenta y dos en España. Más dinero atrapado.",
+      "La opción A es una filial propia: seis millones de inversión inicial, un millón al año de gastos fijos, y más inventario y cobros que financiar.",
+      "La opción B es aliarse con un distribuidor: medio millón de inversión y mucho menos capital circulante, pero con menos control de la marca y menos margen.",
+      "La empresa tiene caja, catorce millones setecientos mil, pero su margen está cayendo. Por eso recomendamos entrar de forma gradual, con un piloto, metas claras y condiciones de salida, mientras se recuperan el margen y los cobros. Este es el apartado de Mario."
+    ]
+  },
+  {
+    "tipo": "simulador",
+    "titulo": "Las 10 decisiones del simulador",
+    "decisiones": [
+      "Liquidez: optimizar el circulante de forma selectiva",
+      "Deuda: mantenerla con prudencia",
+      "Rentabilidad: reducir costes con eficiencia",
+      "Ciclo de caja: actuar sobre cobros e inventarios",
+      "ROE: actuar sobre márgenes",
+      "Eficiencia: optimizar procesos sin gran inversión",
+      "Financiación: reducir inversiones y autofinanciar",
+      "Precios: subidas moderadas",
+      "Diversificación: pilotos controlados",
+      "Internacionalización: entrada gradual"
+    ],
+    "estados": [
+      [
+        60,
+        40,
+        20
+      ],
+      [
+        75,
+        50,
+        15
+      ],
+      [
+        85,
+        55,
+        10
+      ],
+      [
+        95,
+        60,
+        0
+      ],
+      [
+        100,
+        55,
+        0
+      ],
+      [
+        100,
+        50,
+        0
+      ],
+      [
+        100,
+        60,
+        0
+      ],
+      [
+        100,
+        55,
+        0
+      ],
+      [
+        100,
+        60,
+        0
+      ],
+      [
+        95,
+        75,
+        0
+      ],
+      [
+        80,
+        95,
+        10
+      ]
+    ],
+    "pasoPorBeat": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      8,
+      10,
+      10
+    ],
+    "beats": [
+      "En el simulador tomamos diez decisiones. Arranca con liquidez sesenta, crecimiento cuarenta y riesgo veinte, y cada decisión suma o resta puntos.",
+      "Decisión uno: optimizar el circulante de forma selectiva. Como la liquidez ya era buena, se actúa solo donde falla: los cobros.",
+      "Decisión dos: mantener la deuda con prudencia. La deuda es baja; subirla habría sumado treinta puntos de riesgo.",
+      "Decisión tres: reducir costes con eficiencia, que ataca la causa del problema: la materia prima.",
+      "Decisión cuatro: reducir el ciclo de caja con cobros e inventarios. Suma veinte de liquidez, pero resta cinco de crecimiento, porque cobrar antes puede hacer que algunos clientes compren menos.",
+      "Después: actuar sobre los márgenes, optimizar procesos sin grandes inversiones, autofinanciarse y subir precios de forma moderada.",
+      "Y al final, pilotos controlados y entrada gradual a Estados Unidos, que suben el crecimiento a cambio de algo de liquidez y de riesgo.",
+      "Resultado final: liquidez ochenta, crecimiento noventa y cinco y riesgo diez. Con un margen EBIT de ocho coma siete por ciento y un ROI de dieciséis coma siete, los mismos que calculamos."
+    ]
+  },
+  {
+    "tipo": "puntos",
+    "titulo": "Conclusión para el Comité",
+    "puntos": [
+      "Empresa sana: liquidez, deuda y solvencia",
+      "Problema 1: el margen se partió a la mitad (17,4 % → 8,7 %)",
+      "Problema 2: cobra cada vez más tarde (44 → 62 días)",
+      "Primero margen y cobros; después crecer poco a poco"
+    ],
+    "beats": [
+      "En resumen: Quesos Sierra Alba es una empresa sana en liquidez, deuda y solvencia.",
+      "Su problema es la rentabilidad: el margen cayó de diecisiete coma cuatro a ocho coma siete por ciento, porque la leche se encareció y no lo trasladó a precios.",
+      "Y cobra cada vez más tarde: de cuarenta y cuatro a sesenta y dos días.",
+      "La recomendación: primero recuperar el margen y los cobros, y después crecer poco a poco, con su propia caja. Ese es el mensaje para el Comité."
+    ]
+  }
+]
