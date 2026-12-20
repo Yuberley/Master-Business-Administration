@@ -29,7 +29,7 @@ Calendario completo de entregas y fechas clave → [calendario-academico.md](00-
 ### 1.er cuatrimestre (16 nov 2026 → exámenes 9–11 abr 2027)
 | # | Asignatura | ECTS | Continua | Ficha |
 |---|---|---|---|---|
-| 1 | Dirección Estratégica | 6 | 0/10 | [→](01-asignaturas/01-direccion-estrategica/README.md) |
+| 1 | Dirección Estratégica | 6 | 3,6/10 | [→](01-asignaturas/01-direccion-estrategica/README.md) |
 | 2 | Dirección de la Innovación | 6 | 0/10 | [→](01-asignaturas/02-direccion-innovacion/README.md) |
 | 3 | Dirección de Marketing | 6 | 0/10 | [→](01-asignaturas/03-direccion-marketing/README.md) |
 | 4 | Entorno Económico Global | 3 | 0/10 | [→](01-asignaturas/04-entorno-economico-global/README.md) |

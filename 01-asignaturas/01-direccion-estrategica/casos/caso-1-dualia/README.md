@@ -2,7 +2,7 @@
 
 - **Tipo:** caso práctico grupal (equipo G004)
 - **Fecha límite:** 13 dic 2026, 17:59 (hora Colombia; 23:59 España) · disponible desde 15 nov 2026
-- **Estado:** ✅ entregado el 13 dic 2026, 4:38 pm (Yuberley: [G004_Actividad1.pdf](entrega/G004_Actividad1.pdf), con documento, diapositivas y hoja de control; Vanessa, como representante, a las 3:15 pm). Revisión final: [revision-final-casos-1.md](../../../../00-programa/revision-final-casos-1.md). Antes: en curso — trabajado en clase en directo el 2 dic 2026 (pizarra Zoom; ver [nota de la clase](../../clases/2026-12-02-clase03.md)). El profesor unirá las 5 pizarras y enviará las conclusiones: archivarlas aquí cuando lleguen.
+- **Estado:** ✅ calificado **9/10** (19 dic 2026, ver Feedback) · entregado el 13 dic 2026, 4:38 pm (Yuberley: [G004_Actividad1.pdf](entrega/G004_Actividad1.pdf), con documento, diapositivas y hoja de control; Vanessa, como representante, a las 3:15 pm). Revisión final: [revision-final-casos-1.md](../../../../00-programa/revision-final-casos-1.md). Antes: en curso — trabajado en clase en directo el 2 dic 2026 (pizarra Zoom; ver [nota de la clase](../../clases/2026-12-02-clase03.md)). El profesor unirá las 5 pizarras y enviará las conclusiones: archivarlas aquí cuando lleguen.
 - **Fuente:** campus, actividad `mod/assign/view.php?id=274645` (consultado 2 dic 2026); material: [enunciado-original.docx](enunciado-original.docx) y podcast con el CEO (`podcast-caso-dualia.mp4`, no se sube a git)
 
 ## Enunciado (síntesis)
@@ -133,4 +133,22 @@ _Pendiente de acordar._
 
 ## Feedback
 
-_Pendiente._
+> Fuente: campus UNIR › Dirección Estratégica › Caso 1, calificado por Manuel Guerris Larruy el 19 dic 2026, 14:42 (consultado el 20 dic 2026).
+
+**Nota: 9,00 / 10** → 3,6 de los 4,0 pts de la actividad. El profesor nos llama **grupo G004-B** (hay otro G004).
+
+| Criterio de la rúbrica | Nivel | Pts |
+|---|---|---|
+| 1. Misión, visión y valores | Sobresaliente | 3 / 3 |
+| 2. Valor compartido y stakeholders | Sobresaliente | 3 / 3 |
+| 3. Integración de la teoría | Sobresaliente | 2 / 2 |
+| 4. Calidad formal, estructura y presentación | **Aprobado** | 1 / 2 |
+
+Comentario (resumido): lo mejor es el nivel de análisis, con el manual UNIR citado con «como se citó en», Grant, Chandler, minutos y frases del pódcast y metas cuantificadas que separan dato de propuesta. A mejorar: «24 páginas (más del doble del límite)» y la hoja de control dentro del PDF; «sintetizar es parte de la competencia».
+
+**Revisión del recuento de páginas (20 dic 2026).** El PDF que subí (entrega/G004_Actividad1.pdf) tiene 24 páginas porque junta todo: portada (1), índice (2), **desarrollo (3 a 12 = 10 páginas)**, referencias (13-14), declaración de IA (15-16), las 6 diapositivas (17-22) y la hoja de control (23-24). El enunciado dice «máximo de 10 páginas, sin incluir la portada, el índice, bibliografía, ni anexos», así que el desarrollo cumplía. El profesor contó el PDF entero; el error nuestro fue meter diapositivas y hoja de control en el mismo archivo.
+
+**Lecciones para los próximos casos:**
+- Subir el documento solo; la hoja de control y las diapositivas (o el archivo del simulador) como archivos aparte.
+- La declaración de IA, como anexo detrás de la bibliografía.
+- Repetir lo que puntuó: citar autores además del manual, usar fuentes del caso con precisión y separar dato, interpretación y propuesta.

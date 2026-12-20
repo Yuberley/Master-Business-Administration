@@ -33,11 +33,11 @@
 | Actividad | Pts | Entrega | Estado | Nota |
 |---|---|---|---|---|
 | Asistencia a 2 clases en directo | 1,0 (2 × 0,5) | durante el cuatrimestre | ✅ 2/2 (19 y 25 nov; el campus marca ambas en directo, comprobado 2 dic) | |
-| [Caso 1 — Dualia](casos/caso-1-dualia/README.md) | 4,0 | 13 dic 2026 17:59 | ✅ entregado 13 dic, pendiente de nota | |
+| [Caso 1 — Dualia](casos/caso-1-dualia/README.md) | 4,0 | 13 dic 2026 17:59 | ✅ calificado 19 dic | **9/10 → 3,6 pts** |
 | Caso 2 | 5,0 | 31 ene 2027 17:59 | ⬜ pendiente | |
 | Caso 3 | 5,0 | 28 feb 2027 17:59 | ⬜ pendiente | |
 
-**Puntos acumulados en continua:** 0 / 10
+**Puntos acumulados en continua:** 3,6 / 10 (Caso 1)
 
 ## Clases en directo
 Normalmente los **miércoles, 15:00 hora de Colombia**.

@@ -35,6 +35,7 @@ Quesera familiar española: ventas de 138 M€, pero el resultado de explotació
 - Portada (con los 4 integrantes) · índice · resumen ejecutivo · informe · bibliografía.
 - Cada uno sube el mismo documento; el representante añade la **hoja de control**. Nombre: `nombreequipo_Actividad1.docx`.
 - Aparte, la [página de uso de IA](../../../../00-programa/uso-ia-actividades.md).
+- ⚠️ Lección del Caso 1 de Estratégica (9/10): el profesor contó las 24 páginas del PDF porque llevaba dentro diapositivas y hoja de control. Aquí: subir el documento solo, hoja de control y PDF del simulador aparte, y la declaración de IA como anexo tras la bibliografía.
 
 ## Clase del 11 dic (presentación del caso)
 Taller con pizarra de Zoom. Según las diapositivas, cada grupo trabaja **una** sección y presenta una conclusión con evidencias:
