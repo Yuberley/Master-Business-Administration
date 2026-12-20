@@ -1,4 +1,4 @@
-El problema y el papel de la IA.|La pregunta central era si Quesos Sierra Alba tiene la salud financiera para crecer fuera de España. Yuberley usó Claude (Anthropic, 2026) en los apartados 1.1 y 1.2 para ordenar las cifras del Anexo 1, proponer qué indicadores calcular y redactar una primera versión. [PENDIENTE: Vanessa, Mario y Derly indican aquí qué herramienta usaron y para qué].
+El problema y el papel de la IA.|La pregunta central era si Quesos Sierra Alba tiene la salud financiera para crecer fuera de España. Yuberley usó Claude (Anthropic, 2026) en los apartados 1.1 y 1.2 para ordenar las cifras del Anexo 1, proponer qué indicadores calcular y redactar una primera versión.
 
 Cómo afinamos las preguntas.|Primero pedimos a la IA el cálculo de los ratios con su fórmula; después, que explicara de dónde salía cada número y que separara lo que dice el caso de lo que calculamos nosotros; al final, una redacción más breve y con lenguaje propio.
 
