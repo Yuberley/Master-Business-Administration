@@ -43,12 +43,15 @@ for n in range(1, 7):
 
 # correcciones de texto (se aplican run a run)
 FIX = [('s. f.-b', 's. f.-c'), ('s. f.-a', 's. f.-b'),
-       ('(Anexo 1 del caso, en miles de euros)', '(UNIR, s. f.-a, Anexo 1; cifras en miles de euros)'),
+       ('(Anexo 1 del caso, en miles de euros)', '(Universidad Internacional de La Rioja [UNIR], s. f.-a, Anexo 1; cifras en miles de euros)'),
        ('Según las hipótesis del Anexo 3 del caso,', 'Según las hipótesis del Anexo 3 del caso (UNIR, s. f.-a),'),
        ('que coincide con la caja acumulada', 'que explica buena parte de la caja acumulada'),
        ('sólo', 'solo'), ('Tabla 3. Descomposición DuPont', 'Tabla 4. Descomposición DuPont del ROE, 2022-2024'),
        ('La Tabla 5 resume', 'La Tabla 6 resume'), ('Tabla 5. Comparativa', 'Tabla 6. Comparativa'),
        ('Nota 1.', 'Nota.')]
+PFIX = [('refleja una estrategia que prioriza el crecimiento y mantiene un riesgo controlado', 'refleja una estrategia que logra crecimiento con un riesgo controlado'),
+        ('antes de asumir mayores compromisos de expansión.', 'antes de asumir mayores compromisos de expansión. Por ello, se recomienda entrar en Estados Unidos de forma gradual, mediante una alianza con un distribuidor local (Opción B).'),
+        ('Los resultados finales del simulador: 95 puntos en crecimiento, 80 en liquidez y 10 en riesgo reflejan', 'Los resultados finales del simulador (95 puntos en crecimiento, 80 en liquidez y 10 en riesgo) reflejan')]
 def corregir(t):
     for a, b in FIX: t = t.replace(a, b)
     return t
@@ -149,11 +152,17 @@ def copiar(x):
     if es_titulo_tabla: pn.paragraph_format.keep_with_next = True; pn.paragraph_format.space_before = Pt(6)
     if es_nota:
         pn.paragraph_format.line_spacing = 1.0; pn.paragraph_format.space_after = Pt(10)
+    tp = t
+    for o, n_ in PFIX: tp = tp.replace(o, n_)
+    tp = re.sub(r'cercano a 1\)\s+\(UNIR, (s\. f\.-[ab])\)', r'cercano a 1; UNIR, \1)', tp)
+    if tp != t:   # corrección a nivel de párrafo (párrafos sin negritas)
+        pn.add_run(re.sub(r'^[·\s]+', '', corregir(tp)) if lista else corregir(tp)); return
     primero = True
     for r in x.runs:
         tr = r.text
         if not tr: continue
         if primero and lista: tr = re.sub(r'^[·\s]+', '', tr)
+        if not tr.strip() and primero: continue
         primero = False
         tr = corregir(tr)
         if not tr: continue
