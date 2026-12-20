@@ -5,7 +5,7 @@ puntos: 4,0
 entrega: 2026-12-20 17:59 (Colombia; 23:59 España)
 equipo: G004
 representante: Yuberley (yo)
-estado: pendiente
+estado: entregado (2026-12-20)
 nota:
 ---
 
@@ -139,8 +139,10 @@ Archivo: [trabajo/indice-y-reparto-vanessa-2026-12-16-v2.docx](trabajo/indice-y-
   - Decisiones: 1 optimizar circulante selectiva y segmentada · 2 mantener deuda con prudencia · 3 reducir costes con eficiencia · 4 reducir el ciclo actuando sobre cobros e inventarios · 5 actuar sobre márgenes · 6 optimizar procesos sin grandes inversiones · 7 reducir inversiones para autofinanciar · 8 subidas moderadas · 9 pilotos controlados · 10 entrada gradual
 - [x] Efecto de cada opción en el simulador (leído del código de la página, 18 dic): parte de liquidez 60, crecimiento 40, riesgo 20. Elegidas: D1 +15/+10/−5 · D2 +10/+5/−5 · D3 +10/+5/−10 · D4 +20/−5/−10 · D5 +10/−5/−5 · D6 +15/+10/−5 · D7 +10/−5/−10 · D8 +10/+5/−5 · D9 −5/+15/−5 · D10 −15/+20/+10 (topes 0-100) → 80/95/10
 - [x] Apartados 1.1 y 1.2 de Yuberley pegados en el documento del equipo (18 dic): [borrador](trabajo/apartados-1-1-y-1-2-borrador.md). Documento de trabajo de Vanessa: https://docs.google.com/document/d/1ZgXo3L7ObuYVivYbjwI1YK0H9J-_tILJ/edit
-- [ ] Reunión hoy vie 18 dic, 7:30 pm Colombia
-- [ ] Borradores, revisión contra la rúbrica y entrega
+- [x] Reunión vie 18 dic, 7:30 pm Colombia
+- [x] Revisión contra la rúbrica y Word final ([G004_Actividad1.pdf](trabajo/word/G004_Actividad1.pdf), 14 págs., 10 de desarrollo; script [armar-word.py](trabajo/word/armar-word.py))
+- [x] **Entregado el 20 dic** (~3:45 pm): PDF final (versión de Vanessa: igual a la nuestra, con el anexo de IA en Calibri 11), [hoja de control](trabajo/word/G004_Hoja_de_control.xlsx) y PDF del simulador, como archivos separados. Mario y Vanessa suben el mismo PDF
+- [ ] Nota y feedback
 
 ## Conceptos
 [Ratios](../../../../05-conceptos/ratios-financieros.md) · [NOF](../../../../05-conceptos/necesidades-operativas-de-fondos.md) · [Fondo de maniobra](../../../../05-conceptos/fondo-de-maniobra.md) · [ROA, ROE y DuPont](../../../../05-conceptos/rentabilidad-roa-roe-dupont.md) · [EBITDA](../../../../05-conceptos/ebitda-cuenta-de-resultados.md)

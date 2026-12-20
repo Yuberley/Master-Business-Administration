@@ -3,7 +3,7 @@
 **Máster Universitario en Dirección y Administración de Empresas (MBA)** · UNIR · Plan 2025 · Edición octubre 2026 (PER 18403) · 60 ECTS
 Campus: [Mi espacio](https://campusvirtual.unir.net/p/home) · [Aulas](https://campusvirtual.postgrados.unir.net/my/) · Mentora: Lizeth Elena Tamara Hoyos · Equipo: [G004](00-programa/equipo-g004.md)
 
-> Última actualización: 2026-12-14 · Semana 4 del 1.er cuatrimestre
+> Última actualización: 2026-12-20 · Semana 5 del 1.er cuatrimestre (receso de Navidad del 21 dic al 10 ene)
 
 ## 🚨 Urgente
 - **Matrícula con documentación pendiente** (MBA) — revisar en *Mi espacio › Documentación de matrícula*.
@@ -12,14 +12,12 @@ Campus: [Mi espacio](https://campusvirtual.unir.net/p/home) · [Aulas](https://c
 
 | Fecha (17:59 Colombia) | Asignatura | Actividad | Pts | Estado |
 |---|---|---|---|---|
-| 29 nov 2026 | Prácticas | Solicitud de centro de prácticas y CV (enviada el 30 nov, fuera de plazo) | — | ✅ |
-| 30 nov 2026 | Las 5 asignaturas del 1Q | Representante de equipo (yo: Finanzas · Vanessa: Estratégica y Marketing · Mario: Innovación · Derly: Entorno) | — | ✅ |
-| **13 dic 2026** | Dirección Estratégica | Caso 1 | 4,0 | ✅ |
-| **13 dic 2026** | Dirección de Marketing | Caso 1 | 4,0 | ✅ |
-| **20 dic 2026** | Finanzas Corporativas | Caso 1 | 4,0 | ⬜ |
+| **20 dic 2026** | Finanzas Corporativas | Caso 1 (entregado el 20 dic) | 4,0 | ✅ |
 | 17 ene 2027 | Dirección de la Innovación | Caso 1 | 4,0 | ⬜ |
 | 17 ene 2027 | Entorno Económico Global | Caso 1 | 5,0 | ⬜ |
 | 31 ene 2027 | Estratégica · Marketing | Caso 2 | 5,0 | ⬜ |
+| 7 feb 2027 | Finanzas Corporativas | Caso 2 | 5,0 | ⬜ |
+| 14 feb 2027 | Dirección de la Innovación | Caso 2 | 5,0 | ⬜ |
 | 15 feb 2027 | TFM | Formulario de propuesta de tema (aula TFM › Gestión de Trabajo Final) | — | ⬜ |
 
 Calendario completo de entregas y fechas clave → [calendario-academico.md](00-programa/calendario-academico.md)
@@ -54,6 +52,8 @@ Calendario completo de entregas y fechas clave → [calendario-academico.md](00-
 - [ ] Completar documentación de matrícula pendiente del MBA ("Continuing Education Certificate in Leadership": documentación validada como correcta el 3 dic 2026 por MIU; las claves del campus llegarán al empezar el curso)
 - [ ] Elegir tema del TFM y enviar el formulario de propuesta (abierto hasta el **15 feb 2027**) → [TFM](02-tfm/README.md)
 - [x] Asistir a 2 clases en directo por asignatura (0,5 pts c/u). Llevo: Innovación 2/2 ✅ · Estratégica 2/2 ✅ · Marketing 2/2 ✅ · Finanzas 2/2 ✅ · Entorno 2/2 ✅ (10 dic marcada en el campus, comprobado el 15 dic)
+- [ ] Finanzas Caso 1: comprobar que Mario y Vanessa subieron el mismo PDF y esperar nota
+- [ ] Estratégica Caso 1 (9/10): decidir si se pide revisión al profesor (contó portada, referencias y anexos en el límite de 10 páginas)
 - [ ] Confirmar con la mentora la programación del programa Fintech (muestra contenido de RR. HH.)
 
 ## 🗂️ Mapa del repositorio
