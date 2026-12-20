@@ -1,0 +1,9 @@
+El problema y el papel de la IA.|La pregunta central era si Quesos Sierra Alba tiene la salud financiera para crecer fuera de España. Yuberley usó Claude (Anthropic, 2026) en los apartados 1.1 y 1.2 para ordenar las cifras del Anexo 1, proponer qué indicadores calcular y redactar una primera versión. [PENDIENTE: Vanessa, Mario y Derly indican aquí qué herramienta usaron y para qué].
+
+Cómo afinamos las preguntas.|Primero pedimos a la IA el cálculo de los ratios con su fórmula; después, que explicara de dónde salía cada número y que separara lo que dice el caso de lo que calculamos nosotros; al final, una redacción más breve y con lenguaje propio.
+
+Qué decidimos nosotros.|Calculamos a mano la liquidez de 2023 y 2024 (2,54 y 2,61) antes de aceptar la tabla, y comparamos cada ratio con la tabla de ratios del propio caso. Al revisar el documento completo detectamos que una frase del 1.2 decía que el excedente de financiación coincidía con la caja, cuando la caja es 14.700 miles de euros; la corregimos. Las NOF de 32 a 36 millones de la expansión se tomaron del caso y no de una estimación de la IA.
+
+Fortalezas, límites y efecto en el trabajo.|La IA ahorró tiempo en cálculos repetitivos y en el orden del informe, pero redacta con la misma seguridad un dato comprobado que una suposición. Por eso cada cifra del documento se contrastó con el Anexo 1 o con el texto del caso. En el próximo caso escribiremos primero nuestra conclusión y usaremos la IA para cuestionarla.
+
+Evidencia y verificación.|Las conversaciones con Claude no tienen enlace público; se conservan y pueden mostrarse si el profesor las solicita. Todas las cifras se verificaron con el caso de UNIR (s. f.-a) y las definiciones con los temas 2 y 3 de la asignatura.

@@ -17,48 +17,41 @@ src = docx.Document(sys.argv[1] if len(sys.argv) > 1 else AQUI / 'doc-equipo.doc
 NS_BLIP = '{http://schemas.openxmlformats.org/drawingml/2006/main}blip'
 
 # ---------- leer el documento del equipo ----------
-pars = [Paragraph(el, src) for el in src.element.body.iterchildren() if el.tag == qn('w:p')]
+from docx.table import Table
+# elementos del cuerpo en orden: párrafos y tablas
+items = []
+for el in src.element.body.iterchildren():
+    if el.tag == qn('w:p'): items.append(Paragraph(el, src))
+    elif el.tag == qn('w:tbl'): items.append(Table(el, src))
+es_p = lambda x: isinstance(x, Paragraph)
+txt = lambda x: x.text.strip() if es_p(x) else ''
+tiene_img = lambda x: es_p(x) and bool(x._p.findall('.//' + NS_BLIP))
 def idx(pred, desde=0):
-    for i in range(desde, len(pars)):
-        if pred(pars[i]): return i
+    for i in range(desde, len(items)):
+        if pred(items[i]): return i
     return None
-txt = lambda p: p.text.strip()
 def entre(ini, fin):
-    """Párrafos con contenido entre los índices ini (excluido) y fin (excluido)."""
-    out = []
-    for p in pars[ini + 1:fin]:
-        tiene_img = bool(p._p.findall('.//' + NS_BLIP))
-        if txt(p) or tiene_img: out.append(p)
-    return out
+    return [x for x in items[ini + 1:fin] if (not es_p(x)) or txt(x) or tiene_img(x)]
+cab = lambda n: (lambda x: re.match(rf'^1\.{n}\.? ', txt(x)) is not None and len(txt(x)) < 90)
+i_res = idx(lambda x: txt(x).lower().startswith('resumen ejecutivo'))
+marcas = [idx(cab(n)) for n in range(1, 7)]
+i_ref = idx(lambda x: txt(x).lower() in ('referencias', 'bibliografía'))
+lim = marcas + [i_ref]
+secciones = {'res': entre(i_res, marcas[0]), 'ref': entre(i_ref, len(items))}
+for n in range(1, 7):
+    secciones[f'1.{n}'] = entre(lim[n - 1], lim[n])
 
-i_res = idx(lambda p: txt(p).lower().startswith('resumen ejecutivo'))
-i_dist = idx(lambda p: txt(p).lower().startswith('distribución de actividades'))
-i_11 = idx(lambda p: re.match(r'^1\.1\.? ', txt(p)) and p.style.name.startswith('Heading 3'))
-i_12h = idx(lambda p: '1.2.' in txt(p) and p.style.name.startswith('Heading 2'))
-i_12 = idx(lambda p: re.match(r'^1\.2\.? ', txt(p)) and p.style.name.startswith('Heading 3'))
-i_derly = idx(lambda p: txt(p).startswith('Derly'))
-i_16 = idx(lambda p: re.match(r'^1\.6\.? Reflexión$', txt(p)))
-i_rev = idx(lambda p: txt(p).lower().startswith('revisión final conjunta'))
-i_ref = idx(lambda p: txt(p).lower() in ('referencias', 'bibliografía'))
-
-def texto_propio(ini, fin, encabezado):
-    """Busca un encabezado de apartado (p. ej. '1.3') con texto propio entre ini y fin."""
-    j = idx(lambda p: re.match(rf'^{re.escape(encabezado)}\.? ', txt(p)) and
-            (p.style.name.startswith('Heading 3') or len(txt(p)) < 80), ini)
-    if j is None or j >= fin: return None
-    k = idx(lambda p: p.style.name.startswith('Heading') or re.match(r'^1\.\d\.? ', txt(p)), j + 1) or fin
-    return entre(j, min(k, fin)) or None
-
-secciones = {
-    'res': entre(i_res, i_dist),
-    '1.1': entre(i_11, i_12h),
-    '1.2': entre(i_12, i_derly),
-    '1.3': texto_propio(i_derly, len(pars), '1.3'),
-    '1.4': texto_propio(i_derly, len(pars), '1.4'),
-    '1.5': texto_propio(i_derly, len(pars), '1.5'),
-    '1.6': entre(i_16, i_rev),
-    'ref': entre(i_ref, len(pars)),
-}
+# correcciones de texto (se aplican run a run)
+FIX = [('s. f.-b', 's. f.-c'), ('s. f.-a', 's. f.-b'),
+       ('(Anexo 1 del caso, en miles de euros)', '(UNIR, s. f.-a, Anexo 1; cifras en miles de euros)'),
+       ('Según las hipótesis del Anexo 3 del caso,', 'Según las hipótesis del Anexo 3 del caso (UNIR, s. f.-a),'),
+       ('que coincide con la caja acumulada', 'que explica buena parte de la caja acumulada'),
+       ('sólo', 'solo'), ('Tabla 3. Descomposición DuPont', 'Tabla 4. Descomposición DuPont del ROE, 2022-2024'),
+       ('La Tabla 5 resume', 'La Tabla 6 resume'), ('Tabla 5. Comparativa', 'Tabla 6. Comparativa'),
+       ('Nota 1.', 'Nota.')]
+def corregir(t):
+    for a, b in FIX: t = t.replace(a, b)
+    return t
 
 # ---------- documento nuevo ----------
 d = docx.Document()
@@ -111,7 +104,7 @@ d.add_paragraph()
 centrado('Actividad 1. Caso práctico grupal', 20, negrita=True)
 centrado('Quesos Sierra Alba: informe de análisis financiero al Comité de Dirección', 14, cursiva=True)
 for _ in range(2): d.add_paragraph()
-centrado('Equipo G004', 12, negrita=True)
+centrado('Equipo G004-B', 12, negrita=True)
 centrado('Lote: PER 18403 200L J OCT26', 12)
 d.add_paragraph()
 centrado('Integrantes', 12, negrita=True)
@@ -126,26 +119,45 @@ h = d.add_paragraph(); rh = h.add_run('Índice de contenidos'); rh.bold = True; 
 p = d.add_paragraph(); campo(p, 'TOC \\o "1-2" \\h \\z \\u', 'Clic derecho › Actualizar campo para generar el índice.')
 
 # ---------- copiar párrafos del equipo ----------
-n_tabla = [0]
-def copiar(p_src):
-    if p_src._p.findall('.//' + NS_BLIP):
-        n_tabla[0] += 1
-        pn = d.add_paragraph(); pn.alignment = WD_ALIGN_PARAGRAPH.CENTER
-        pn.paragraph_format.keep_with_next = True; pn.paragraph_format.line_spacing = 1.0
-        pn.add_run().add_picture(str(TABLAS / f'tabla-{n_tabla[0]}.png'), width=Cm(16))
+IMGS = iter([1, 2, 3, 4, 6])   # imágenes del documento del equipo -> tablas regeneradas
+def imagen(n):
+    pn = d.add_paragraph(); pn.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    pn.paragraph_format.keep_with_next = True; pn.paragraph_format.line_spacing = 1.0
+    pn.add_run().add_picture(str(TABLAS / f'tabla-{n}.png'), width=Cm(16))
+def titulo_tabla(num, titulo):
+    pn = d.add_paragraph(); pn.paragraph_format.keep_with_next = True; pn.paragraph_format.space_before = Pt(6)
+    pn.add_run(f'Tabla {num}. ').bold = True; pn.add_run(titulo).italic = True
+def nota(texto):
+    pn = d.add_paragraph(); pn.paragraph_format.line_spacing = 1.0; pn.paragraph_format.space_after = Pt(10)
+    r = pn.add_run('Nota. '); r.italic = True; r.font.size = Pt(10)
+    pn.add_run(texto).font.size = Pt(10)
+def copiar(x):
+    if not es_p(x):   # la tabla de medidas (1.4) pasa a imagen con su título y nota
+        titulo_tabla(5, 'Medidas de mejora propuestas y efecto esperado')
+        imagen(5); nota('Elaboración propia a partir de los apartados 1.1 a 1.3.')
         return
-    lista = p_src._p.pPr is not None and p_src._p.pPr.numPr is not None
+    if tiene_img(x):
+        imagen(next(IMGS)); return
+    t = txt(x)
+    m = re.match(r'^Tabla (\d+)\.\s*(.*)$', corregir(t))
+    if m: titulo_tabla(int(m.group(1)), m.group(2)); return
+    lista = (x._p.pPr is not None and x._p.pPr.numPr is not None) or t.startswith('·')
     pn = d.add_paragraph(style='List Bullet' if lista else None)
-    t = txt(p_src)
     es_titulo_tabla = re.match(r'^Tabla \d+\.', t)
-    es_nota = t.startswith('Nota.') or t.startswith('Fuente:')
+    es_nota = t.startswith('Nota') or t.startswith('Fuente:')
     pn.alignment = WD_ALIGN_PARAGRAPH.LEFT if (es_titulo_tabla or es_nota) else WD_ALIGN_PARAGRAPH.JUSTIFY
     if es_titulo_tabla: pn.paragraph_format.keep_with_next = True; pn.paragraph_format.space_before = Pt(6)
     if es_nota:
         pn.paragraph_format.line_spacing = 1.0; pn.paragraph_format.space_after = Pt(10)
-    for r in p_src.runs:
-        if not r.text: continue
-        rn = pn.add_run(r.text); rn.bold = r.bold; rn.italic = r.italic
+    primero = True
+    for r in x.runs:
+        tr = r.text
+        if not tr: continue
+        if primero and lista: tr = re.sub(r'^[·\s]+', '', tr)
+        primero = False
+        tr = corregir(tr)
+        if not tr: continue
+        rn = pn.add_run(tr); rn.bold = r.bold; rn.italic = r.italic
         if es_nota: rn.font.size = Pt(10)
 
 def apartado(titulo, clave, quien=None):
@@ -171,11 +183,24 @@ apartado('1.6. Reflexión sobre el proceso de decisión', '1.6', 'Vanessa')
 
 salto()
 d.add_paragraph('Anexo 1. Bibliografía', style='Heading 1')
-for p in sorted(secciones['ref'], key=lambda p: txt(p)):
+REF_IA = [('Anthropic. (2026). ', False), ('Claude', True), (' [Modelo de lenguaje de gran tamaño]. https://claude.ai', False)]
+refs = [[(r.text, r.italic) for r in p.runs if r.text] for p in secciones['ref']] + [REF_IA]
+for runs in sorted(refs, key=lambda rr: ''.join(t for t, _ in rr)):
     pn = d.add_paragraph(); pn.paragraph_format.left_indent = Cm(1.27)
     pn.paragraph_format.first_line_indent = Cm(-1.27)
-    for r in p.runs:
-        if r.text: rn = pn.add_run(r.text); rn.italic = r.italic
+    for t, it in runs: pn.add_run(t).italic = it
+
+# ---------- anexo 2: uso de la IA (máx. 1 página, Arial 12, interlineado 1,5) ----------
+salto()
+d.add_paragraph('Anexo 2. Declaración de uso de la inteligencia artificial', style='Heading 1')
+for linea in (AQUI / 'anexo-ia.txt').read_text(encoding='utf-8').strip().split('\n\n'):
+    pn = d.add_paragraph(); pn.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
+    pn.paragraph_format.space_after = Pt(4)
+    cab_ia, _, cuerpo = linea.partition('|')
+    trozos = [(cab_ia + ' ', True, False)] + [(t, False, t.startswith('[')) for t in re.split(r'(\[PENDIENTE[^\]]*\])', cuerpo) if t]
+    for texto, neg, pend in trozos:
+        r = pn.add_run(texto); r.bold = neg; r.font.name = 'Arial'; r.font.size = Pt(12)
+        if pend: resaltar(r)
 
 # ---------- número de página en el pie, sin número en la portada ----------
 sec.different_first_page_header_footer = True
